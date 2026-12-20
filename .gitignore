@@ -1,0 +1,21 @@
+# Saídas de render e trabalho (pesadas, regeneráveis)
+**/render/
+**/frames/
+**/_tmp/
+*.tmp.mp4
+
+# Estudo de vídeo (frames a cada 50 ms, áudio, transcrições brutas): ~1 GB a cada 9 min de vídeo
+motion/_entrada/_estudo/
+
+# Vídeos brutos enviados para a caixa de entrada (ficam fora do git; guardar no Drive)
+motion/_entrada/**/*.mp4
+motion/_entrada/**/*.mov
+motion/_entrada/**/*.m4v
+
+# Ambientes e caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.venv-stt/
+.DS_Store

@@ -1,0 +1,657 @@
+{
+  "versao": "3.0",
+  "atualizado_em": "2026-12-20",
+  "documento": "10-sistema-de-cores.md",
+  "como_ler": "Biblioteca de cor no estilo MEDIDO dos vídeos de motion puro (V03, V09, V10, V11, V04). MUNDO = o ambiente de cor de uma referência (telas clara e escura, tinta, luz, elementos). ACENTO = a cor escolhida pelo que acontece (o assunto da cena). COMBO = um mundo + um acento, testado e com style frames. Os vídeos com pessoas (V01, V02, V05–V08, V12–V16) ensinam CONTEÚDO (ganchos, regras, métodos de cor), não o visual. Constantes OpenMind: ✦ 1× e cursor em om.blue, end card M0.",
+  "regras_globais": {
+    "acento_por_quadro": "0,5–5% da tela; até ~10% em cena de interface (V11); 1 momento cheio por vídeo no máximo (V10)",
+    "cores_vivas_por_quadro": "no máximo 2 (o acento da cena + 1 semântica pequena)",
+    "base": "tela clara em pelo menos 50% do tempo (M3 e M6 podem inverter, com no mínimo 2 respiros brancos/claros)",
+    "escuro": "o preto puxa para o matiz da cor da cena (perda → #0C0000; marca violeta → #070412); o branco pode ser neutro",
+    "roteiro": "a cor segue o que acontece: dor = escura; solução/explicação = clara; ganho = verde; CTA = acento; reveal = cheio (1×)",
+    "constantes": "✦ 1× e cursor em om.blue #3178E6; end card M0 (om.void + logo)"
+  },
+  "mundos": [
+    {
+      "id": "M1",
+      "nome": "Gelo",
+      "referencia": "V11",
+      "tipo_ref": "motion puro (anúncio de IA para atendimento)",
+      "medido": {
+        "tela_clara": "#EEEEEE–#F6F6F6 (vinheta: cantos #D9D9D9–#E4E4E4)",
+        "tela_escura": "preto avermelhado #0C0000–#120001 na dor; navy #030D2D–#0B183D nos recursos",
+        "tinta": "#353546 no texto pequeno; números gigantes em azul #153E98",
+        "acento": "azul #123A95–#2157C3 (3,7–11% da tela nas cenas de interface), botão #226EC1 (4,3%)",
+        "semanticos": "vermelho #DB0A24 (4,1%) na perda; verde #25F06B/#32DF3B (3,5–6,6%) em 'fechar' e 'venda'",
+        "tempo": "clara 75% · escura 25%; troca de cena a cada 1,5–4 s"
+      },
+      "tela_clara": {
+        "cor": "#F3F3F3",
+        "css": "radial-gradient(rgba(20,22,28,.08) 1.2px, transparent 1.7px) 0 0/28px 28px, radial-gradient(120% 90% at 50% 45%, #F5F5F5 0%, #F1F1F1 55%, #DCDCDC 100%)"
+      },
+      "tela_escura": {
+        "cor": "tingida pelo assunto da cena",
+        "css_por_acento": {
+          "perda": "radial-gradient(60% 35% at 50% 55%, rgba(224,0,17,.22), transparent 72%), #0C0000",
+          "padrao": "radial-gradient(60% 38% at 50% 58%, rgba(49,120,230,.30), transparent 72%), #071533"
+        }
+      },
+      "tinta": "#14161C",
+      "tinta_clara": "#F4F6FA",
+      "elementos": [
+        "número gigante com leve volume (bisel suave)",
+        "arco de mostrador/relógio de linha fina",
+        "barra de busca em pílula na cor do acento",
+        "janela de chat em vidro fosco (#D1CECF) com cantos 28 px e sombra larga",
+        "balões na cor do acento",
+        "pílulas empilhadas em gradiente do acento, a última na cor de ganho",
+        "objetos fotográficos recortados (dinheiro, produto)",
+        "botão de CTA com contorno pontilhado e brilho suave"
+      ],
+      "tipografia": "geométrica pesada (Montserrat 800) nos números e títulos + sans regular no texto de apoio",
+      "luz": "vinheta suave nos cantos; glow do acento atrás do botão/objeto (25–35%); cenas escuras com uma única fonte de luz"
+    },
+    {
+      "id": "M2",
+      "nome": "Halo",
+      "referencia": "V03",
+      "tipo_ref": "motion puro (anúncio de estúdio, só música)",
+      "medido": {
+        "tela_clara": "branco quente #F3E6E4 com halo #F2B8AD no canto (o acento a ~35%)",
+        "tela_escura": "#0C0C0C–#121619 com arco de horizonte #661C1B → #EE2D2D na base",
+        "tinta": "#121619",
+        "acento": "vermelho #EA4243 (2,3% na busca), #EE2B2B (4,2% no botão)",
+        "tempo": "escura 60% (a procura) · clara 40% (a resposta)"
+      },
+      "tela_clara": {
+        "cor": "#F3E6E4",
+        "css": "radial-gradient(78% 52% at 100% 100%, ACENTO_36, transparent 72%), linear-gradient(160deg, #F4E6E0, #F1F0EE 45%, #F3E6E4)"
+      },
+      "tela_escura": {
+        "cor": "#121619",
+        "css": "radial-gradient(130% 34% at 50% 106%, ACENTO_95, ACENTO_ESCURO_70 38%, transparent 62%), #121619"
+      },
+      "tinta": "#121619",
+      "tinta_clara": "#F3F1EF",
+      "elementos": [
+        "barra de busca de vidro escuro (borda 1 px branca a 15%, brilho interno)",
+        "texto sendo digitado com cursor",
+        "lupa 3D",
+        "leque de cartões com sombra",
+        "lista de pedidos estilo app",
+        "botão pílula no acento que recebe o clique e vira check"
+      ],
+      "tipografia": "Inter Tight 600, entreletra apertado (−0,03 em), frases de 2–4 palavras",
+      "luz": "halo do acento em UM canto da tela clara; arco de horizonte do acento na base da tela escura"
+    },
+    {
+      "id": "M3",
+      "nome": "Preto & Branco com Brilho",
+      "referencia": "V09",
+      "tipo_ref": "motion puro (anúncio de agente de IA para clínica)",
+      "medido": {
+        "tela_clara": "#FFFFFF puro",
+        "tela_escura": "#000000–#010101 puro; às vezes preto esverdeado #080E02–#22311F",
+        "tinta": "#08080A",
+        "acento": "verde #41D352 / #33B231 com brilho (3–8% da tela)",
+        "outros": "turquesa #22D7D0 na palavra 'você'; emoji amarelo #F4D817 (9%) no alívio; emoji gelo na dor",
+        "tempo": "escura 70% · clara 30%; brancos curtos como respiro"
+      },
+      "tela_clara": {
+        "cor": "#FFFFFF",
+        "css": "#FFFFFF"
+      },
+      "tela_escura": {
+        "cor": "#000000",
+        "css": "radial-gradient(34% 20% at 50% 50%, ACENTO_50, transparent 72%), #010101"
+      },
+      "tinta": "#08080A",
+      "tinta_clara": "#F2FAF2",
+      "elementos": [
+        "ícones e emojis 3D com brilho próprio",
+        "anel de luz com check",
+        "barra/pílula de luz",
+        "letras gigantes saindo do quadro",
+        "ícone do canal de conversa com halo"
+      ],
+      "tipografia": "geométrica 800 (Montserrat), 1 palavra-chave colorida na tela branca",
+      "luz": "toda a luz mora no preto: glow do acento atrás do objeto (35–60%); o branco é chapado"
+    },
+    {
+      "id": "M4",
+      "nome": "Gradiente de Marca",
+      "referencia": "V10",
+      "tipo_ref": "motion puro (anúncio de agência)",
+      "medido": {
+        "tela_clara": "#F5F5F5 e gradiente diagonal #F6F5F6 → #D7B9F5 (o acento a 25–35% no canto)",
+        "tela_escura": "#020006–#110818 (preto tingido do acento) com feixe de luz do acento",
+        "tinta": "#281F49 (tingida do acento)",
+        "acento": "violeta #5335EB (2%) · momento cheio #7159EB (96% da tela) nos 3 s finais",
+        "tempo": "clara 55% · escura 30% · cheia 10%"
+      },
+      "tela_clara": {
+        "cor": "#F6F5F6",
+        "css": "linear-gradient(225deg, ACENTO_CLARO 0%, ACENTO_CLARO_50 38%, #F6F5F6 72%)"
+      },
+      "tela_escura": {
+        "cor": "#070412",
+        "css": "radial-gradient(55% 5% at 50% 50%, ACENTO_70, transparent 72%), radial-gradient(85% 45% at 50% 50%, ACENTO_25, transparent 72%), ESCURO_TINGIDO"
+      },
+      "tinta": "tingida do acento (ex.: #281F49 no violeta, #0E2A6B no azul)",
+      "tinta_clara": "#F3F0FA",
+      "elementos": [
+        "sticker 3D com gráfico e seta",
+        "print de mapa/app em cartão",
+        "feixe de luz horizontal",
+        "texto que se escreve letra a letra",
+        "frase com 2 pesos (regular + bold)",
+        "reveal da marca na tela cheia"
+      ],
+      "tipografia": "sans geométrica limpa (Bricolage Grotesque 700/400), pesos misturados na mesma frase",
+      "luz": "gradiente diagonal do acento no claro; feixe do acento no escuro; um momento cheio no fim"
+    },
+    {
+      "id": "M5",
+      "nome": "Tipográfico Creme & Navy",
+      "referencia": "V04 (parte B)",
+      "tipo_ref": "motion puro (tipografia cinética)",
+      "medido": {
+        "tela_clara": "creme #EAE2D5–#EAE4D6",
+        "tela_escura": "navy #101C2C",
+        "tinta": "#121418 no creme; creme #F5EEE3 no navy",
+        "acento": "ouro #C29B58 na última palavra",
+        "tempo": "corte seco entre creme e navy a cada palavra-batida"
+      },
+      "tela_clara": {
+        "cor": "#EAE4D6",
+        "css": "#EAE4D6"
+      },
+      "tela_escura": {
+        "cor": "#101C2C",
+        "css": "#101C2C"
+      },
+      "tinta": "#121418",
+      "tinta_clara": "#F5EEE3",
+      "elementos": [
+        "uma palavra por batida, gigante, encostando nas bordas",
+        "apóstrofo/pontuação como elemento gráfico",
+        "corte seco entre as duas telas"
+      ],
+      "tipografia": "grotesca pesada em minúsculas (Archivo Black)",
+      "luz": "nenhuma: cor chapada e grão de papel a 3%"
+    },
+    {
+      "id": "M6",
+      "nome": "Palco",
+      "referencia": "V04 (parte A)",
+      "tipo_ref": "híbrido: a referência tem uma pessoa no palco; aqui o palco recebe um OBJETO (produto, orbe, ícone)",
+      "medido": {
+        "tela_escura": "#181919 / #0B0B0C com spot radial",
+        "tinta_clara": "#EDEDED",
+        "acento": "lima #D2DF3D–#DFFF12 (1,5% da tela) em cintilâncias e no ponto final"
+      },
+      "tela_clara": null,
+      "tela_escura": {
+        "cor": "#0B0B0C",
+        "css": "radial-gradient(55% 42% at 50% 36%, #2C2C2C 0%, #151515 45%, #060606 100%)"
+      },
+      "tinta": "#0B0B0C",
+      "tinta_clara": "#EDEDED",
+      "elementos": [
+        "moldura de vidro escuro arredondada atrás do objeto",
+        "cintilâncias (+, ×, ✦) no acento",
+        "ponto final colorido",
+        "palavra em serifa itálica",
+        "texto atrás do objeto"
+      ],
+      "tipografia": "Inter Tight 800 + Instrument Serif itálico na palavra de virada",
+      "luz": "spot de palco no centro; sombra no chão"
+    },
+    {
+      "id": "M0",
+      "nome": "Vidro OpenMind",
+      "referencia": "logo oficial",
+      "tipo_ref": "a marca (orbe de vidro, estrela de 4 pontas, anel)",
+      "medido": {
+        "tokens": "om.void #05080F · om.navy #0A1A33 · om.royal #114BC2 · om.blue #3178E6 · om.glow #4F93F5 · om.ice #A4CEFC · om.white #F4F8FF"
+      },
+      "tela_clara": {
+        "cor": "#F4F8FF",
+        "css": "radial-gradient(80% 38% at 50% 0%, rgba(164,206,252,.50), transparent 72%), #F4F8FF"
+      },
+      "tela_escura": {
+        "cor": "#05080F",
+        "css": "radial-gradient(42% 26% at 50% 44%, rgba(79,147,245,.36), transparent 72%), #05080F"
+      },
+      "tinta": "#05080F",
+      "tinta_clara": "#F4F8FF",
+      "elementos": [
+        "orbe de vidro",
+        "anel orbital inclinado",
+        "estrela de 4 pontas",
+        "reflexo gelo"
+      ],
+      "tipografia": "Inter Tight 700 + Instrument Serif itálico",
+      "luz": "glow om.glow atrás do orbe; reflexo om.ice no vidro",
+      "limite": "end card de TODO vídeo; como mundo do vídeo inteiro, no máximo 1 a cada 6 posts"
+    }
+  ],
+  "acentos": {
+    "azul": {
+      "nome": "Azul OpenMind",
+      "preenchimento": "#3178E6",
+      "texto_no_claro": "#114BC2",
+      "no_escuro": "#4F93F5",
+      "claro": "#A4CEFC",
+      "escuro_tingido": "#071533",
+      "assuntos": [
+        "produto",
+        "IA",
+        "solução",
+        "clique",
+        "tecnologia",
+        "confiança",
+        "como funciona"
+      ],
+      "medido": "V11 #2157C3 / #226EC1 (solução e botão)"
+    },
+    "vermelho": {
+      "nome": "Vermelho Dor",
+      "preenchimento": "#E00011",
+      "texto_no_claro": "#C8102E",
+      "no_escuro": "#EE2D2D",
+      "claro": "#F2B8AD",
+      "escuro_tingido": "#0C0000",
+      "assuntos": [
+        "dor",
+        "perda",
+        "concorrente",
+        "erro",
+        "urgência",
+        "pare",
+        "procura"
+      ],
+      "medido": "V11 #DB0A24 (perda) · V03 #EA4243/#EE2B2B"
+    },
+    "verde": {
+      "nome": "Verde Venda",
+      "preenchimento": "#25D366",
+      "texto_no_claro": "#0B8A3C",
+      "no_escuro": "#41D352",
+      "claro": "#CDF3D9",
+      "escuro_tingido": "#050806",
+      "assuntos": [
+        "venda",
+        "fechar",
+        "dinheiro",
+        "confirmado",
+        "mensagem respondida",
+        "crescimento"
+      ],
+      "medido": "V11 #25F06B/#32DF3B · V09 #41D352/#33B231"
+    },
+    "violeta": {
+      "nome": "Violeta Marca",
+      "preenchimento": "#593CEC",
+      "texto_no_claro": "#593CEC",
+      "no_escuro": "#7159EB",
+      "claro": "#D7B9F5",
+      "escuro_tingido": "#070412",
+      "assuntos": [
+        "marca",
+        "marketing",
+        "visibilidade",
+        "agência",
+        "posicionamento"
+      ],
+      "medido": "V10 #5335EB · cheio #7159EB"
+    },
+    "lima": {
+      "nome": "Lima Palco",
+      "preenchimento": "#DFFF12",
+      "texto_no_claro": null,
+      "no_escuro": "#DFFF12",
+      "claro": "#F4FFB8",
+      "escuro_tingido": "#0B0B0C",
+      "assuntos": [
+        "energia",
+        "valor × preço",
+        "ousadia",
+        "criatividade"
+      ],
+      "medido": "V04A #D2DF3D–#DFFF12",
+      "regra": "só no escuro"
+    },
+    "ouro": {
+      "nome": "Ouro",
+      "preenchimento": "#C29B58",
+      "texto_no_claro": "#8A6A2E",
+      "no_escuro": "#C29B58",
+      "claro": "#EAE4D6",
+      "escuro_tingido": "#101C2C",
+      "assuntos": [
+        "premium",
+        "manifesto",
+        "valores",
+        "autoridade"
+      ],
+      "medido": "V04B #C29B58"
+    },
+    "amarelo": {
+      "nome": "Amarelo Alívio",
+      "preenchimento": "#F4D817",
+      "texto_no_claro": null,
+      "no_escuro": "#F4D817",
+      "claro": "#FFF4B0",
+      "escuro_tingido": "#0B0A02",
+      "assuntos": [
+        "alívio",
+        "alegria",
+        "ideia",
+        "resultado humano"
+      ],
+      "medido": "V09 #F4D817 (emoji)",
+      "regra": "objeto/emoji ou marca-texto atrás de texto preto; nunca texto amarelo no branco"
+    },
+    "turquesa": {
+      "nome": "Turquesa Você",
+      "preenchimento": "#22D7D0",
+      "texto_no_claro": null,
+      "no_escuro": "#22D7D0",
+      "claro": "#B3F5F3",
+      "escuro_tingido": "#021212",
+      "assuntos": [
+        "você",
+        "o cliente",
+        "falar direto com a pessoa"
+      ],
+      "medido": "V09 #22D7D0",
+      "regra": "só a palavra 'você' gigante (≥ 120 px, 800) no branco"
+    }
+  },
+  "combos": [
+    {
+      "id": "C01",
+      "nome": "Gelo Azul",
+      "mundo": "M1",
+      "acento": "azul",
+      "fidelidade": "fiel ao V11",
+      "assuntos": [
+        "produto",
+        "IA",
+        "tutorial",
+        "como funciona"
+      ],
+      "roteiro": "dor (escura + vermelho) → solução (gelo + azul) → resultado (gelo + verde) → CTA (gelo + botão azul)",
+      "templates": [
+        "T06",
+        "T02"
+      ],
+      "exemplo": {
+        "kicker": "pergunta sincera",
+        "titulo": "Você ainda responde",
+        "palavra": "à mão?",
+        "cta": "Saiba mais"
+      }
+    },
+    {
+      "id": "C02",
+      "nome": "Gelo Alerta",
+      "mundo": "M1",
+      "acento": "vermelho",
+      "fidelidade": "V11 (as cenas de perda) como cor do vídeo",
+      "assuntos": [
+        "erro comum",
+        "perda",
+        "concorrente",
+        "pare de"
+      ],
+      "roteiro": "alerta (escura + vermelho) → explicação (gelo + tinta) → virada (gelo + azul no ✦/cursor) → CTA",
+      "templates": [
+        "T06",
+        "T01"
+      ],
+      "exemplo": {
+        "kicker": "atenção",
+        "titulo": "Cada minuto parado",
+        "palavra": "custa caro.",
+        "cta": "Veja como"
+      }
+    },
+    {
+      "id": "C03",
+      "nome": "Gelo Verde",
+      "mundo": "M1",
+      "acento": "verde",
+      "fidelidade": "V11 (pílulas e 'venda') como cor do vídeo",
+      "assuntos": [
+        "vendas",
+        "dinheiro",
+        "resultado",
+        "fechamento"
+      ],
+      "roteiro": "pergunta (gelo) → passos (escura navy + pílulas) → ganho (gelo + verde) → CTA",
+      "templates": [
+        "T06",
+        "T02"
+      ],
+      "exemplo": {
+        "kicker": "sem equipe gigante",
+        "titulo": "nenhuma venda",
+        "palavra": "esfriando.",
+        "cta": "Quero isso"
+      }
+    },
+    {
+      "id": "C04",
+      "nome": "Halo Vermelho",
+      "mundo": "M2",
+      "acento": "vermelho",
+      "fidelidade": "fiel ao V03",
+      "assuntos": [
+        "serviço",
+        "agendamento",
+        "procura",
+        "oferta"
+      ],
+      "roteiro": "procura (escura + horizonte vermelho) → resposta (clara quente + halo) → prova (cartões) → botão vermelho clicado",
+      "templates": [
+        "T06"
+      ],
+      "exemplo": {
+        "kicker": "ainda procurando?",
+        "titulo": "Procure",
+        "palavra": "menos.",
+        "cta": "Agendar"
+      }
+    },
+    {
+      "id": "C05",
+      "nome": "Halo Azul",
+      "mundo": "M2",
+      "acento": "azul",
+      "fidelidade": "adaptação OpenMind do V03",
+      "assuntos": [
+        "produto",
+        "busca",
+        "descoberta",
+        "lançamento de recurso"
+      ],
+      "roteiro": "pergunta (escura + horizonte azul) → resposta (clara fria + halo azul) → botão azul",
+      "templates": [
+        "T06",
+        "T10"
+      ],
+      "exemplo": {
+        "kicker": "e se fosse",
+        "titulo": "simples",
+        "palavra": "assim?",
+        "cta": "Testar"
+      }
+    },
+    {
+      "id": "C06",
+      "nome": "Brilho Verde",
+      "mundo": "M3",
+      "acento": "verde",
+      "fidelidade": "fiel ao V09",
+      "assuntos": [
+        "atendimento",
+        "mensagens",
+        "agenda cheia",
+        "confirmação"
+      ],
+      "roteiro": "você (branco + turquesa) → dor (preto, emoji gelo) → solução (preto + brilho verde) → alívio (branco + emoji) → CTA (preto + ícone verde)",
+      "templates": [
+        "T06"
+      ],
+      "exemplo": {
+        "kicker": "e se",
+        "titulo": "cada mensagem",
+        "palavra": "virasse venda?",
+        "cta": "Fale agora"
+      }
+    },
+    {
+      "id": "C07",
+      "nome": "Brilho Azul",
+      "mundo": "M3",
+      "acento": "azul",
+      "fidelidade": "adaptação OpenMind do V09",
+      "assuntos": [
+        "IA",
+        "automação",
+        "agente",
+        "bastidores do produto"
+      ],
+      "roteiro": "você (branco) → dor (preto) → solução (preto + brilho azul) → alívio (branco) → CTA (preto + orbe/ícone azul)",
+      "templates": [
+        "T06",
+        "T10"
+      ],
+      "exemplo": {
+        "kicker": "enquanto",
+        "titulo": "você dorme,",
+        "palavra": "ela responde.",
+        "cta": "Conheça"
+      }
+    },
+    {
+      "id": "C08",
+      "nome": "Gradiente Violeta",
+      "mundo": "M4",
+      "acento": "violeta",
+      "fidelidade": "fiel ao V10",
+      "assuntos": [
+        "marketing",
+        "marca",
+        "visibilidade"
+      ],
+      "roteiro": "pergunta (clara) → dor (escura violeta) → solução (gradiente) → serviços (escura + feixe) → reveal cheio violeta → end card",
+      "templates": [
+        "T06",
+        "T09"
+      ],
+      "exemplo": {
+        "kicker": "quem impacta,",
+        "titulo": "marca forte não",
+        "palavra": "pede desconto.",
+        "cta": "Fale com a gente"
+      },
+      "limite": "violeta no máximo 1 a cada 8 posts"
+    },
+    {
+      "id": "C09",
+      "nome": "Gradiente Gelo",
+      "mundo": "M4",
+      "acento": "azul",
+      "fidelidade": "adaptação OpenMind do V10",
+      "assuntos": [
+        "marca OpenMind",
+        "proposta",
+        "visão",
+        "lançamento"
+      ],
+      "roteiro": "pergunta (clara) → dor (escura azul) → solução (gradiente gelo) → recursos (escura + feixe azul) → reveal cheio om.blue → end card",
+      "templates": [
+        "T06",
+        "T09",
+        "T10"
+      ],
+      "exemplo": {
+        "kicker": "o que importa,",
+        "titulo": "na frente de",
+        "palavra": "quem importa.",
+        "cta": "Saiba mais"
+      }
+    },
+    {
+      "id": "C10",
+      "nome": "Creme & Ouro",
+      "mundo": "M5",
+      "acento": "ouro",
+      "fidelidade": "fiel ao V04 (parte B)",
+      "assuntos": [
+        "manifesto",
+        "valores",
+        "posicionamento"
+      ],
+      "roteiro": "palavra preta no creme → palavra creme no navy → palavra final em ouro",
+      "templates": [
+        "T09"
+      ],
+      "exemplo": {
+        "kicker": "menos",
+        "titulo": "ruído.",
+        "palavra": "clareza.",
+        "cta": ""
+      }
+    },
+    {
+      "id": "C11",
+      "nome": "Palco Lima",
+      "mundo": "M6",
+      "acento": "lima",
+      "fidelidade": "V04 (parte A) com objeto no lugar da pessoa",
+      "assuntos": [
+        "opinião forte",
+        "valor × preço",
+        "provocação"
+      ],
+      "roteiro": "palco escuro → frase com palavra em serifa itálica lima → palavra gigante com ponto lima → troca de palavra no mesmo lugar",
+      "templates": [
+        "T05",
+        "T09"
+      ],
+      "exemplo": {
+        "kicker": "barato",
+        "titulo": "cansa.",
+        "palavra": "valor fica.",
+        "cta": ""
+      }
+    },
+    {
+      "id": "C12",
+      "nome": "Vidro OpenMind",
+      "mundo": "M0",
+      "acento": "azul",
+      "fidelidade": "a marca",
+      "assuntos": [
+        "institucional",
+        "end card",
+        "manifesto da marca"
+      ],
+      "roteiro": "escuro com o orbe → frase com serifa itálica → anel → end card",
+      "templates": [
+        "T10"
+      ],
+      "exemplo": {
+        "kicker": "o futuro",
+        "titulo": "é feito de",
+        "palavra": "clareza.",
+        "cta": "OpenMind"
+      },
+      "limite": "vídeo inteiro no máximo 1 a cada 6 posts"
+    }
+  ]
+}

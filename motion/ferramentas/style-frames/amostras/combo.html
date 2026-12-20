@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Amostra de combo de cor · ÓRBITA</title>
+<!--
+  Renderiza 4 quadros-chave (540×960 cada) do roteiro de cor de um combo de combos-de-cor.json.
+  Uso: ?id=C01 … C12 (servido a partir de motion/ por render-amostras.js).
+  Regras que esta página demonstra: tela neutra + 1 acento pequeno por cena; a cor muda conforme o que acontece
+  (dor, solução, ganho, CTA); luz no lugar de mais cor; ✦ e cursor em om.blue. Copy ILUSTRATIVA, sem fatos da OpenMind.
+  Proibido aqui (anti-referência do perfil antigo): ícone de app 3D, relógio noturno, selo vermelho de contador,
+  peso misturado na mesma frase, sublinhado de pincel, tela inteira azul chapada.
+-->
+<link rel="stylesheet" href="../lib/fontes.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #1b1b1b; display: flex; width: 2160px; height: 960px; overflow: hidden; }
+  .q { position: relative; width: 540px; height: 960px; overflow: hidden; flex: none; }
+  .a { position: absolute; }
+  .nw { white-space: nowrap; }
+  .grao::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  .vc { background: rgba(255,255,255,.78); border: 1px solid rgba(255,255,255,.96);
+    box-shadow: 0 30px 60px rgba(16,20,40,.11), 0 6px 16px rgba(16,20,40,.06), inset 0 1px 0 #fff; backdrop-filter: blur(10px); }
+  .ve { background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.035)); border: 1px solid rgba(255,255,255,.15);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 24px 60px rgba(0,0,0,.55); backdrop-filter: blur(10px); }
+</style>
+</head>
+<body>
+<script>
+const OM_BLUE = "#3178E6", OM_GLOW = "#4F93F5";
+const hexRgb = h => { h = h.replace("#", ""); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); };
+const rgba = (h, a) => { const [r, g, b] = hexRgb(h); return `rgba(${r},${g},${b},${a})`; };
+const mix = (a, b, t) => { const x = hexRgb(a), y = hexRgb(b); return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join(""); };
+let A, M;
+
+// ------------------------------------------------------------------ peças
+const estrela = (cor, t = 26, brilho = false) => `<svg width="${t}" height="${t}" viewBox="0 0 24 24" style="display:block;${brilho ? `filter:drop-shadow(0 0 ${t / 3}px ${rgba(cor, .9)})` : ""}"><path fill="${cor}" d="M12 0C12.9 7.6 16.4 11.1 24 12C16.4 12.9 12.9 16.4 12 24C11.1 16.4 7.6 12.9 0 12C7.6 11.1 11.1 7.6 12 0Z"/></svg>`;
+const cursor = (t = 38) => `<svg width="${t}" height="${t}" viewBox="0 0 24 24" style="display:block;filter:drop-shadow(0 5px 8px rgba(0,0,0,.3))"><path d="M4 2l15 9.5-6.4 1.3 3.8 7.4-3 1.5-3.8-7.4L4 18.5z" fill="${OM_BLUE}" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+const em = (txt, cor, extra = "") => `<span style="color:${cor};${extra}">${txt}</span>`;
+const at = (x, y, html, css = "") => `<div class="a" style="left:${x}px;top:${y}px;${css}">${html}</div>`;
+
+// título: linhas com <br>; data-fit encolhe até caber na largura
+function titulo({ x = 44, y, w = 452, linhas, fonte, peso = 800, tam = 64, cor, lh = 1.02, track = -0.02, centro = false, italico = false, sombra = "" }) {
+  const pos = centro ? `left:270px;transform:translateX(-50%);text-align:center;` : `left:${x}px;`;
+  return `<div class="a nw" data-fit="${w}" style="${pos}top:${y}px;display:inline-block;font-family:${fonte};font-weight:${peso};font-size:${tam}px;line-height:${lh};letter-spacing:${track}em;color:${cor};${italico ? "font-style:italic;" : ""}${sombra ? `text-shadow:${sombra};` : ""}">${linhas.join("<br>")}</div>`;
+}
+function chat({ x = 48, y, w = 444, tema = "claro", nome = "Cliente", msgs, digitando = false }) {
+  const c = tema === "claro";
+  let h = `<div style="display:flex;align-items:center;gap:14px;padding:20px 22px;border-bottom:1px solid ${c ? "#E8E9EE" : "rgba(255,255,255,.08)"}">
+    <div style="width:44px;height:44px;border-radius:50%;background:${c ? "linear-gradient(135deg,#DCDFE6,#C2C7D1)" : "linear-gradient(135deg,#3B404B,#23272F)"};display:flex;align-items:center;justify-content:center;font:700 18px 'Inter Variable';color:${c ? "#4A4F5C" : "#C9CED8"}">${nome[0]}</div>
+    <div><div style="font:600 20px 'Inter Variable';color:${c ? "#14161C" : "#F4F6FA"}">${nome}</div><div style="font:500 14px 'Inter Variable';color:${c ? "#8A8F9C" : "rgba(255,255,255,.45)"}">online</div></div></div>
+    <div style="padding:20px 18px 24px;display:flex;flex-direction:column;gap:12px">`;
+  for (const m of msgs) {
+    const nos = m.de === "nos";
+    const bg = nos ? (m.cor || "#14161C") : (c ? "#EEF0F4" : "rgba(255,255,255,.10)");
+    const fg = nos ? (m.corTexto || "#FFFFFF") : (c ? "#1B1E26" : "#EEF1F6");
+    h += `<div style="align-self:${nos ? "flex-end" : "flex-start"};max-width:80%;background:${bg};color:${fg};font:500 21px/1.32 'Inter Variable';padding:13px 18px;border-radius:${nos ? "22px 22px 6px 22px" : "22px 22px 22px 6px"};${nos && m.cor ? `box-shadow:0 10px 24px ${rgba(m.cor, .25)}` : ""}">${m.txt}</div>`;
+    if (m.tag) h += `<div style="align-self:${nos ? "flex-end" : "flex-start"};display:flex;align-items:center;gap:9px;font:600 16px 'Inter Variable';color:${m.tag.cor}"><span style="width:9px;height:9px;border-radius:50%;background:${m.tag.cor};box-shadow:0 0 10px ${rgba(m.tag.cor, .8)}"></span>${m.tag.txt}</div>`;
+  }
+  if (digitando) h += `<div style="align-self:flex-start;background:${c ? "#EEF0F4" : "rgba(255,255,255,.1)"};border-radius:22px;padding:17px 18px;display:flex;gap:6px">${[0, 1, 2].map(i => `<span style="width:9px;height:9px;border-radius:50%;background:${c ? "#9AA0AD" : "rgba(255,255,255,.5)"};opacity:${1 - i * .25}"></span>`).join("")}</div>`;
+  return `<div class="a ${c ? "vc" : "ve"}" style="left:${x}px;top:${y}px;width:${w}px;border-radius:30px;overflow:hidden">${h}</div></div>`;
+}
+function busca({ x = 44, y, w = 452, tema = "escuro", texto, caret }) {
+  const c = tema === "claro", ic = c ? "#6A6F7C" : "rgba(255,255,255,.65)";
+  return `<div class="a ${c ? "vc" : "ve"}" style="left:${x}px;top:${y}px;width:${w}px;height:86px;border-radius:999px;display:flex;align-items:center;gap:16px;padding:0 30px;font:500 24px 'Inter Tight Variable';color:${c ? "#2A2D35" : "rgba(255,255,255,.9)"}">
+    <svg width="28" height="28" viewBox="0 0 24 24" style="flex:none"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="${ic}" stroke-width="2.4"/><path d="M15.5 15.5l5 5" stroke="${ic}" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="nw">${texto}</span><span style="flex:none;width:3px;height:30px;background:${caret};border-radius:2px;box-shadow:0 0 10px ${rgba(caret, .8)}"></span></div>`;
+}
+function pilulas({ y, itens, ativo, cor, corTexto = "#FFFFFF", larg = 330, passo = 106 }) {
+  return itens.map((t, i) => {
+    const on = i === ativo, x = 270 - (larg - i * 10) / 2;
+    return `<div class="a ${on ? "" : "ve"}" style="left:${x}px;top:${y + i * passo}px;width:${larg - i * 10}px;height:82px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:700 30px 'Montserrat Variable';letter-spacing:-.01em;color:${on ? corTexto : "rgba(255,255,255,.80)"};${on ? `background:linear-gradient(180deg,${mix(cor, "#FFFFFF", .2)},${cor});box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 16px 44px ${rgba(cor, .55)}` : ""}">${t}</div>`;
+  }).join("");
+}
+function confirmacao({ x = 48, y, w = 444, cor, titulo: t, sub }) {
+  return `<div class="a vc" style="left:${x}px;top:${y}px;width:${w}px;border-radius:28px;padding:26px;display:flex;gap:20px;align-items:center">
+    <div style="flex:none;width:66px;height:66px;border-radius:50%;background:linear-gradient(180deg,${mix(cor, "#FFFFFF", .15)},${cor});display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px ${rgba(cor, .35)}"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><div style="font:700 26px 'Inter Variable';color:#14161C">${t}</div><div style="font:500 18px 'Inter Variable';color:#7A7F8C;margin-top:5px">${sub}</div></div></div>`;
+}
+function botao({ x, y, w = 300, texto, cor, corTexto = "#FFFFFF", fonte = "'Inter Tight Variable'", anel = true, check = false }) {
+  return `<div class="a nw" style="left:${x}px;top:${y}px;width:${w}px;height:84px;border-radius:999px;background:linear-gradient(180deg,${mix(cor, "#FFFFFF", .14)},${cor});color:${corTexto};display:flex;align-items:center;justify-content:center;gap:10px;font:700 28px ${fonte};box-shadow:0 18px 40px ${rgba(cor, .36)},inset 0 1px 0 rgba(255,255,255,.35);${anel ? `outline:3px solid ${rgba(cor, .25)};outline-offset:10px;` : ""}">${texto}${check ? `<svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>` : ""}</div>`;
+}
+function inbox({ y, cor }) {
+  const rs = [["M", "Qual o valor?", "agora", true], ["R", "Tem para hoje?", "2 min"], ["A", "Aceita cartão?", "5 min"], ["J", "Faz entrega?", "9 min"]];
+  return `<div class="a vc" style="left:48px;top:${y}px;width:444px;border-radius:28px;padding:8px 0">${rs.map(([i, t, h, nova], k) => `
+    <div style="display:flex;align-items:center;gap:16px;padding:17px 22px;${k ? "border-top:1px solid #ECEDF1" : ""}">
+      <div style="flex:none;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#E2E5EB,#CBD0D9);display:flex;align-items:center;justify-content:center;font:700 18px 'Inter Variable';color:#4A4F5C">${i}</div>
+      <div style="flex:1;font:${nova ? 700 : 500} 21px 'Inter Variable';color:#1B1E26">${t}</div>
+      <div style="font:500 15px 'Inter Variable';color:#9A9EA8">${h}</div>${nova ? `<span style="width:12px;height:12px;border-radius:50%;background:${cor};box-shadow:0 0 0 4px ${rgba(cor, .18)}"></span>` : ""}</div>`).join("")}</div>`;
+}
+function linhaDoTempo({ y, cor }) {
+  const ns = ["pergunta", "compara", "decide"];
+  return `<div class="a" style="left:98px;top:${y + 27}px;width:344px;height:3px;background:#D3D6DC"></div>` + ns.map((t, i) => `
+    <div class="a" style="left:${98 + i * 172 - 28}px;top:${y}px;width:56px;height:56px;border-radius:50%;${i === 0 ? "background:#14161C" : "background:#F3F3F3;border:3px solid #C9CCD3"}">
+      <div style="position:absolute;left:50%;transform:translateX(-50%);top:72px;font:600 20px 'Inter Variable';color:#4A4F5C;white-space:nowrap">${t}</div>
+      ${i === 0 ? `<div style="position:absolute;left:40px;top:-4px;width:18px;height:18px;border-radius:50%;background:${cor};box-shadow:0 0 0 4px #F3F3F3"></div><div style="position:absolute;left:50%;transform:translateX(-50%);top:-40px;font:700 15px 'Inter Variable';letter-spacing:.16em;color:${cor}">AGORA</div>` : ""}</div>`).join("");
+}
+function calendario({ x = 60, y, w = 420, cor }) {
+  let cel = "";
+  for (let d = 1; d <= 28; d++) {
+    const sel = d === 17, ocup = [9, 10, 15, 22, 23].includes(d);
+    cel += `<div style="height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font:600 18px 'Inter Tight Variable';${sel ? `background:${cor};color:#fff;box-shadow:0 8px 18px ${rgba(cor, .35)}` : ocup ? "color:#BFC2CA;text-decoration:line-through" : "color:#2B2E36"}">${d}</div>`;
+  }
+  return `<div class="a vc" style="left:${x}px;top:${y}px;width:${w}px;border-radius:30px;padding:26px 24px">
+    <div style="display:flex;justify-content:space-between;align-items:center;font:700 23px 'Inter Tight Variable';color:#14161C;margin-bottom:16px"><span>Fevereiro</span><span style="font-weight:500;color:#A0A4AD;letter-spacing:.3em">‹ ›</span></div>
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font:600 14px 'Inter Tight Variable';color:#A0A4AD;text-align:center;margin-bottom:8px">${"DSTQQSS".split("").map(d => `<div>${d}</div>`).join("")}</div>
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px">${cel}</div></div>`;
+}
+function leque({ y }) {
+  const cs = [["Consulta", "radial-gradient(60% 50% at 30% 30%,#FFE3CF,transparent),linear-gradient(150deg,#F5B892,#DE7651)"], ["Aula", "radial-gradient(60% 50% at 70% 25%,#56709F,transparent),linear-gradient(150deg,#2D3A57,#141C33)"],
+    ["Corte", "radial-gradient(60% 50% at 40% 30%,#FFF7E6,transparent),linear-gradient(150deg,#EBDFC4,#C7B184)"], ["Visita", "radial-gradient(60% 50% at 60% 30%,#D6F3EC,transparent),linear-gradient(150deg,#94D3C5,#367F80)"]];
+  return cs.map(([t, g], i) => `<div class="a" style="left:${46 + i * 88}px;top:${y + Math.abs(i - 1.5) * 24}px;width:182px;height:242px;border-radius:22px;background:${g};border:6px solid #fff;box-shadow:0 26px 50px rgba(60,30,20,.17);transform:rotate(${(i - 1.5) * 8}deg)">
+    <div style="position:absolute;left:10px;top:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:5px 10px;font:600 13px 'Inter Tight Variable';color:#1A1C22">${t}</div></div>`).join("");
+}
+function horarios({ y, cor, sel = 1 }) {
+  return `<div class="a" style="left:0;right:0;top:${y}px;display:flex;justify-content:center;gap:14px">${["09:00", "10:30", "14:00"].map((h, i) => `<div style="padding:15px 24px;border-radius:18px;font:600 23px 'Inter Tight Variable';${i === sel ? `background:${rgba(cor, .1)};color:${cor};border:2px solid ${cor}` : "background:rgba(255,255,255,.75);color:#2B2E36;border:2px solid rgba(20,22,28,.07)"}">${h}</div>`).join("")}</div>`;
+}
+function resultados({ y, cor }) {
+  const rs = [["Pedidos de hoje", "organizados por horário"], ["Conversas abertas", "esperando resposta"], ["Lembretes", "para enviar amanhã"]];
+  return `<div class="a vc" style="left:48px;top:${y}px;width:444px;border-radius:28px;padding:8px 0;overflow:hidden">${rs.map(([t, s], i) => `
+    <div style="display:flex;align-items:center;gap:16px;padding:19px 24px;${i ? "border-top:1px solid #ECEDF1;" : `box-shadow:inset 5px 0 0 ${cor};background:${rgba(cor, .05)};`}">
+      <div style="flex:none;width:46px;height:46px;border-radius:14px;background:${i ? "#F1F2F5" : rgba(cor, .13)};display:flex;align-items:center;justify-content:center"><div style="width:18px;height:18px;border-radius:5px;border:2.5px solid ${i ? "#A3A8B3" : cor}"></div></div>
+      <div><div style="font:600 23px 'Inter Tight Variable';color:#14161C">${t}</div><div style="font:500 17px 'Inter Tight Variable';color:#8A8F9C">${s}</div></div></div>`).join("")}</div>`;
+}
+function passos({ y, cor, ativo = 1, itens }) {
+  return itens.map((t, i) => `<div class="a vc" style="left:48px;top:${y + i * 122}px;width:444px;height:98px;border-radius:26px;display:flex;align-items:center;gap:20px;padding:0 24px">
+    <div style="flex:none;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 22px 'Inter Tight Variable';${i === ativo ? `background:${cor};color:#fff;box-shadow:0 8px 18px ${rgba(cor, .35)}` : "background:#EEF0F4;color:#4A4F5C"}">${i + 1}</div>
+    <div style="font:600 25px 'Inter Tight Variable';color:#14161C">${t}</div></div>`).join("");
+}
+function naoLidas(y) {
+  return [0, 1, 2, 3].map(i => `<div class="a" style="left:48px;top:${y + i * 88}px;width:${400 - i * 42}px;height:66px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;gap:14px;padding:0 20px">
+    <span style="width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.32)"></span><span style="height:10px;width:${190 - i * 22}px;border-radius:5px;background:rgba(255,255,255,.16)"></span></div>`).join("");
+}
+function anelCheck({ x, y, d, cor }) {
+  return `<div class="a" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;border-radius:50%;border:9px solid ${cor};box-shadow:0 0 44px ${rgba(cor, .8)}, inset 0 0 40px ${rgba(cor, .45)};display:flex;align-items:center;justify-content:center">
+    <svg width="${d * .48}" height="${d * .48}" viewBox="0 0 24 24" style="filter:drop-shadow(0 0 7px ${cor})"><path d="M4.5 12.5l5 5L19.5 6.5" fill="none" stroke="${cor}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+}
+function fluxo(cor) {
+  const ns = [["mensagem", 190, false], ["IA", 430, true], ["resposta", 670, false]];
+  let h = `<div class="a" style="left:268px;top:250px;width:4px;height:420px;background:linear-gradient(180deg,${rgba(cor, .15)},${cor},${rgba(cor, .15)});box-shadow:0 0 16px ${rgba(cor, .9)}"></div>`;
+  for (const [t, y, ia] of ns) {
+    h += ia ? `<div class="a" style="left:190px;top:${y - 80}px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 50% 40%,${mix(cor, "#FFFFFF", .3)},${cor} 55%,${mix(cor, "#000000", .45)});box-shadow:0 0 70px ${rgba(cor, .85)};display:flex;align-items:center;justify-content:center">${estrela("#F4F8FF", 54, true)}</div>`
+      : `<div class="a ve nw" style="left:270px;transform:translateX(-50%);top:${y - 34}px;padding:18px 34px;border-radius:999px;font:700 26px 'Montserrat Variable';color:rgba(255,255,255,.85)">${t}</div>`;
+  }
+  return h;
+}
+function botaoBrilho({ y, texto, cor }) {
+  return `<div class="a nw" style="left:270px;transform:translateX(-50%);top:${y}px;padding:24px 56px;border-radius:999px;border:3px solid ${cor};color:${cor};font:800 34px 'Montserrat Variable';background:${rgba(cor, .08)};box-shadow:0 0 34px ${rgba(cor, .55)}, inset 0 0 22px ${rgba(cor, .35)};text-shadow:0 0 14px ${rgba(cor, .8)}">${texto}</div>`;
+}
+function balaoLinha({ x, y, t, cor }) {
+  return `<svg class="a" style="left:${x}px;top:${y}px;filter:drop-shadow(0 0 14px ${rgba(cor, .9)})" width="${t}" height="${t}" viewBox="0 0 24 24"><path d="M12 3.5c-4.9 0-8.5 3.3-8.5 7.6 0 2.2 1 4.2 2.7 5.6L5.4 20.5l4-1.8c.8.2 1.7.3 2.6.3 4.9 0 8.5-3.3 8.5-7.6S16.9 3.5 12 3.5z" fill="none" stroke="${cor}" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
+}
+function mapa({ x = 70, y, w = 400, h = 250, cor }) {
+  return `<div class="a vc" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:28px;overflow:hidden">
+    <div style="position:absolute;inset:0;background:linear-gradient(28deg,transparent 47%,#FFFFFF 47% 52%,transparent 52%),linear-gradient(-62deg,transparent 46%,#FFFFFF 46% 50%,transparent 50%),linear-gradient(90deg,transparent 72%,#FFFFFF 72% 75%,transparent 75%),radial-gradient(130px 90px at 18% 82%,#DDEFD9,transparent 70%),radial-gradient(110px 70px at 86% 18%,#DCE9F7,transparent 70%),#ECEEF2"></div>
+    <div style="position:absolute;left:${w / 2 - 46}px;top:${h / 2 + 10}px;width:92px;height:20px;border-radius:50%;background:radial-gradient(${rgba(cor, .32)},transparent 70%)"></div>
+    <div style="position:absolute;left:${w / 2 - 25}px;top:${h / 2 - 58}px;width:50px;height:50px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:${cor};box-shadow:0 10px 22px ${rgba(cor, .45)}"><div style="position:absolute;left:16px;top:16px;width:18px;height:18px;border-radius:50%;background:#fff"></div></div>
+    <div style="position:absolute;left:18px;bottom:16px;background:#fff;border-radius:999px;padding:8px 15px;font:600 16px 'Inter Variable';color:#2B2E36;box-shadow:0 6px 14px rgba(0,0,0,.08)">perto de você</div></div>`;
+}
+function chips({ y, itens, ativo, cor }) {
+  return `<div class="a" style="left:48px;top:${y}px;width:444px;display:grid;grid-template-columns:1fr 1fr;gap:16px">${itens.map((t, i) => `<div class="${i === ativo ? "" : "vc"}" style="height:96px;border-radius:26px;display:flex;align-items:center;justify-content:center;font:700 27px 'Bricolage Grotesque Variable';${i === ativo ? `background:linear-gradient(180deg,${mix(cor, "#FFFFFF", .15)},${cor});color:#fff;box-shadow:0 16px 34px ${rgba(cor, .35)}` : "color:#1B2540"}">${t}</div>`).join("")}</div>`;
+}
+function pilha({ y, cor }) {
+  const cs = [[86, y + 70, 368, .55, 0], [68, y + 36, 404, .8, 0], [48, y, 444, 1, 1]];
+  return cs.map(([x, yy, w, op, frente]) => `<div class="a vc" style="left:${x}px;top:${yy}px;width:${w}px;height:230px;border-radius:28px;opacity:${op};padding:28px">${frente ? `
+    <div style="display:flex;align-items:center;gap:14px"><div style="width:14px;height:14px;border-radius:50%;background:${cor};box-shadow:0 0 0 5px ${rgba(cor, .16)}"></div><div style="font:700 25px 'Bricolage Grotesque Variable';color:#0E2A6B">Prioridade de hoje</div></div>
+    <div style="margin-top:22px;height:14px;width:82%;border-radius:7px;background:#E4E8F0"></div><div style="margin-top:12px;height:14px;width:64%;border-radius:7px;background:#E4E8F0"></div>
+    <div style="margin-top:26px;display:inline-block;padding:9px 16px;border-radius:999px;background:${rgba(cor, .1)};color:${cor};font:700 17px 'Bricolage Grotesque Variable'">em destaque</div>` : ""}</div>`).join("");
+}
+function orbe(x, y, d) {
+  return `<div class="a" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px">
+    <div style="position:absolute;inset:-${d * .45}px;border-radius:50%;background:radial-gradient(circle,rgba(79,147,245,.30),transparent 60%)"></div>
+    <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 33% 27%,rgba(255,255,255,.95) 0 2.2%,rgba(255,255,255,.38) 6%,transparent 16%),radial-gradient(circle at 50% 112%,rgba(164,206,252,.95),transparent 52%),radial-gradient(circle at 50% 45%,#4F93F5 0%,#2B63CF 38%,#114BC2 62%,#0A1A33 100%);box-shadow:inset 0 -${d * .1}px ${d * .22}px rgba(5,8,15,.55),inset 0 ${d * .03}px ${d * .06}px rgba(255,255,255,.45),0 ${d * .12}px ${d * .3}px rgba(5,8,15,.6)"></div>
+    <div style="position:absolute;left:${d * .37}px;top:${d * .37}px">${estrela("#F4F8FF", d * .26, true)}</div>
+    <div style="position:absolute;left:${-d * .28}px;top:${d * .39}px;width:${d * 1.56}px;height:${d * .28}px;border-radius:50%;border:${Math.max(2, d * .014)}px solid rgba(164,206,252,.7);transform:rotate(-16deg);box-shadow:0 0 ${d * .06}px rgba(79,147,245,.55)"></div></div>`;
+}
+function palco() {
+  return `<div class="a" style="left:-80px;right:-80px;top:660px;height:170px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent)"></div>
+    <div class="a" style="left:70px;width:400px;top:-60px;height:800px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,0) 88%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);filter:blur(8px)"></div>`;
+}
+const brilhos = (cor, pts) => pts.map(([x, y, t, c]) => at(x, y, c, `font:700 ${t}px 'Inter Tight Variable';color:${cor};text-shadow:0 0 12px ${rgba(cor, .7)}`)).join("");
+
+// ------------------------------------------------------------------ fundos (do JSON)
+function resolver(css, ac) {
+  return css.replace(/ACENTO_ESCURO_(\d+)/g, (_, n) => rgba(mix(ac.preenchimento, "#000000", .55), n / 100))
+    .replace(/ACENTO_CLARO_50/g, mix(ac.claro, "#F6F5F6", .5)).replace(/ACENTO_CLARO/g, ac.claro)
+    .replace(/ACENTO_(\d+)/g, (_, n) => rgba(ac.preenchimento, n / 100)).replace(/ESCURO_TINGIDO/g, ac.escuro_tingido);
+}
+const F = {
+  m1c: () => M.M1.tela_clara.css,
+  m1e: t => M.M1.tela_escura.css_por_acento[t],
+  m2c: (ac, fria) => { let s = resolver(M.M2.tela_clara.css, ac); return fria ? s.replace("#F4E6E0", "#EAF0F8").replace("#F1F0EE", "#F3F5F8").replace("#F3E6E4)", "#ECF1F8)") : s; },
+  m2e: ac => resolver(M.M2.tela_escura.css, ac),
+  m4c: ac => resolver(M.M4.tela_clara.css, ac),
+  m4e: ac => resolver(M.M4.tela_escura.css, ac),
+  m6: () => M.M6.tela_escura.css,
+  m0c: () => M.M0.tela_clara.css,
+  m0e: () => M.M0.tela_escura.css,
+};
+
+// ------------------------------------------------------------------ os 12 roteiros (4 quadros-chave cada)
+const MONT = "'Montserrat Variable'", TIGHT = "'Inter Tight Variable'", BRIC = "'Bricolage Grotesque Variable'", ARCH = "'Archivo Black'", SERIF = "'Instrument Serif'";
+const TINTA = "#14161C";
+function roteiro(id) {
+  const az = A.azul, vm = A.vermelho, vd = A.verde, vi = A.violeta, li = A.lima, ou = A.ouro, tq = A.turquesa;
+  const R = {
+    C01: [
+      { papel: "DOR", fundo: F.m1e("perda"), tela: "#0C0000", acento: vm.no_escuro,
+        html: at(48, 196, "toda loja conhece isso", "font:600 22px 'Inter Variable';color:rgba(255,255,255,.55)")
+          + titulo({ y: 236, linhas: ["Pergunta simples,", "resposta que", em("demora.", vm.no_escuro)], fonte: MONT, tam: 60, cor: "#F4F6FA" })
+          + chat({ y: 520, tema: "escuro", msgs: [{ de: "eles", txt: "Ainda tem no tamanho M?", tag: { txt: "sem resposta", cor: vm.no_escuro } }] }) },
+      { papel: "SOLUÇÃO", fundo: F.m1c(), tela: "#F3F3F3", acento: az.preenchimento,
+        html: titulo({ y: 168, linhas: ["E se a resposta", "já estivesse", em("pronta?", az.texto_no_claro)], fonte: MONT, tam: 60, cor: TINTA })
+          + chat({ y: 470, msgs: [{ de: "eles", txt: "Ainda tem no tamanho M?" }, { de: "nos", txt: "Tem sim! Separo para retirar hoje?", cor: az.preenchimento }] }) },
+      { papel: "RESULTADO", fundo: F.m1c(), tela: "#F3F3F3", acento: vd.preenchimento,
+        html: confirmacao({ y: 300, cor: vd.preenchimento, titulo: "Pedido separado", sub: "retirada hoje · loja centro" })
+          + titulo({ y: 500, linhas: ["Conversa", "virou " + em("pedido.", vd.texto_no_claro)], fonte: MONT, tam: 66, cor: TINTA }) },
+      { papel: "CTA", fundo: F.m1c(), tela: "#F3F3F3", acento: az.preenchimento,
+        html: titulo({ y: 300, linhas: ["Quer ver", "por dentro?"], fonte: MONT, tam: 66, cor: TINTA })
+          + botao({ x: 120, y: 590, texto: "Saiba mais", cor: az.preenchimento, fonte: MONT }) + at(386, 640, cursor()) + at(454, 560, estrela(OM_BLUE, 26)) },
+    ],
+    C02: [
+      { papel: "ALERTA", fundo: F.m1e("perda"), tela: "#0C0000", acento: vm.no_escuro,
+        html: at(48, 268, `<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${vm.no_escuro};box-shadow:0 0 12px ${vm.no_escuro};margin-right:12px"></span>ERRO COMUM`, `font:700 19px 'Inter Variable';letter-spacing:.16em;color:${vm.no_escuro}`)
+          + titulo({ y: 310, linhas: ["Responder só", "no " + em("fim do dia.", vm.no_escuro)], fonte: MONT, tam: 62, cor: "#F4F6FA" }) },
+      { papel: "EXPLICAÇÃO", fundo: F.m1c(), tela: "#F3F3F3", acento: vm.preenchimento,
+        html: titulo({ y: 210, linhas: ["Quem pergunta", "está decidindo", "agora."], fonte: MONT, tam: 60, cor: TINTA }) + linhaDoTempo({ y: 600, cor: vm.preenchimento }) },
+      { papel: "VIRADA", fundo: F.m1c(), tela: "#F3F3F3", acento: OM_BLUE,
+        html: titulo({ y: 160, linhas: ["Responda enquanto", "o interesse existe."], fonte: MONT, tam: 44, cor: TINTA })
+          + chat({ y: 330, msgs: [{ de: "eles", txt: "Vocês entregam no sábado?" }, { de: "nos", txt: "Entregamos! Quer agendar?" }] }) + at(398, 600, cursor()) + at(462, 858, estrela(OM_BLUE, 24)) },
+      { papel: "CTA", fundo: F.m1c(), tela: "#F3F3F3", acento: vm.preenchimento,
+        html: titulo({ y: 290, linhas: ["Corrija isso", "esta semana."], fonte: MONT, tam: 62, cor: TINTA })
+          + botao({ x: 70, y: 570, w: 400, texto: "Ver o passo a passo", cor: vm.preenchimento, fonte: MONT }) + at(410, 624, cursor()) },
+    ],
+    C03: [
+      { papel: "PERGUNTA", fundo: F.m1c(), tela: "#F3F3F3", acento: vd.preenchimento,
+        html: titulo({ y: 160, linhas: ["Quantas conversas", "viram " + em("venda?", vd.texto_no_claro)], fonte: MONT, tam: 52, cor: TINTA }) + inbox({ y: 380, cor: vd.preenchimento }) },
+      { papel: "PASSOS", fundo: F.m1e("padrao"), tela: "#071533", acento: vd.preenchimento,
+        html: titulo({ y: 168, centro: true, w: 460, linhas: ["Do “oi”", "ao fechado:"], fonte: MONT, tam: 46, cor: "#F4F6FA", lh: 1.1 })
+          + pilulas({ y: 400, itens: ["responder", "entender", "propor", "fechar"], ativo: 3, cor: vd.preenchimento, corTexto: "#06210F" }) },
+      { papel: "GANHO", fundo: F.m1c(), tela: "#F3F3F3", acento: vd.preenchimento,
+        html: confirmacao({ y: 300, cor: vd.preenchimento, titulo: "Venda confirmada", sub: "pagamento recebido" })
+          + titulo({ y: 500, linhas: ["Nenhuma conversa", em("esquecida.", vd.texto_no_claro)], fonte: MONT, tam: 52, cor: TINTA }) },
+      { papel: "CTA", fundo: F.m1c(), tela: "#F3F3F3", acento: vd.preenchimento,
+        html: titulo({ y: 300, linhas: ["Quer isso", "na sua loja?"], fonte: MONT, tam: 64, cor: TINTA })
+          + botao({ x: 120, y: 590, texto: "Quero ver", cor: vd.preenchimento, corTexto: "#06210F", fonte: MONT }) + at(386, 640, cursor()) + at(454, 560, estrela(OM_BLUE, 26)) },
+    ],
+    C04: [
+      { papel: "PROCURA", fundo: F.m2e(vm), tela: "#121619", acento: vm.preenchimento,
+        html: titulo({ y: 300, linhas: ["Ainda procurando", "um horário livre?"], fonte: TIGHT, peso: 600, tam: 50, cor: "rgba(255,255,255,.92)", track: -0.035, lh: 1.08 })
+          + busca({ y: 500, texto: "horário livre amanhã", caret: vm.no_escuro }) },
+      { papel: "RESPOSTA", fundo: F.m2c(vm), tela: "#F3E6E4", acento: vm.texto_no_claro,
+        html: titulo({ y: 150, linhas: ["Agenda", em("aberta.", vm.texto_no_claro)], fonte: TIGHT, peso: 600, tam: 108, cor: "#121619", track: -0.05, lh: .96 }) + calendario({ y: 450, cor: vm.preenchimento }) },
+      { papel: "PROVA", fundo: F.m2c(vm), tela: "#F3E6E4", acento: "—",
+        html: leque({ y: 230 }) + titulo({ y: 650, centro: true, linhas: ["Escolha o serviço"], fonte: TIGHT, peso: 600, tam: 44, cor: "#121619", track: -0.03 }) },
+      { papel: "BOTÃO", fundo: F.m2c(vm), tela: "#F3E6E4", acento: vm.preenchimento,
+        html: titulo({ y: 290, centro: true, linhas: ["Escolha o horário"], fonte: TIGHT, peso: 600, tam: 44, cor: "#121619", track: -0.03 })
+          + horarios({ y: 390, cor: vm.preenchimento }) + botao({ x: 120, y: 540, texto: "Agendar", cor: vm.preenchimento, check: true }) + at(372, 594, cursor()) + at(464, 160, estrela(OM_BLUE, 26)) },
+    ],
+    C05: [
+      { papel: "PERGUNTA", fundo: F.m2e(az), tela: "#121619", acento: az.no_escuro,
+        html: titulo({ y: 300, linhas: ["E se fosse", "simples assim?"], fonte: TIGHT, peso: 600, tam: 52, cor: "rgba(255,255,255,.92)", track: -0.035, lh: 1.08 })
+          + busca({ y: 500, texto: "como organizar os pedidos", caret: az.no_escuro }) },
+      { papel: "RESPOSTA", fundo: F.m2c(az, true), tela: "#EAF0F8", acento: az.texto_no_claro,
+        html: titulo({ y: 150, linhas: ["Tudo num", em("lugar só.", az.texto_no_claro)], fonte: TIGHT, peso: 600, tam: 96, cor: "#121619", track: -0.05, lh: .98 }) + resultados({ y: 450, cor: az.preenchimento }) },
+      { papel: "COMO", fundo: F.m2c(az, true), tela: "#EAF0F8", acento: az.preenchimento,
+        html: titulo({ y: 200, linhas: ["Em três passos"], fonte: TIGHT, peso: 600, tam: 54, cor: "#121619", track: -0.035 })
+          + passos({ y: 320, cor: az.preenchimento, ativo: 1, itens: ["A pergunta chega", "A resposta sai", "Tudo fica registrado"] }) },
+      { papel: "BOTÃO", fundo: F.m2c(az, true), tela: "#EAF0F8", acento: az.preenchimento,
+        html: titulo({ y: 330, centro: true, linhas: ["Veja na prática"], fonte: TIGHT, peso: 600, tam: 50, cor: "#121619", track: -0.03 })
+          + botao({ x: 90, y: 470, w: 360, texto: "Ver como funciona", cor: az.preenchimento }) + at(380, 524, cursor()) + at(464, 160, estrela(OM_BLUE, 26)) },
+    ],
+    C06: [
+      { papel: "VOCÊ", fundo: "#FFFFFF", tela: "#FFFFFF", acento: tq.preenchimento,
+        html: titulo({ x: 30, y: 300, w: 480, linhas: ["você"], fonte: MONT, tam: 190, cor: tq.preenchimento, track: -0.055, lh: .9 })
+          + titulo({ y: 500, linhas: ["recebe mensagem", "o dia inteiro?"], fonte: MONT, tam: 50, cor: "#08080A" }) },
+      { papel: "DOR", fundo: "#010101", tela: "#010101", acento: "—",
+        html: titulo({ y: 200, linhas: ["e responde", "quando sobra", "tempo."], fonte: MONT, tam: 54, cor: "rgba(255,255,255,.62)" }) + naoLidas(520) },
+      { papel: "SOLUÇÃO", fundo: `radial-gradient(40% 24% at 50% 38%,${rgba(vd.no_escuro, .28)},transparent 72%),#010101`, tela: "#010101", acento: vd.no_escuro,
+        html: anelCheck({ x: 150, y: 250, d: 240, cor: vd.no_escuro })
+          + titulo({ y: 590, centro: true, linhas: ["respondido."], fonte: MONT, tam: 58, cor: vd.no_escuro, sombra: `0 0 22px ${rgba(vd.no_escuro, .7)}` })
+          + titulo({ y: 672, centro: true, w: 460, linhas: ["sem deixar ninguém esperando"], fonte: MONT, peso: 600, tam: 24, cor: "rgba(255,255,255,.55)" }) },
+      { papel: "CTA", fundo: "#010101", tela: "#010101", acento: vd.no_escuro,
+        html: balaoLinha({ x: 195, y: 250, t: 150, cor: vd.no_escuro }) + botaoBrilho({ y: 520, texto: "Fale agora", cor: vd.no_escuro }) + at(446, 220, estrela(OM_GLOW, 24, true)) },
+    ],
+    C07: [
+      { papel: "VOCÊ", fundo: "#FFFFFF", tela: "#FFFFFF", acento: OM_BLUE,
+        html: titulo({ x: 30, y: 300, w: 480, linhas: ["você"], fonte: MONT, tam: 190, cor: OM_BLUE, track: -0.055, lh: .9 })
+          + titulo({ y: 500, linhas: ["ainda faz tudo", "sozinho?"], fonte: MONT, tam: 52, cor: "#08080A" }) },
+      { papel: "DOR", fundo: "#010101", tela: "#010101", acento: "—",
+        html: at(48, 210, "toda semana:", "font:600 24px 'Inter Variable';color:rgba(255,255,255,.5)")
+          + ["copiar", "colar", "conferir", "lembrar"].map((t, i) => titulo({ y: 270 + i * 112, linhas: [t], fonte: MONT, tam: 86, cor: `rgba(255,255,255,${.9 - i * .2})`, track: -0.04 })).join("") },
+      { papel: "SOLUÇÃO", fundo: `radial-gradient(36% 22% at 50% 45%,${rgba(az.no_escuro, .30)},transparent 72%),#010101`, tela: "#010101", acento: az.no_escuro,
+        html: fluxo(az.no_escuro) },
+      { papel: "CTA", fundo: "#010101", tela: "#010101", acento: OM_GLOW,
+        html: orbe(195, 270, 150) + titulo({ y: 530, centro: true, linhas: ["Conheça"], fonte: MONT, tam: 60, cor: "#F4F6FA" }) },
+    ],
+    C08: [
+      { papel: "PERGUNTA", fundo: F.m4c(vi), tela: "#F6F5F6", acento: vi.preenchimento,
+        html: titulo({ y: 190, linhas: ["Sua marca aparece", em("para quem", vi.texto_no_claro, "font-weight:800"), em("importa?", vi.texto_no_claro, "font-weight:800")], fonte: BRIC, peso: 400, tam: 58, cor: "#281F49", track: -0.03, lh: 1.05 })
+          + mapa({ y: 560, cor: vi.preenchimento }) },
+      { papel: "DOR", fundo: F.m4e(vi), tela: "#070412", acento: vi.no_escuro,
+        html: titulo({ y: 330, centro: true, w: 470, linhas: ["Post bonito", em("não é estratégia.", "rgba(255,255,255,.5)")], fonte: BRIC, peso: 600, tam: 50, cor: "#F3F0FA", track: -0.03, lh: 1.12 }) },
+      { papel: "SERVIÇOS", fundo: F.m4e(vi), tela: "#070412", acento: vi.no_escuro,
+        html: titulo({ y: 330, centro: true, linhas: ["estratégia"], fonte: BRIC, peso: 700, tam: 58, cor: "rgba(255,255,255,.42)", track: -0.03 })
+          + titulo({ y: 438, centro: true, linhas: ["conteúdo"], fonte: BRIC, peso: 800, tam: 66, cor: vi.no_escuro, track: -0.03, sombra: `0 0 28px ${rgba(vi.no_escuro, .85)}` })
+          + titulo({ y: 552, centro: true, linhas: ["design"], fonte: BRIC, peso: 700, tam: 58, cor: "rgba(255,255,255,.42)", track: -0.03 }) },
+      { papel: "REVEAL (1×)", fundo: `radial-gradient(70% 45% at 30% 20%,rgba(255,255,255,.18),transparent 70%),${vi.no_escuro}`, tela: vi.no_escuro, acento: "cheio",
+        html: at(257, 380, estrela("#FFFFFF", 26)) + titulo({ y: 440, centro: true, w: 460, linhas: ["Fale com a gente"], fonte: BRIC, tam: 60, cor: "#FFFFFF", track: -0.03 }) },
+    ],
+    C09: [
+      { papel: "PERGUNTA", fundo: F.m4c(az), tela: "#F6F5F6", acento: az.preenchimento,
+        html: titulo({ y: 190, linhas: ["O que importa,", em("na frente.", az.texto_no_claro, "font-weight:800")], fonte: BRIC, peso: 400, tam: 64, cor: "#0E2A6B", track: -0.03, lh: 1.05 }) + pilha({ y: 470, cor: az.preenchimento }) },
+      { papel: "DOR", fundo: F.m4e(az), tela: "#071533", acento: az.no_escuro,
+        html: titulo({ y: 330, centro: true, w: 470, linhas: ["tecnologia", em("sem complicação.", "rgba(255,255,255,.55)")], fonte: BRIC, peso: 600, tam: 52, cor: "#F3F6FC", track: -0.03, lh: 1.12 }) },
+      { papel: "SOLUÇÃO", fundo: F.m4c(az), tela: "#F6F5F6", acento: az.preenchimento,
+        html: titulo({ y: 200, linhas: ["O dia a dia,", "mais leve."], fonte: BRIC, peso: 700, tam: 58, cor: "#0E2A6B", track: -0.03 })
+          + chips({ y: 430, itens: ["responde", "organiza", "lembra", "avisa"], ativo: 1, cor: az.preenchimento }) },
+      { papel: "REVEAL → M0", fundo: F.m0e(), tela: "#05080F", acento: OM_GLOW,
+        html: orbe(200, 300, 140) + titulo({ y: 520, centro: true, linhas: ["OpenMind"], fonte: TIGHT, peso: 700, tam: 58, cor: "#F4F8FF", track: -0.02 })
+          + titulo({ y: 600, centro: true, linhas: ["[ logo oficial ]"], fonte: TIGHT, peso: 500, tam: 15, cor: "rgba(255,255,255,.35)", track: .2 }) },
+    ],
+    C10: [
+      { papel: "PALAVRA 1", fundo: "#EAE4D6", tela: "#EAE4D6", acento: "—", grao: true,
+        html: titulo({ x: 26, y: 380, w: 490, linhas: ["Menos"], fonte: ARCH, peso: 400, tam: 170, cor: "#121418", track: -0.05, lh: 1 }) },
+      { papel: "PALAVRA 2", fundo: "#101C2C", tela: "#101C2C", acento: "—", grao: true,
+        html: titulo({ x: 26, y: 390, w: 490, linhas: ["atalho."], fonte: ARCH, peso: 400, tam: 150, cor: "#F5EEE3", track: -0.05, lh: 1 }) },
+      { papel: "PALAVRA 3", fundo: "#EAE4D6", tela: "#EAE4D6", acento: "—", grao: true,
+        html: titulo({ x: 26, y: 380, w: 490, linhas: ["Mais"], fonte: ARCH, peso: 400, tam: 170, cor: "#121418", track: -0.05, lh: 1 }) },
+      { papel: "PALAVRA FINAL", fundo: "#101C2C", tela: "#101C2C", acento: ou.preenchimento, grao: true,
+        html: titulo({ x: 26, y: 400, w: 490, linhas: ["critério."], fonte: ARCH, peso: 400, tam: 130, cor: ou.preenchimento, track: -0.05, lh: 1 }) + at(470, 190, estrela(OM_GLOW, 22)) },
+    ],
+    C11: [
+      { papel: "PALCO", fundo: F.m6(), tela: "#0B0B0C", acento: li.preenchimento,
+        html: palco() + titulo({ y: 330, centro: true, linhas: ["barato"], fonte: TIGHT, peso: 500, tam: 40, cor: "rgba(255,255,255,.8)" })
+          + titulo({ y: 380, centro: true, w: 480, linhas: ["cansa" + em(".", li.preenchimento)], fonte: TIGHT, peso: 800, tam: 150, cor: "#EDEDED", track: -0.055, lh: 1 })
+          + brilhos(li.preenchimento, [[72, 250, 34, "+"], [446, 236, 38, "×"], [458, 560, 26, "+"]]) },
+      { papel: "PALAVRA EM SERIFA", fundo: F.m6(), tela: "#0B0B0C", acento: li.preenchimento,
+        html: palco() + titulo({ y: 270, centro: true, linhas: ["valor"], fonte: SERIF, peso: 400, tam: 118, cor: li.preenchimento, italico: true, lh: 1 })
+          + titulo({ y: 390, centro: true, w: 480, linhas: ["fica" + em(".", li.preenchimento)], fonte: TIGHT, peso: 800, tam: 150, cor: "#EDEDED", track: -0.055, lh: 1 })
+          + brilhos(li.preenchimento, [[88, 560, 30, "×"], [440, 300, 34, "+"]]) },
+      { papel: "PERGUNTA", fundo: F.m6(), tela: "#0B0B0C", acento: li.preenchimento,
+        html: palco() + titulo({ y: 330, centro: true, linhas: ["e você,"], fonte: TIGHT, peso: 500, tam: 36, cor: "rgba(255,255,255,.7)" })
+          + titulo({ y: 380, centro: true, w: 470, linhas: ["compete", em("em quê?", li.preenchimento)], fonte: SERIF, peso: 400, tam: 106, cor: "#EDEDED", italico: true, lh: 1 }) },
+      { papel: "TROCA DE PALAVRA", fundo: F.m6(), tela: "#0B0B0C", acento: li.preenchimento,
+        html: palco() + titulo({ y: 370, centro: true, w: 480, linhas: ["preço"], fonte: TIGHT, peso: 800, tam: 140, cor: "rgba(237,237,237,.32)", track: -0.055, lh: 1 })
+          + at(80, 446, "", `width:380px;height:8px;border-radius:4px;background:${li.preenchimento};box-shadow:0 0 16px ${rgba(li.preenchimento, .7)};transform:rotate(-6deg)`)
+          + titulo({ y: 560, centro: true, linhas: ["não é o ponto."], fonte: TIGHT, peso: 500, tam: 36, cor: "rgba(255,255,255,.8)" }) + at(452, 230, estrela(OM_GLOW, 22)) },
+    ],
+    C12: [
+      { papel: "ORBE", fundo: F.m0e(), tela: "#05080F", acento: OM_GLOW,
+        html: orbe(160, 230, 220) + titulo({ y: 560, centro: true, w: 470, linhas: ["Open your Mind"], fonte: SERIF, peso: 400, tam: 78, cor: "#F4F8FF", italico: true, lh: 1 }) },
+      { papel: "FRASE", fundo: F.m0c(), tela: "#F4F8FF", acento: az.texto_no_claro,
+        html: titulo({ y: 300, linhas: ["IA com"], fonte: TIGHT, peso: 600, tam: 66, cor: "#05080F", track: -0.035 })
+          + titulo({ y: 372, linhas: [em("clareza.", az.texto_no_claro)], fonte: SERIF, peso: 400, tam: 112, cor: az.texto_no_claro, italico: true, lh: 1 }) + orbe(372, 640, 100) },
+      { papel: "ANEL", fundo: F.m0e(), tela: "#05080F", acento: OM_GLOW, html: orbe(110, 300, 320) },
+      { papel: "END CARD", fundo: F.m0e(), tela: "#05080F", acento: OM_GLOW,
+        html: orbe(210, 290, 120) + titulo({ y: 470, centro: true, linhas: ["OpenMind"], fonte: TIGHT, peso: 700, tam: 60, cor: "#F4F8FF", track: -0.02 })
+          + titulo({ y: 548, centro: true, linhas: ["openmind.dev.br"], fonte: TIGHT, peso: 500, tam: 24, cor: "rgba(255,255,255,.55)" })
+          + titulo({ y: 604, centro: true, linhas: ["[ logo oficial entra aqui ]"], fonte: TIGHT, peso: 500, tam: 15, cor: "rgba(255,255,255,.32)", track: .2 }) },
+    ],
+  };
+  return R[id];
+}
+
+function ajustar() {
+  document.querySelectorAll("[data-fit]").forEach(e => {
+    const max = Number(e.dataset.fit); let fs = parseFloat(getComputedStyle(e).fontSize);
+    while (e.scrollWidth > max && fs > 12) { fs -= 1; e.style.fontSize = fs + "px"; }
+  });
+}
+
+async function main() {
+  const id = new URLSearchParams(location.search).get("id") || "C01";
+  const dados = await (await fetch("/14-estilo-mestre/combos-de-cor.json")).json();
+  A = dados.acentos; M = Object.fromEntries(dados.mundos.map(m => [m.id, m]));
+  const quadros = roteiro(id);
+  document.body.innerHTML = quadros.map(q => `<div class="q ${q.grao ? "grao" : ""}" style="background:${q.fundo}">${q.html}</div>`).join("");
+  window.LEGENDAS = quadros.map((q, i) => ({ n: i + 1, papel: q.papel, tela: q.tela, acento: q.acento }));
+  await Promise.all(["800 60px 'Montserrat Variable'", "600 60px 'Inter Tight Variable'", "500 20px 'Inter Variable'", "400 60px 'Bricolage Grotesque Variable'",
+    "400 60px 'Archivo Black'", "italic 400 60px 'Instrument Serif'"].map(f => document.fonts.load(f)));
+  await document.fonts.ready;
+  ajustar();
+  document.body.dataset.pronto = "1";
+}
+main();
+</script>
+</body>
+</html>

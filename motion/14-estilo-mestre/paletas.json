@@ -1,0 +1,786 @@
+{
+  "versao": "1.0",
+  "atualizado_em": "2026-12-19",
+  "documento": "10-sistema-de-cores.md",
+  "como_ler": "Biblioteca oficial de paletas da OpenMind. Cada vídeo usa UMA paleta (ou uma cadeia, no template T06). Papéis: fundo ≈ 60% da área, apoio ≈ 30%, acento ≈ 10% (só no que importa), texto e texto_2. 'ponte' é o que amarra a paleta à OpenMind: 'nativa' = um azul da logo já está nos papéis; 'detalhe' = o azul (ponte.cor) aparece só em micro-elementos (estrela ✦, cursor, sublinhado, glow do end card); 'vidro' = um elemento de vidro (chip, card, lente) com reflexo gelo. Valide qualquer paleta nova com: python3 -I motion/ferramentas/cores/paleta.py validar --todas",
+  "familias": {
+    "escuro-azul": "fundo escuro de matiz azul",
+    "escuro-neutro": "fundo preto ou grafite sem matiz",
+    "escuro-quente": "fundo escuro de matiz quente (marrom, bordô, âmbar)",
+    "escuro-verde": "fundo escuro de matiz verde ou petróleo",
+    "claro-papel": "fundo claro quente (bege, kraft, areia, terracota clara)",
+    "claro-branco": "fundo branco ou cinza neutro",
+    "claro-frio": "fundo claro de matiz frio (azul, menta, lavanda)",
+    "saturado": "fundo de cor saturada (o fundo já é a cor)"
+  },
+  "paletas": [
+    {
+      "id": "PAL-01",
+      "nome": "Noite Orbital",
+      "familia": "escuro-azul",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#05080F",
+        "apoio": "#0E1F3D",
+        "acento": "#4F93F5",
+        "texto": "#F4F8FF",
+        "texto_2": "#A4CEFC"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#4F93F5",
+        "onde": "acento e glows"
+      },
+      "humor": "premium, tecnológico, silencioso, noturno",
+      "origem": "Logo OpenMind (Brand Bible); prompts base P1/P5",
+      "templates": [
+        "T10",
+        "T02"
+      ],
+      "usar_quando": "lançamentos, anúncios da marca, vídeos 3D com o Orbe",
+      "evitar": "usar em sequência: é a paleta 'de casa' e foi ela que deixou o perfil antigo todo igual",
+      "limite": "no máximo 1 a cada 6 posts"
+    },
+    {
+      "id": "PAL-02",
+      "nome": "Aura Elétrica",
+      "familia": "saturado",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#003BB2",
+        "apoio": "#809ACF",
+        "acento": "#97F200",
+        "texto": "#F7F8FA",
+        "texto_2": "#C9D6F5"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#003BB2",
+        "onde": "fundo (azul principal)"
+      },
+      "humor": "energia, ousadia, design de agência, 'color has power'",
+      "origem": "V12: método do ângulo áureo aplicado ao azul #003BB2 (principal, destaque, claro, escuro #001744)",
+      "templates": [
+        "T04",
+        "T06",
+        "T09"
+      ],
+      "usar_quando": "aulas de design ou marketing, anúncios com energia, contraste máximo",
+      "evitar": "o lima em texto pequeno sobre o claro (#809ACF): use o escuro #001744"
+    },
+    {
+      "id": "PAL-03",
+      "nome": "Estúdio Lima",
+      "familia": "escuro-neutro",
+      "luminosidade": "escuro",
+      "temperatura": "neutra",
+      "papeis": {
+        "fundo": "#0C0C0D",
+        "apoio": "#232428",
+        "acento": "#C8F53C",
+        "texto": "#F3F2EE",
+        "texto_2": "#8E9196"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#A4CEFC",
+        "onde": "estrela ✦ e um chip de vidro com reflexo gelo"
+      },
+      "humor": "estúdio, criativo, noite de edição, rabisco à mão",
+      "origem": "V04 (parte A): tipografia cinética em estúdio escuro com rabiscos lima",
+      "templates": [
+        "T05",
+        "T09"
+      ],
+      "usar_quando": "showcase de bastidores, tipografia cinética, 'feito à mão'",
+      "evitar": "lima em áreas grandes: o lima é rabisco, sublinhado e palavra-chave"
+    },
+    {
+      "id": "PAL-04",
+      "nome": "Vermelho Anúncio",
+      "familia": "escuro-neutro",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#0E0E10",
+        "apoio": "#26262C",
+        "acento": "#FF3B30",
+        "texto": "#F5F5F7",
+        "texto_2": "#9D9DA5"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#4F93F5",
+        "onde": "estrela ✦ e o cursor que clica no CTA"
+      },
+      "humor": "urgência, corte seco, anúncio de agência",
+      "origem": "V03: anúncio de motion designer com acento vermelho",
+      "templates": [
+        "T06",
+        "T05"
+      ],
+      "usar_quando": "anúncio direto, alerta, erro comum, 'pare de…'",
+      "evitar": "vermelho no fundo inteiro (vira alarme) e mais de 2 palavras vermelhas por quadro"
+    },
+    {
+      "id": "PAL-05",
+      "nome": "Noite Âmbar",
+      "familia": "escuro-quente",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#110D08",
+        "apoio": "#2B2219",
+        "acento": "#FFB23F",
+        "texto": "#FFF4E3",
+        "texto_2": "#B9A58B"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#4F93F5",
+        "onde": "estrela ✦ azul contra o âmbar (complementares)"
+      },
+      "humor": "calor, conversa franca, bastidor, luz de abajur",
+      "origem": "Iluminação quente do V01 (talking-head à noite) + teoria (complementar âmbar × azul)",
+      "templates": [
+        "T01",
+        "T08"
+      ],
+      "usar_quando": "conselho direto, história pessoal, vídeo de fala à noite",
+      "evitar": "âmbar + laranja juntos (some a hierarquia)"
+    },
+    {
+      "id": "PAL-06",
+      "nome": "Grafite & Laranja",
+      "familia": "escuro-neutro",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#1A1B1E",
+        "apoio": "#2E3036",
+        "acento": "#FF6A1A",
+        "texto": "#F4F2ED",
+        "texto_2": "#9E9EA5"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#A4CEFC",
+        "onde": "estrela ✦ e linhas finas de UI"
+      },
+      "humor": "ferramenta, oficina, produtividade, 'mão na massa'",
+      "origem": "Teoria: neutro escuro + acento quente único",
+      "templates": [
+        "T02",
+        "T06"
+      ],
+      "usar_quando": "tutorial de ferramenta, passo a passo, bastidor técnico",
+      "evitar": "laranja em texto longo"
+    },
+    {
+      "id": "PAL-07",
+      "nome": "Petróleo & Pêssego",
+      "familia": "escuro-verde",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#0C3940",
+        "apoio": "#175C66",
+        "acento": "#FFB48C",
+        "texto": "#F0FAF8",
+        "texto_2": "#9BCAC6"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#A4CEFC",
+        "onde": "estrela ✦ e reflexo do vidro"
+      },
+      "humor": "calma, confiança, consultoria, sofisticação suave",
+      "origem": "Teoria: complementar dividida (petróleo × pêssego)",
+      "templates": [
+        "T08",
+        "T02"
+      ],
+      "usar_quando": "vídeo de confiança, depoimento, processo",
+      "evitar": "pêssego em fundo claro (perde contraste)"
+    },
+    {
+      "id": "PAL-08",
+      "nome": "Floresta Gelo",
+      "familia": "escuro-verde",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#0B261B",
+        "apoio": "#14422F",
+        "acento": "#A4CEFC",
+        "texto": "#EEF6F0",
+        "texto_2": "#8EB19F"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#A4CEFC",
+        "onde": "acento = om.ice"
+      },
+      "humor": "crescimento, natural, inesperado (verde profundo com azul-gelo)",
+      "origem": "Método V02 aplicado: par verde-floresta + acento azul-gelo inesperado",
+      "templates": [
+        "T01",
+        "T03"
+      ],
+      "usar_quando": "crescimento, resultado, 'plante hoje'",
+      "evitar": "verde-limão junto (vira outra paleta)"
+    },
+    {
+      "id": "PAL-09",
+      "nome": "Bordô Editorial",
+      "familia": "escuro-quente",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#33101A",
+        "apoio": "#5A1B2A",
+        "acento": "#F3C089",
+        "texto": "#FBEFEA",
+        "texto_2": "#CDA6AD"
+      },
+      "ponte": {
+        "tipo": "vidro",
+        "cor": "#A4CEFC",
+        "onde": "chip de vidro com reflexo gelo + estrela ✦"
+      },
+      "humor": "editorial, revista, maturidade, opinião forte",
+      "origem": "V07: serifada itálica editorial e texturas quentes",
+      "templates": [
+        "T08",
+        "T09"
+      ],
+      "usar_quando": "opinião, manifesto, história do fundador",
+      "evitar": "fontes 'tech' (combina com serifada)"
+    },
+    {
+      "id": "PAL-10",
+      "nome": "Oliva & Limão",
+      "familia": "escuro-verde",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#2A2F23",
+        "apoio": "#4A523D",
+        "acento": "#EFE65A",
+        "texto": "#F3F1E7",
+        "texto_2": "#ADB29B"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#A4CEFC",
+        "onde": "estrela ✦ e linhas de mapa ou grade"
+      },
+      "humor": "campo, estratégia, 'plano de ataque', utilitário",
+      "origem": "Teoria: análogo terroso + acento amarelo-limão",
+      "templates": [
+        "T03",
+        "T07"
+      ],
+      "usar_quando": "estratégia, checklist, plano em etapas",
+      "evitar": "excesso de texturas militares (camuflagem = clichê)"
+    },
+    {
+      "id": "PAL-11",
+      "nome": "Vidro Fumê",
+      "familia": "escuro-neutro",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#0D0F12",
+        "apoio": "#23272E",
+        "acento": "#A4CEFC",
+        "texto": "#EEF0F3",
+        "texto_2": "#8D949E"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#A4CEFC",
+        "onde": "acento gelo + material vidro"
+      },
+      "humor": "luxo discreto, produto, precisão",
+      "origem": "Prompt base P1 (vidro fosco, softbox) + token om.ice",
+      "templates": [
+        "T10",
+        "T02"
+      ],
+      "usar_quando": "produto, UI, demonstração 'cara'",
+      "evitar": "glow azul forte (aí vira Noite Orbital)"
+    },
+    {
+      "id": "PAL-12",
+      "nome": "Marinho & Coral",
+      "familia": "escuro-azul",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#0F1B3D",
+        "apoio": "#1E3163",
+        "acento": "#FF7A59",
+        "texto": "#F6F7FB",
+        "texto_2": "#A4B4DA"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#4F93F5",
+        "onde": "estrela ✦ e linhas de UI"
+      },
+      "humor": "confiável mas caloroso, B2B humano",
+      "origem": "Teoria: complementar (marinho × coral)",
+      "templates": [
+        "T02",
+        "T06"
+      ],
+      "usar_quando": "explicação de processo, B2B, números",
+      "evitar": "coral em texto pequeno sobre o apoio"
+    },
+    {
+      "id": "PAL-13",
+      "nome": "Rosa Bege + Azul",
+      "familia": "claro-papel",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#FEF1CF",
+        "apoio": "#FC3B7F",
+        "acento": "#0032A8",
+        "texto": "#1C1A1F",
+        "texto_2": "#6B5F55",
+        "texto_sobre_apoio": "#1C1A1F"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#0032A8",
+        "onde": "acento (o 'azul covarde' do V02, família do om.royal)"
+      },
+      "humor": "leve, design, simpático, para o polegar",
+      "origem": "V02, ato 1 (hex dos cartões): rosa #FC3B7F + bege #FEF1CF; o azul #0032A8 entra por último e faz parar (Δ matiz 117°)",
+      "templates": [
+        "T04",
+        "T07",
+        "T01"
+      ],
+      "usar_quando": "dicas leves, design, conteúdo para salvar. Montagem 'impacto' (fiel ao V02): rosa nos blocos grandes e na abertura, bege nos cartões, azul só no intruso",
+      "evitar": "texto branco sobre o rosa (3,5:1): use o texto escuro; azul em mais de 10% da área"
+    },
+    {
+      "id": "PAL-14",
+      "nome": "Verde Bege + Vermelho",
+      "familia": "claro-papel",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#FDF7E6",
+        "apoio": "#017A36",
+        "acento": "#E71506",
+        "texto": "#1E2A22",
+        "texto_2": "#5D6B60",
+        "texto_sobre_apoio": "#FDF7E6"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#3178E6",
+        "onde": "estrela ✦ e o cursor"
+      },
+      "humor": "orgânico, confiável, com um alerta vermelho",
+      "origem": "V02, ato 2 (hex dos cartões): verde #018D3E + bege #FDF7E6; o vermelho #E71506 'pecadinho' rouba a atenção (Δ matiz 142°). Verde escurecido para #017A36 para o bege passar 4,5:1 sobre ele",
+      "templates": [
+        "T03",
+        "T04",
+        "T08"
+      ],
+      "usar_quando": "certo × errado, alerta, comparação",
+      "evitar": "vermelho sobre o verde (contraste 1,08: vibra) e verde e vermelho em áreas iguais lado a lado (daltonismo: use também forma e ícone)"
+    },
+    {
+      "id": "PAL-15",
+      "nome": "Branco Azul + Lima",
+      "familia": "claro-branco",
+      "luminosidade": "claro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#F7F9FC",
+        "apoio": "#114BC2",
+        "acento": "#B9FC01",
+        "texto": "#0B1F44",
+        "texto_2": "#5A6A84",
+        "texto_sobre_apoio": "#F4F8FF"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#114BC2",
+        "onde": "apoio = om.royal"
+      },
+      "humor": "limpo, fresco, startup, com uma pitada ácida",
+      "origem": "V02, ato 3 (hex dos cartões): azul #0131CD + branco é 'normal demais'; o lima #B9FC01 'sacanetions' salva (Δ matiz 150°). Azul trocado pelo om.royal",
+      "templates": [
+        "T02",
+        "T04"
+      ],
+      "usar_quando": "produto, onboarding, resultado positivo",
+      "evitar": "lima direto no branco (1,1:1): o lima mora em cima dos blocos azuis (6:1) ou vira marca-texto"
+    },
+    {
+      "id": "PAL-16",
+      "nome": "Papel Kraft",
+      "familia": "claro-papel",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#EDE3D0",
+        "apoio": "#C9A67B",
+        "acento": "#FFD21F",
+        "texto": "#1B1712",
+        "texto_2": "#6B5C4B"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#2B50D8",
+        "onde": "rabisco de caneta azul e estrela ✦"
+      },
+      "humor": "artesanal, diário, colagem, humano",
+      "origem": "V07: colagem com serifada itálica + condensada amarela e texturas de papel",
+      "templates": [
+        "T08",
+        "T07"
+      ],
+      "usar_quando": "storytelling, bastidores, 'como eu aprendi'",
+      "evitar": "amarelo como texto sobre o papel: amarelo é faixa de marca-texto atrás do texto preto"
+    },
+    {
+      "id": "PAL-17",
+      "nome": "Lousa Marca-Texto",
+      "familia": "claro-branco",
+      "luminosidade": "claro",
+      "temperatura": "neutra",
+      "papeis": {
+        "fundo": "#FBFAF6",
+        "apoio": "#E6E4DC",
+        "acento": "#FFE14A",
+        "texto": "#121212",
+        "texto_2": "#5D5D58"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#2D5BFF",
+        "onde": "caneta azul nos círculos, setas e na estrela ✦"
+      },
+      "humor": "aula, quadro branco, didático, colagem",
+      "origem": "V14: colagem branca com diagrama de Venn dos 3 C",
+      "templates": [
+        "T07",
+        "T01"
+      ],
+      "usar_quando": "frameworks, aulas, diagramas",
+      "evitar": "amarelo como texto; preencher tudo de amarelo"
+    },
+    {
+      "id": "PAL-18",
+      "nome": "Céu de Vidro",
+      "familia": "claro-frio",
+      "luminosidade": "claro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#EAF2FF",
+        "apoio": "#A4CEFC",
+        "acento": "#114BC2",
+        "texto": "#0A1A33",
+        "texto_2": "#4A5D7E"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#114BC2",
+        "onde": "acento = om.royal; apoio = om.ice"
+      },
+      "humor": "claro, confiável, produto premium de dia",
+      "origem": "P1, referência B (widgets claros de vidro) + tokens da marca",
+      "templates": [
+        "T10",
+        "T02"
+      ],
+      "usar_quando": "demonstração de produto em modo claro, UI",
+      "evitar": "usar logo depois de Noite Orbital (mesmos azuis: o grid fica igual)",
+      "limite": "no máximo 1 a cada 6 posts (família azul da marca)"
+    },
+    {
+      "id": "PAL-19",
+      "nome": "Terracota & Azul-Noite",
+      "familia": "claro-papel",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#E9D6C5",
+        "apoio": "#C4653F",
+        "acento": "#123E8C",
+        "texto": "#2A1912",
+        "texto_2": "#795A4A"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#123E8C",
+        "onde": "acento azul-noite"
+      },
+      "humor": "brasileiro, quente, ateliê, artesanal premium",
+      "origem": "Teoria: complementar (terracota × azul)",
+      "templates": [
+        "T08",
+        "T03"
+      ],
+      "usar_quando": "história, cultura, negócio local",
+      "evitar": "texto branco sobre a terracota (contraste curto)"
+    },
+    {
+      "id": "PAL-20",
+      "nome": "Bege Gigante",
+      "familia": "claro-papel",
+      "luminosidade": "claro",
+      "temperatura": "neutra",
+      "papeis": {
+        "fundo": "#E6DED0",
+        "apoio": "#141312",
+        "acento": "#3178E6",
+        "texto": "#141312",
+        "texto_2": "#6E675C",
+        "texto_sobre_apoio": "#E6DED0"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#3178E6",
+        "onde": "acento = om.blue"
+      },
+      "humor": "manifesto, tipografia gigante, gráfico, sem enfeite",
+      "origem": "V04 (parte B): palavras gigantes em fundo bege",
+      "templates": [
+        "T09",
+        "T07"
+      ],
+      "usar_quando": "frase forte, manifesto, opinião",
+      "evitar": "mais de 3 palavras por tela"
+    },
+    {
+      "id": "PAL-21",
+      "nome": "Menta & Melancia",
+      "familia": "claro-frio",
+      "luminosidade": "claro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#E2F4ED",
+        "apoio": "#8FD7BE",
+        "acento": "#FF4D6D",
+        "texto": "#12261F",
+        "texto_2": "#4D6C61"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#3178E6",
+        "onde": "estrela ✦ e links"
+      },
+      "humor": "fresco, alegre, simples, saúde",
+      "origem": "Teoria: complementar (menta × melancia)",
+      "templates": [
+        "T01",
+        "T04"
+      ],
+      "usar_quando": "dicas rápidas, listas leves",
+      "evitar": "vídeo sério ou de preço alto"
+    },
+    {
+      "id": "PAL-22",
+      "nome": "Lavanda & Tangerina",
+      "familia": "claro-frio",
+      "luminosidade": "claro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#ECE8F8",
+        "apoio": "#B6A8EE",
+        "acento": "#FF5E3A",
+        "texto": "#1E1640",
+        "texto_2": "#5C5380"
+      },
+      "ponte": {
+        "tipo": "detalhe",
+        "cor": "#3178E6",
+        "onde": "estrela ✦ e cursor"
+      },
+      "humor": "criativo, curioso, diferente",
+      "origem": "Método V02: par lavanda + lilás com acento oposto tangerina",
+      "templates": [
+        "T02",
+        "T09"
+      ],
+      "usar_quando": "ideia nova, curiosidade, 'você sabia?'",
+      "evitar": "roxo-neon escuro (a paleta-clichê de IA)"
+    },
+    {
+      "id": "PAL-23",
+      "nome": "Concreto & Cobalto",
+      "familia": "claro-branco",
+      "luminosidade": "claro",
+      "temperatura": "neutra",
+      "papeis": {
+        "fundo": "#D9D7D1",
+        "apoio": "#F2F1EE",
+        "acento": "#1736FF",
+        "texto": "#101010",
+        "texto_2": "#5C5B57"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#1736FF",
+        "onde": "acento cobalto"
+      },
+      "humor": "suíço, editorial, objetivo, arquitetura",
+      "origem": "Teoria: neutro frio + acento primário único (estilo internacional)",
+      "templates": [
+        "T03",
+        "T09",
+        "T07"
+      ],
+      "usar_quando": "dados, comparações, frameworks",
+      "evitar": "sombras pesadas (o estilo é plano e preciso)"
+    },
+    {
+      "id": "PAL-24",
+      "nome": "Mostarda & Marinho",
+      "familia": "saturado",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#F2C14E",
+        "apoio": "#F8E3A6",
+        "acento": "#13235B",
+        "texto": "#13235B",
+        "texto_2": "#5B4718"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#13235B",
+        "onde": "marinho (família om.navy) no texto e no acento"
+      },
+      "humor": "otimista, chamativo, 'aviso importante'",
+      "origem": "V13: bastão amarelo e caixas de rótulo",
+      "templates": [
+        "T03",
+        "T01"
+      ],
+      "usar_quando": "regras, avisos, preço, psicologia de venda",
+      "evitar": "amarelo + vermelho juntos (vira fast-food)"
+    },
+    {
+      "id": "PAL-25",
+      "nome": "Chiclete & Cobalto",
+      "familia": "saturado",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#FFD3E4",
+        "apoio": "#FF8DB7",
+        "acento": "#0033FF",
+        "texto": "#23081A",
+        "texto_2": "#7A3A58"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#0033FF",
+        "onde": "acento cobalto"
+      },
+      "humor": "pop, divertido, meme com classe",
+      "origem": "V02 (rosa + azul) levado ao extremo pop",
+      "templates": [
+        "T04",
+        "T09",
+        "T01"
+      ],
+      "usar_quando": "humor, meme, trend adaptada",
+      "evitar": "assunto técnico denso"
+    },
+    {
+      "id": "PAL-26",
+      "nome": "Laranja Sinal",
+      "familia": "saturado",
+      "luminosidade": "claro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#FF5B22",
+        "apoio": "#FFD3BF",
+        "acento": "#1736FF",
+        "texto": "#121212",
+        "texto_2": "#4A1A08"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#1736FF",
+        "onde": "acento cobalto"
+      },
+      "humor": "alerta, energia máxima, 'pare tudo'",
+      "origem": "Teoria: complementar saturado (laranja × cobalto) para interromper o padrão do feed",
+      "templates": [
+        "T09",
+        "T06"
+      ],
+      "usar_quando": "gancho de interrupção, erro grave, oferta relâmpago",
+      "evitar": "vídeos longos: cansa a vista; texto branco no laranja"
+    },
+    {
+      "id": "PAL-27",
+      "nome": "Azul Klein + Rosa",
+      "familia": "saturado",
+      "luminosidade": "escuro",
+      "temperatura": "fria",
+      "papeis": {
+        "fundo": "#0B2FD6",
+        "apoio": "#3C5CFF",
+        "acento": "#FF8FC7",
+        "texto": "#F7F8FA",
+        "texto_2": "#C9D3FF"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#0B2FD6",
+        "onde": "o fundo inteiro é o azul"
+      },
+      "humor": "arte, galeria, ousado, memorável",
+      "origem": "Teoria: monocromático azul + acento quente inesperado",
+      "templates": [
+        "T09",
+        "T04",
+        "T06"
+      ],
+      "usar_quando": "manifesto, lançamento ousado, frase de impacto",
+      "evitar": "logo depois de Aura Elétrica (mesma família saturado-azul)"
+    },
+    {
+      "id": "PAL-28",
+      "nome": "Vermelho Total + Gelo",
+      "familia": "saturado",
+      "luminosidade": "escuro",
+      "temperatura": "quente",
+      "papeis": {
+        "fundo": "#D42A2A",
+        "apoio": "#B32020",
+        "acento": "#A4CEFC",
+        "texto": "#FFF7F2",
+        "texto_2": "#FFD8CF"
+      },
+      "ponte": {
+        "tipo": "nativa",
+        "cor": "#A4CEFC",
+        "onde": "acento = om.ice"
+      },
+      "humor": "urgente, paixão, posicionamento forte",
+      "origem": "Teoria: quente saturado + acento frio da marca",
+      "templates": [
+        "T09",
+        "T06"
+      ],
+      "usar_quando": "'pare de…', tese polêmica, contra-intuitivo",
+      "evitar": "mais de 1 vídeo vermelho por mês"
+    }
+  ]
+}

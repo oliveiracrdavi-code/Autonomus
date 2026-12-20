@@ -1,0 +1,705 @@
+{
+ "_LEIA": "Presets de estilo de camada (aefx). Parâmetros AJUSTADOS por mínimos quadrados contra o V11 no kit do dono (FONTE-008); só a técnica (números de luz/sombra/bisel), nenhum pixel. ref = tamanho da fonte em que foi medido: o motor escala os comprimentos por o.size/ref. A cor da face é do V11: troque com o.cor = [r,g,b] (o degradê e a extrusão acompanham).",
+ "titulo-navy": {
+  "face": [
+   6.287,
+   10.084,
+   55.961
+  ],
+  "face2": [
+   13.031,
+   21.044,
+   55.085
+  ],
+  "bevel": {
+   "size": 1.973,
+   "depth": 0.238,
+   "soften": 0.3,
+   "angle": 92.158,
+   "alt": 68.868,
+   "hi": [
+    255,
+    255,
+    255,
+    0.474
+   ],
+   "sh": [
+    0.0,
+    0.0,
+    0.0,
+    0.138
+   ]
+  },
+  "ext": {
+   "dx": -0.0,
+   "dy": 0.473,
+   "col": [
+    70.081,
+    43.54,
+    192.409
+   ]
+  },
+  "shadows": [
+   {
+    "dx": -0.629,
+    "dy": -0.239,
+    "sigma": 1.97,
+    "op": 0.387
+   },
+   {
+    "dx": 6.443,
+    "dy": 2.113,
+    "sigma": 9.203,
+    "op": 0.147
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 82,
+  "origem": "s13.mat",
+  "papel": "título escuro sobre claro: bisel sutil, extrusão fina, sombra de contato + sombra longa suave"
+ },
+ "titulo-claro-no-escuro": {
+  "face": [
+   248.954,
+   248.677,
+   254.036
+  ],
+  "face2": [
+   251.018,
+   252.652,
+   255.0
+  ],
+  "bevel": {
+   "size": 0.675,
+   "depth": 3.705,
+   "soften": 0.3,
+   "angle": 34.684,
+   "alt": 51.965,
+   "hi": [
+    255,
+    255,
+    255,
+    0.518
+   ],
+   "sh": [
+    0.0,
+    0.001,
+    0.0,
+    0.562
+   ]
+  },
+  "ext": {
+   "dx": -0.0,
+   "dy": 0.436,
+   "col": [
+    68.156,
+    43.027,
+    130.97
+   ]
+  },
+  "shadows": [
+   {
+    "dx": -0.583,
+    "dy": 0.609,
+    "sigma": 1.318,
+    "op": 0.942
+   },
+   {
+    "dx": -60.0,
+    "dy": -6.905,
+    "sigma": 11.381,
+    "op": 0.058
+   }
+  ],
+  "blur": 0.3,
+  "thick": 0.0,
+  "ref": 82,
+  "origem": "s13.auto",
+  "papel": "título branco sobre fundo escuro: bisel profundo, sombra de contato forte"
+ },
+ "pergunta": {
+  "face": [
+   39.999,
+   40.006,
+   52.997
+  ],
+  "face2": [
+   27.809,
+   32.003,
+   41.57
+  ],
+  "bevel": {
+   "size": 0.941,
+   "depth": 0.424,
+   "soften": 0.3,
+   "angle": 293.326,
+   "alt": 61.947,
+   "hi": [
+    255,
+    255,
+    255,
+    0.54
+   ],
+   "sh": [
+    0.0,
+    0.0,
+    0.0,
+    0.249
+   ]
+  },
+  "ext": {
+   "dx": 0.0,
+   "dy": 0.5,
+   "col": [
+    188.9,
+    183.324,
+    206.26
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 1.058,
+    "dy": -1.607,
+    "sigma": 1.912,
+    "op": 0.301
+   },
+   {
+    "dx": 32.966,
+    "dy": 1.628,
+    "sigma": 13.5,
+    "op": 0.111
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 62.5,
+  "origem": "s01.l1",
+  "papel": "texto de pergunta/abertura (peso médio) com volume discreto"
+ },
+ "palavra-chave-quente": {
+  "face": [
+   224.745,
+   10.893,
+   14.203
+  ],
+  "face2": [
+   230.6,
+   16.565,
+   20.218
+  ],
+  "bevel": {
+   "size": 3.282,
+   "depth": 0.713,
+   "soften": 0.302,
+   "angle": 114.386,
+   "alt": 31.559,
+   "hi": [
+    255,
+    255,
+    255,
+    0.42
+   ],
+   "sh": [
+    0.026,
+    0.054,
+    0.0,
+    0.465
+   ]
+  },
+  "ext": {
+   "dx": -0.004,
+   "dy": 1.096,
+   "col": [
+    172.31,
+    90.946,
+    65.867
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 0.748,
+    "dy": 2.071,
+    "sigma": 3.754,
+    "op": 0.493
+   },
+   {
+    "dx": 17.093,
+    "dy": 11.375,
+    "sigma": 7.63,
+    "op": 0.206
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 128,
+  "origem": "s02.l2",
+  "papel": "palavra-chave colorida grande: bisel 0,026 em, sombra de contato + sombra longa deslocada"
+ },
+ "palavra-chave-fria": {
+  "face": [
+   53.223,
+   112.274,
+   181.002
+  ],
+  "face2": [
+   55.301,
+   112.259,
+   193.945
+  ],
+  "bevel": {
+   "size": 0.26,
+   "depth": 0.395,
+   "soften": 0.3,
+   "angle": 121.815,
+   "alt": 74.013,
+   "hi": [
+    255,
+    255,
+    255,
+    0.265
+   ],
+   "sh": [
+    0.0,
+    0.0,
+    0.001,
+    0.116
+   ]
+  },
+  "ext": {
+   "dx": 0.0,
+   "dy": 0.423,
+   "col": [
+    143.281,
+    159.893,
+    167.43
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 2.717,
+    "dy": 2.497,
+    "sigma": 3.729,
+    "op": 0.186
+   },
+   {
+    "dx": 23.436,
+    "dy": 16.007,
+    "sigma": 9.189,
+    "op": 0.13
+   }
+  ],
+  "blur": 0.3,
+  "thick": 0.0,
+  "ref": 70,
+  "origem": "s11.l2",
+  "papel": "palavra-chave colorida fina: bisel mínimo, sombras suaves"
+ },
+ "numero-3d": {
+  "face": [
+   36.342,
+   114.466,
+   204.164
+  ],
+  "face2": [
+   25.692,
+   104.651,
+   199.899
+  ],
+  "bevel": {
+   "size": 6.468,
+   "depth": 1.352,
+   "soften": 0.299,
+   "angle": 152.052,
+   "alt": 25.919,
+   "hi": [
+    255,
+    255,
+    255,
+    0.669
+   ],
+   "sh": [
+    255.0,
+    1.218,
+    0.372,
+    0.319
+   ]
+  },
+  "ext": {
+   "dx": -0.009,
+   "dy": 0.049,
+   "col": [
+    148.996,
+    141.616,
+    150.587
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 9.342,
+    "dy": 8.915,
+    "sigma": 8.308,
+    "op": 0.521
+   },
+   {
+    "dx": 43.678,
+    "dy": 32.744,
+    "sigma": 18.185,
+    "op": 0.226
+   }
+  ],
+  "blur": 0.294,
+  "thick": 0.001,
+  "ref": 290,
+  "origem": "s10.num",
+  "papel": "número gigante com volume: bisel forte, sombras longas para baixo-direita"
+ },
+ "numero-3d-denso": {
+  "face": [
+   20.499,
+   63.561,
+   156.585
+  ],
+  "face2": [
+   28.5,
+   73.399,
+   138.278
+  ],
+  "bevel": {
+   "size": 4.485,
+   "depth": 1.484,
+   "soften": 0.361,
+   "angle": 159.872,
+   "alt": 26.595,
+   "hi": [
+    255,
+    255,
+    255,
+    0.66
+   ],
+   "sh": [
+    0.002,
+    0.0,
+    0.001,
+    0.721
+   ]
+  },
+  "ext": {
+   "dx": 0.0,
+   "dy": 0.46,
+   "col": [
+    181.471,
+    113.003,
+    223.094
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 6.139,
+    "dy": -11.844,
+    "sigma": 14.938,
+    "op": 0.055
+   },
+   {
+    "dx": 10.808,
+    "dy": 11.662,
+    "sigma": 4.724,
+    "op": 0.349
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 215,
+  "origem": "s03.digit",
+  "papel": "número 3D com bisel forte e sombra escura densa"
+ },
+ "palavra-no-escuro": {
+  "face": [
+   234.0,
+   33.0,
+   37.0
+  ],
+  "face2": [
+   220.672,
+   28.205,
+   31.783
+  ],
+  "bevel": {
+   "size": 4.045,
+   "depth": 0.414,
+   "soften": 0.3,
+   "angle": 161.647,
+   "alt": 45.857,
+   "hi": [
+    255,
+    255,
+    255,
+    0.43
+   ],
+   "sh": [
+    228.912,
+    0.0,
+    0.197,
+    0.469
+   ]
+  },
+  "ext": {
+   "dx": -0.0,
+   "dy": 1.0,
+   "col": [
+    189.236,
+    13.412,
+    11.646
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 0.068,
+    "dy": 0.902,
+    "sigma": 0.36,
+    "op": 0.079
+   },
+   {
+    "dx": -1.911,
+    "dy": 60.0,
+    "sigma": 7.173,
+    "op": 0.074
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 88,
+  "origem": "s05.l2",
+  "papel": "palavra clara/colorida em mundo escuro"
+ },
+ "rotulo-botao": {
+  "face": [
+   238.317,
+   254.404,
+   248.521
+  ],
+  "face2": [
+   242.015,
+   253.825,
+   250.822
+  ],
+  "bevel": {
+   "size": 0.733,
+   "depth": 1.022,
+   "soften": 0.526,
+   "angle": 115.62,
+   "alt": 46.919,
+   "hi": [
+    255,
+    255,
+    255,
+    0.549
+   ],
+   "sh": [
+    10.97,
+    9.149,
+    5.072,
+    0.397
+   ]
+  },
+  "ext": {
+   "dx": 0.037,
+   "dy": 0.643,
+   "col": [
+    96.01,
+    177.375,
+    243.977
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 0.242,
+    "dy": 0.141,
+    "sigma": 1.011,
+    "op": 0.078
+   },
+   {
+    "dx": -16.345,
+    "dy": 2.474,
+    "sigma": 40.0,
+    "op": 0.114
+   }
+  ],
+  "blur": 0.3,
+  "thick": -0.0,
+  "ref": 56.6,
+  "origem": "s18.lbl",
+  "papel": "rótulo branco de botão/pílula"
+ },
+ "apoio": {
+  "face": [
+   53.637,
+   52.763,
+   71.832
+  ],
+  "face2": [
+   41.77,
+   38.044,
+   59.608
+  ],
+  "bevel": {
+   "size": 1.147,
+   "depth": 0.361,
+   "soften": 0.3,
+   "angle": 150.678,
+   "alt": 68.473,
+   "hi": [
+    255,
+    255,
+    255,
+    0.632
+   ],
+   "sh": [
+    0.0,
+    0.0,
+    0.0,
+    0.319
+   ]
+  },
+  "ext": {
+   "dx": 0.0,
+   "dy": 0.203,
+   "col": [
+    255.0,
+    254.991,
+    254.996
+   ]
+  },
+  "shadows": [
+   {
+    "dx": 19.325,
+    "dy": 29.971,
+    "sigma": 8.937,
+    "op": 0.035
+   }
+  ],
+  "blur": 0.3,
+  "thick": 0.0,
+  "ref": 47,
+  "origem": "s03.resp",
+  "papel": "texto de apoio escuro com volume discreto"
+ },
+ "alerta-fino": {
+  "face": [
+   210.16,
+   32.494,
+   44.37
+  ],
+  "face2": [
+   222.744,
+   24.956,
+   33.514
+  ],
+  "bevel": {
+   "size": 0.95,
+   "depth": 0.559,
+   "soften": 0.3,
+   "angle": 32.263,
+   "alt": 36.245,
+   "hi": [
+    255,
+    255,
+    255,
+    0.399
+   ],
+   "sh": [
+    0.001,
+    0.002,
+    0.002,
+    0.467
+   ]
+  },
+  "ext": {
+   "dx": -0.0,
+   "dy": 0.27,
+   "col": [
+    177.799,
+    231.495,
+    200.504
+   ]
+  },
+  "shadows": [
+   {
+    "dx": -0.035,
+    "dy": 0.677,
+    "sigma": 1.683,
+    "op": 0.16
+   },
+   {
+    "dx": 59.666,
+    "dy": -38.291,
+    "sigma": 38.845,
+    "op": 0.093
+   }
+  ],
+  "blur": 0.3,
+  "thick": 0.0,
+  "ref": 49.2,
+  "origem": "s16.red",
+  "papel": "palavra de alerta em peso regular"
+ },
+ "rotulo-pilula": {
+  "face": [
+   205.211,
+   241.483,
+   253.994
+  ],
+  "face2": [
+   233.777,
+   250.085,
+   255.0
+  ],
+  "bevel": {
+   "size": 4.188,
+   "depth": 0.381,
+   "soften": 0.641,
+   "angle": 82.005,
+   "alt": 47.458,
+   "hi": [
+    255,
+    255,
+    255,
+    0.617
+   ],
+   "sh": [
+    0.0,
+    0.0,
+    0.0,
+    0.399
+   ]
+  },
+  "ext": {
+   "dx": -0.0,
+   "dy": 0.911,
+   "col": [
+    129.437,
+    170.358,
+    156.512
+   ]
+  },
+  "shadows": [
+   {
+    "dx": -0.164,
+    "dy": 2.452,
+    "sigma": 19.456,
+    "op": 0.163
+   },
+   {
+    "dx": 6.89,
+    "dy": 5.807,
+    "sigma": 16.696,
+    "op": 0.1
+   }
+  ],
+  "blur": 0.296,
+  "thick": 0.0,
+  "ref": 38,
+  "origem": "s10.dias",
+  "papel": "rótulo pequeno branco sobre pílula azul"
+ }
+}
