@@ -1,6 +1,6 @@
 {
   "versao": "1.0",
-  "atualizado_em": "2026-12-19",
+  "atualizado_em": "2026-12-20",
   "documento_legivel": "06-livro-de-regras-virais.md",
   "como_ler": "Cada regra é uma lei de produção. Aplique na ordem das etapas (E0 → E7). Regras com eliminatoria=true reprovam o vídeo no Gate 3 se falharem. 'forca' diz de onde vem a certeza: plataforma (Instagram/Meta confirmou), referencia (observado nos 16 vídeos virais da FONTE-004, que venderam de verdade), mercado (estudos e blogs de terceiros) e hipotese (proposta da ÓRBITA, a validar com dados). Nunca invente número, caso ou depoimento: sem dado real, a regra manda demonstrar em vez de afirmar.",
   "niveis_de_forca": {
@@ -754,15 +754,16 @@
       "liga_com": ["../10-vendas/02-ctas-dm-e-atribuicao.md"]
     },
     {
-      "id": "RV-70", "etapa": "E6", "titulo": "Duração: o mínimo que cumpre a promessa, até 3 min",
-      "regra": "Padrão ÓRBITA de 15–45 s; histórias e aulas até 90 s. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.",
-      "por_que": "Reels de até 3 min são elegíveis a recomendação (jan/2025). Mosseri diz que não há duração ideal. Um estudo de terceiros (2026) viu mais alcance em 90 s–3 min: teste antes de mudar o padrão.",
-      "como_aplicar": ["Corte tudo que não serve à tese.", "Teste 60–90 s via Trial Reels antes de adotar."],
-      "como_checar": "Duração ≤ 180 s.",
-      "exemplo_openmind": "Reel de dica: 20–30 s. História do fundador: 45–75 s.",
-      "erro_comum": "Encher linguiça para 'aumentar o tempo assistido'.",
+      "id": "RV-70", "etapa": "E6", "titulo": "Duração: ~40 s em média, nunca acima de 3 min",
+      "regra": "Padrão ÓRBITA: ~40 s em média (decisão do dono, D-026). O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado (D-027), nunca para encher. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.",
+      "por_que": "O dono definiu a média de ~40 s: cabem a dor, a virada, o resultado e a OpenMind. Reels de até 3 min são elegíveis a recomendação (jan/2025). Mosseri diz que não há duração ideal. Um estudo de terceiros (2026) viu mais alcance em 90 s–3 min: teste antes de mudar o padrão.",
+      "como_aplicar": ["Mire ~40 s; a faixa de trabalho é 30–50 s [VALIDAR].", "Cada trecho entrega algo novo (dor, virada, resultado, OpenMind, CTA). Corte tudo que não serve à tese.", "Teste 60–90 s via Trial Reels antes de adotar."],
+      "como_checar": "Duração ≤ 180 s (eliminatória). A média dos vídeos publicados no mês fica perto de 40 s.",
+      "exemplo_openmind": "Reel de apresentação para o empresário: ~40 s (dor que não escala → e se um agente cuidasse de tudo? → resultado → OpenMind → CTA). História do fundador: 45–75 s.",
+      "erro_comum": "Encher linguiça para 'aumentar o tempo assistido', ou cortar a OpenMind e o resultado para caber em 15 s.",
       "forca": "plataforma", "eliminatoria": true,
       "fontes": [
+        {"tipo": "dono", "nota": "D-026 (2026-12-20): 'os vídeos devem ser de em média 40 segundos'."},
         {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-reels-tips-3-minutes-unfiltered-nyc/741722/"},
         {"tipo": "web", "url": "https://buffer.com/resources/instagram-reels-length", "nota": "2,7 mi de Reels (jan–ago/2026): 90 s–3 min com mais alcance."}
       ],

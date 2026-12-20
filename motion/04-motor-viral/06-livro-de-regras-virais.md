@@ -3,7 +3,7 @@
 > **Módulo:** 04 · Motor Viral · **Status:** 🔵 Base pronta
 > **Para que serve:** a LEI de viralização da ÓRBITA. São regras numeradas (RV-xx), cada uma com fonte, porquê, como aplicar, como checar e o erro que a IA costuma cometer. Junta o que os 16 vídeos virais de referência ensinam (FONTE-004) com o que o Instagram confirmou e com pesquisa de mercado.
 > **Depende de:** [Algoritmo do Instagram](05-algoritmo-instagram.md), [Dossiês dos vídeos](../14-estilo-mestre/README.md) · **Alimenta:** [Template de Roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md), [OM-06 · Camada Estilo Mestre](../06-fabrica-de-prompts/openmind/OM-06-camada-estilo-mestre.md), [Templates](../14-estilo-mestre/templates/README.md), [Scorecard](../08-qualidade/01-scorecard.md)
-> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-19
+> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-20
 
 > ⚙️ **Arquivo gerado.** A fonte da verdade é [`regras-virais.json`](regras-virais.json). Para mudar uma regra, edite o JSON e rode `python3 -I motion/ferramentas/regras/gerar_livro.py` a partir da raiz do repositório. Não edite este `.md` à mão.
 
@@ -51,7 +51,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 - [ ] **RV-52 · Autoridade emprestada, sem usar a marca alheia**: Nenhuma marca, logo ou foto de terceiro na arte.
 - [ ] **RV-60 · Um CTA, no fim, com próximo passo concreto**: Contagem de CTAs = 1.
 - [ ] **RV-63 · Ancoragem honesta de preço**: A âncora tem fonte na ficha e nenhum preço é inventado.
-- [ ] **RV-70 · Duração: o mínimo que cumpre a promessa, até 3 min**: Duração ≤ 180 s.
+- [ ] **RV-70 · Duração: ~40 s em média, nunca acima de 3 min**: Duração ≤ 180 s (eliminatória). A média dos vídeos publicados no mês fica perto de 40 s.
 - [ ] **RV-71 · No máximo 5 hashtags**: Contagem ≤ 5.
 - [ ] **RV-73 · Capa legível no recorte 3:4**: O recorte 3:4, reduzido para 360 px de largura, continua legível.
 - [ ] **RV-74 · Zonas seguras**: O style frame com overlay não tem texto essencial nas zonas.
@@ -82,7 +82,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA enfia cinco ideias soltas num vídeo de 20 s, e nenhuma fica na memória.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:21–00:37): 1º C: clareza, a marca tem que ser entendida em segundos. · ⚙️ Prompt base P5: 'Keep it to one idea per shot.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:21–00:37): 1º C: clareza, a marca tem que ser entendida em segundos. · ⚙️ Prompt base P5: 'Keep it to one idea per shot.'
   
 **Ligações:** [01-template-de-roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md)
 
@@ -103,7 +103,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA começa com 'A OpenMind é uma empresa inovadora que…'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:25–00:36): Donald Miller: o cliente é o protagonista; você é o guia. · 🎞️ V09 (00:24–00:29): 'Você cuida do sorriso dos pacientes. A gente cuida de lotar a sua agenda.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:25–00:36): Donald Miller: o cliente é o protagonista; você é o guia. · 🎞️ [V09](../14-estilo-mestre/dossies/V09-bastidores-anuncio-dentista-ia-whatsapp.md) (00:24–00:29): 'Você cuida do sorriso dos pacientes. A gente cuida de lotar a sua agenda.'
   
 **Ligações:** [03-posicionamento-e-voz](../01-fundacao/03-posicionamento-e-voz.md)
 
@@ -123,7 +123,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA abre com 'Conheça os 5 recursos incríveis…'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:37–00:51): A Nike não posta catálogo: posta história de atleta, superação e identidade.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:37–00:51): A Nike não posta catálogo: posta história de atleta, superação e identidade.
   
 **Ligações:** [01-pilares-e-mix](01-pilares-e-mix.md)
 
@@ -143,7 +143,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Vídeo bonito sem CTA, ou CTA sem conteúdo antes.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:14–01:13): Regra dos 3 C: clareza, conteúdo, conversão; as marcas que dominam usam os três.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:14–01:13): Regra dos 3 C: clareza, conteúdo, conversão; as marcas que dominam usam os três.
   
 **Ligações:** [01-template-de-roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md)
 
@@ -163,7 +163,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA inventa uma história de origem emocionante que nunca aconteceu.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:35–00:43): Simon Sinek: comece pelo porquê; 'Por que você abriu o seu negócio? Isso também é conteúdo.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:35–00:43): Simon Sinek: comece pelo porquê; 'Por que você abriu o seu negócio? Isso também é conteúdo.'
   
 **Ligações:** [01-pilares-e-mix](01-pilares-e-mix.md)
 
@@ -183,7 +183,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** 'Empresas de todos os tamanhos podem se beneficiar…'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:43–00:51): 'Nenhum deles fala de algoritmo… Todos falam de pessoas.' · 🎞️ V09 (00:00–00:11): O dentista que recebe mensagens e perde pacientes. · 🎞️ V10 (00:00–00:06): 'Você, empresário de Pitanga e região…'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:43–00:51): 'Nenhum deles fala de algoritmo… Todos falam de pessoas.' · 🎞️ [V09](../14-estilo-mestre/dossies/V09-bastidores-anuncio-dentista-ia-whatsapp.md) (00:00–00:11): O dentista que recebe mensagens e perde pacientes. · 🎞️ [V10](../14-estilo-mestre/dossies/V10-bastidores-anuncio-agencia-trafego-local.md) (00:00–00:06): 'Você, empresário de Pitanga e região…'
   
 **Ligações:** [02-avatar-e-publico](../01-fundacao/02-avatar-e-publico.md)
 
@@ -268,7 +268,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Fade-in de 1 s do preto, logo animada e depois o assunto.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:03–00:15): MrBeast: 'os primeiros segundos decidem tudo… comece pelo mais impactante. Não com um oi, eu sou a Maria.' · 🌐 <https://metricool.com/instagram-reel-analytics/>: Skip rate e gráfico de retenção.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:03–00:15): MrBeast: 'os primeiros segundos decidem tudo… comece pelo mais impactante. Não com um oi, eu sou a Maria.' · 🌐 <https://metricool.com/instagram-reel-analytics/>: Skip rate e gráfico de retenção.
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md), [04-arquitetura-de-retencao](04-arquitetura-de-retencao.md)
 
@@ -289,7 +289,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Gancho de 25 palavras com a ideia no fim.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:32–00:37): Mensagem entendida nos 3 primeiros segundos. · 🌐 <https://metricool.com/instagram-reel-analytics/>: O skip rate mede quem desliza nos primeiros 3 segundos.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:32–00:37): Mensagem entendida nos 3 primeiros segundos. · 🌐 <https://metricool.com/instagram-reel-analytics/>: O skip rate mede quem desliza nos primeiros 3 segundos.
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md), [02-texto-cinetico-e-legendas](../03-motion-system/02-texto-cinetico-e-legendas.md)
 
@@ -310,7 +310,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Gancho de uma camada só ('Dicas de atendimento').
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V15 (00:00–00:20): 'Como criar um bom gancho?' → 'a melhor forma' → 'que ninguém pula' → 'as 3 melhores formas' → 'eu testei 30 ganchos… impossível de pular'; o contador vai de 100 a 10,2 mi.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V15](../14-estilo-mestre/dossies/V15-camadas-de-gancho-contador-views.md) (00:00–00:20): 'Como criar um bom gancho?' → 'a melhor forma' → 'que ninguém pula' → 'as 3 melhores formas' → 'eu testei 30 ganchos… impossível de pular'; o contador vai de 100 a 10,2 mi.
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md), [06-dicas-de-viralizacao](../14-estilo-mestre/06-dicas-de-viralizacao.md)
 
@@ -331,7 +331,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Usar sempre a mesma abertura até ela virar ruído.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V01 (00:00–00:19): Lista na tela sob o título fixo '10 ganchos que sempre funcionam'; termina em 'ME SEGUIR'.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V01](../14-estilo-mestre/dossies/V01-10-ganchos-talking-head.md) (00:00–00:19): Lista na tela sob o título fixo '10 ganchos que sempre funcionam'; termina em 'ME SEGUIR'.
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md)
 
@@ -351,7 +351,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Explicar o conceito antes de mostrar o contraste.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V13 (00:00–00:09): 'Se você falar o preço depois… vai pedir desconto. Se falar antes… não vai pedir.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (00:00–00:09): 'Se você falar o preço depois… vai pedir desconto. Se falar antes… não vai pedir.'
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md)
 
@@ -372,7 +372,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** 'Você quer melhorar seu atendimento?' (genérico, sem dor).
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V11 (00:00–00:07): 'Sabe o que acontece quando você demora 10 minutos para responder no WhatsApp? O cliente já foi falar com o concorrente.' · 🎞️ V09 (00:00–00:11): Dentista: mensagens que só pedem preço e somem, secretária perdendo horas, agenda vazia.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V11](../14-estilo-mestre/dossies/V11-anuncio-motion-atendimento-ia-mundos-de-cor.md) (00:00–00:07): 'Sabe o que acontece quando você demora 10 minutos para responder no WhatsApp? O cliente já foi falar com o concorrente.' · 🎞️ [V09](../14-estilo-mestre/dossies/V09-bastidores-anuncio-dentista-ia-whatsapp.md) (00:00–00:11): Dentista: mensagens que só pedem preço e somem, secretária perdendo horas, agenda vazia.
   
 **Ligações:** [03-banco-de-ganchos](03-banco-de-ganchos.md)
 
@@ -392,7 +392,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Prometer 5 e entregar 3, ou prometer 30 s e durar 50.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V12 (00:00–00:03): 'Regrinha… de design em 30 segundos, bora?' com contagem regressiva. · 🎞️ V01 (00:00): '10 ganchos que sempre funcionam'. · 🎞️ V16 (00:00–00:03): 'Quatro ideias que eu trouxe dos Estados Unidos… Parte 2'.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V12](../14-estilo-mestre/dossies/V12-regra-aurea-cores-30s.md) (00:00–00:03): 'Regrinha… de design em 30 segundos, bora?' com contagem regressiva. · 🎞️ [V01](../14-estilo-mestre/dossies/V01-10-ganchos-talking-head.md) (00:00): '10 ganchos que sempre funcionam'. · 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:00–00:03): 'Quatro ideias que eu trouxe dos Estados Unidos… Parte 2'.
   
 **Ligações:** [02-biblioteca-de-formatos](02-biblioteca-de-formatos.md)
 
@@ -432,7 +432,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Título que aparece e some no primeiro segundo.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V01 (00:00–00:19): Título fixo no topo; itens numerados no centro-baixo.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V01](../14-estilo-mestre/dossies/V01-10-ganchos-talking-head.md) (00:00–00:19): Título fixo no topo; itens numerados no centro-baixo.
   
 **Ligações:** [02-texto-cinetico-e-legendas](../03-motion-system/02-texto-cinetico-e-legendas.md)
 
@@ -478,7 +478,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Prometer 'o segredo' e nunca dizer qual é.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V13 (00:22–00:55): 'Existem duas regras importantíssimas…', 'Regra número 1', 'regra número 2'. · 🎞️ V16 (00:03–00:43): 'Em primeiro lugar… em quarto lugar'.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (00:22–00:55): 'Existem duas regras importantíssimas…', 'Regra número 1', 'regra número 2'. · 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:03–00:43): 'Em primeiro lugar… em quarto lugar'.
   
 **Ligações:** [04-arquitetura-de-retencao](04-arquitetura-de-retencao.md)
 
@@ -539,7 +539,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Legenda atrasada 0,5 s ou texto entrando todo de uma vez.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V05 (00:02–00:25): Texto dinâmico e 'zoom com o texto dinâmico' (o preferido).
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V05](../14-estilo-mestre/dossies/V05-modelos-de-edicao-texto-dinamico.md) (00:02–00:25): Texto dinâmico e 'zoom com o texto dinâmico' (o preferido).
   
 **Ligações:** [02-texto-cinetico-e-legendas](../03-motion-system/02-texto-cinetico-e-legendas.md)
 
@@ -559,7 +559,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Os 30 s inteiros no mesmo enquadramento com legenda.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V05 (00:00–00:25): Apresentação de modelos de edição com um meme de gato.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V05](../14-estilo-mestre/dossies/V05-modelos-de-edicao-texto-dinamico.md) (00:00–00:25): Apresentação de modelos de edição com um meme de gato.
   
 **Ligações:** [02-biblioteca-de-formatos](02-biblioteca-de-formatos.md)
 
@@ -579,7 +579,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Mostrar só o 'depois', bonito mas sem referência.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V08 (00:00–00:16): 'Cru desse jeito fica peba' → finalizado → 'consegue cobrar uns 10 mil'.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V08](../14-estilo-mestre/dossies/V08-antes-depois-paleta-cobrar-10k.md) (00:00–00:16): 'Cru desse jeito fica peba' → finalizado → 'consegue cobrar uns 10 mil'.
   
 **Ligações:** [02-biblioteca-de-formatos](02-biblioteca-de-formatos.md)
 
@@ -599,7 +599,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Ícone de lâmpada para 'ideia' e cérebro brilhante para 'IA'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V13 (00:00–01:25): Bastão amarelo e caixas de rótulo com números. · 🎞️ V12 (00:07–00:46): Seletor de cor HSB na tela. · 🎞️ V14 (00:14–01:13): Venn dos 3 C em colagem branca.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (00:00–01:25): Bastão amarelo e caixas de rótulo com números. · 🎞️ [V12](../14-estilo-mestre/dossies/V12-regra-aurea-cores-30s.md) (00:07–00:46): Seletor de cor HSB na tela. · 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:14–01:13): Venn dos 3 C em colagem branca.
   
 **Ligações:** [02-universo-3d](../02-marca-visual/02-universo-3d.md), [09-biblioteca-de-elementos](../14-estilo-mestre/09-biblioteca-de-elementos.md)
 
@@ -620,7 +620,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA inventa '+347% de vendas' para 'ficar mais forte'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V13 (00:36–00:54): Caso Fernando: ~70 mil investidos; de 100 a 300 mil reais/mês.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (00:36–00:54): Caso Fernando: ~70 mil investidos; de 100 a 300 mil reais/mês.
   
 **Ligações:** [01-norte-e-metas](../00-comando/01-norte-e-metas.md)
 
@@ -640,7 +640,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Prometer 30 s e o vídeo durar 55.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V12 (00:00–00:50): 'Regrinha… em 30 segundos' com contagem regressiva.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V12](../14-estilo-mestre/dossies/V12-regra-aurea-cores-30s.md) (00:00–00:50): 'Regrinha… em 30 segundos' com contagem regressiva.
   
 **Ligações:** [02-biblioteca-de-formatos](02-biblioteca-de-formatos.md)
 
@@ -661,7 +661,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA cria uma 'jornada do herói' fictícia e genérica.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V07 (00:00–00:39): 'Vamos tentar de novo… desapareci por mais de um ano… fiquei sem profundidade… esta página está diferente agora… Comente intro.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V07](../14-estilo-mestre/dossies/V07-reapresentacao-storytelling-editado.md) (00:00–00:39): 'Vamos tentar de novo… desapareci por mais de um ano… fiquei sem profundidade… esta página está diferente agora… Comente intro.'
   
 **Ligações:** [02-biblioteca-de-formatos](02-biblioteca-de-formatos.md)
 
@@ -681,7 +681,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Abrir com 'Conheça a OpenMind, a solução de IA…'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:15–00:25): Russell Brunson: gancho, história, oferta. · 🎞️ V11 (00:00–00:36): Anúncio: dor (0–7 s) → contraste (7–14 s) → mecanismo (14–30 s) → CTA (30–36 s).
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:15–00:25): Russell Brunson: gancho, história, oferta. · 🎞️ [V11](../14-estilo-mestre/dossies/V11-anuncio-motion-atendimento-ia-mundos-de-cor.md) (00:00–00:36): Anúncio: dor (0–7 s) → contraste (7–14 s) → mecanismo (14–30 s) → CTA (30–36 s).
   
 **Ligações:** [01-funil-reel-para-venda](../10-vendas/01-funil-reel-para-venda.md)
 
@@ -745,7 +745,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Azul e roxo neon em tudo (a 'cara de IA') ou cinco acentos competindo.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V02 (00:00–00:20): Rosa + bege + azul; verde + bege + vermelho; azul + branco (normal demais) + verde.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V02](../14-estilo-mestre/dossies/V02-paletas-hex-talking-head.md) (00:00–00:20): Rosa + bege + azul; verde + bege + vermelho; azul + branco (normal demais) + verde.
   
 **Ligações:** [10-sistema-de-cores](../14-estilo-mestre/10-sistema-de-cores.md)
 
@@ -765,7 +765,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Escolher cores 'no olho' e acabar sempre na mesma paleta.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V12 (00:07–00:46): Principal; 'subtrai 137,5 do matiz', 'brilho em 95'; 'reduz a saturação em 61,8', 'brilho em 81%'; 'brilho × 0,382' (70 → ~27%).
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V12](../14-estilo-mestre/dossies/V12-regra-aurea-cores-30s.md) (00:07–00:46): Principal; 'subtrai 137,5 do matiz', 'brilho em 95'; 'reduz a saturação em 61,8', 'brilho em 81%'; 'brilho × 0,382' (70 → ~27%).
   
 **Ligações:** [10-sistema-de-cores](../14-estilo-mestre/10-sistema-de-cores.md)
 
@@ -786,7 +786,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Texto branco centralizado num gradiente liso.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V08 (00:03–00:15): Cru × finalizado; 'cobrar uns 10 mil'.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V08](../14-estilo-mestre/dossies/V08-antes-depois-paleta-cobrar-10k.md) (00:03–00:15): Cru × finalizado; 'cobrar uns 10 mil'.
   
 **Ligações:** [01-scorecard](../08-qualidade/01-scorecard.md), [08-padrao-nada-simples](../14-estilo-mestre/08-padrao-nada-simples.md), [13-bonito-x-feio](../14-estilo-mestre/13-bonito-x-feio.md)
 
@@ -869,7 +869,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Conteúdo motivacional vago, sem ação.
 
-**Força:** 🟨 Mercado · **Fontes:** 🎞️ V12: Regra aplicável na hora (paleta em 30 s). · 🎞️ V13: Duas regras aplicáveis na próxima venda.
+**Força:** 🟨 Mercado · **Fontes:** 🎞️ [V12](../14-estilo-mestre/dossies/V12-regra-aurea-cores-30s.md): Regra aplicável na hora (paleta em 30 s). · 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md): Duas regras aplicáveis na próxima venda.
   
 **Ligações:** [01-pilares-e-mix](01-pilares-e-mix.md)
 
@@ -889,7 +889,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Explicar um método sem nome que ninguém consegue citar depois.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:08–00:16): 'Regra dos 3C'. · 🎞️ V13 (01:10–01:14): 'Isso é psicologia, especificamente viés de ancoragem.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:08–00:16): 'Regra dos 3C'. · 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (01:10–01:14): 'Isso é psicologia, especificamente viés de ancoragem.'
   
 **Ligações:** [01-template-de-roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md)
 
@@ -909,7 +909,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Colar a foto e o logo da empresa citada.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:00–00:52): 4 nomes, cada um com uma ideia. · 🎞️ V14 (00:24–01:02): Apple, Nike e Coca-Cola como exemplos.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:00–00:52): 4 nomes, cada um com uma ideia. · 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:24–01:02): Apple, Nike e Coca-Cola como exemplos.
   
 **Ligações:** [01-norte-e-metas](../00-comando/01-norte-e-metas.md)
 
@@ -929,7 +929,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Prometer parte 2 e nunca publicar.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V16 (00:02–00:03): 'Parte 2'. · 🎞️ V07 (00:01–00:06): 'A última vez que me apresentei aqui…'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:02–00:03): 'Parte 2'. · 🎞️ [V07](../14-estilo-mestre/dossies/V07-reapresentacao-storytelling-editado.md) (00:01–00:06): 'A última vez que me apresentei aqui…'
   
 **Ligações:** [01-calendario-editorial](../09-distribuicao/01-calendario-editorial.md)
 
@@ -949,7 +949,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Dor genérica ('dificuldades no atendimento').
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V09 (00:00–00:11) · 🎞️ V10 (00:00–00:12)
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V09](../14-estilo-mestre/dossies/V09-bastidores-anuncio-dentista-ia-whatsapp.md) (00:00–00:11) · 🎞️ [V10](../14-estilo-mestre/dossies/V10-bastidores-anuncio-agencia-trafego-local.md) (00:00–00:12)
   
 **Ligações:** [02-avatar-e-publico](../01-fundacao/02-avatar-e-publico.md)
 
@@ -973,7 +973,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** 'Curta, comente, compartilhe, salve e siga!'
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V14 (00:52–01:09): 3º C: conversão; 'toda campanha termina numa ação'. · 🎞️ V11 (00:30–00:36): 'Clique em Saiba Mais e coloque a IA pra vender por você.' · 🎞️ V09 (00:29–00:31): 'Fale agora com a gente no WhatsApp.'
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V14](../14-estilo-mestre/dossies/V14-regra-dos-3c-colagem-marketing.md) (00:52–01:09): 3º C: conversão; 'toda campanha termina numa ação'. · 🎞️ [V11](../14-estilo-mestre/dossies/V11-anuncio-motion-atendimento-ia-mundos-de-cor.md) (00:30–00:36): 'Clique em Saiba Mais e coloque a IA pra vender por você.' · 🎞️ [V09](../14-estilo-mestre/dossies/V09-bastidores-anuncio-dentista-ia-whatsapp.md) (00:29–00:31): 'Fale agora com a gente no WhatsApp.'
   
 **Ligações:** [02-ctas-dm-e-atribuicao](../10-vendas/02-ctas-dm-e-atribuicao.md)
 
@@ -993,7 +993,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** Usar 'comente X' em todo vídeo e derrubar o alcance.
 
-**Força:** 🟦 Plataforma · **Fontes:** 🎞️ V07 (00:37–00:39): 'Comente intro e eu te enviarei…' · 🎞️ V16 (00:50–00:52): 'Comente a palavra ideia e eu te mando…' · 🌐 <https://www.socialmediatoday.com/news/instagram-says-using-certain-ctas-can-impact-post-reach/717732/>: Pedir uma palavra pode reduzir o alcance. · 🌐 <https://www.socialmediatoday.com/news/instagram-clarifies-advice-on-single-word-ctas-and-longer-reels/718151/>: Esclarecimento posterior [VERIFICAR o texto]. · 🌐 <https://fastcompany.com/91646353/how-comment-commandeered-your-instagram-feed>
+**Força:** 🟦 Plataforma · **Fontes:** 🎞️ [V07](../14-estilo-mestre/dossies/V07-reapresentacao-storytelling-editado.md) (00:37–00:39): 'Comente intro e eu te enviarei…' · 🎞️ [V16](../14-estilo-mestre/dossies/V16-4-ideias-eua-cartoes-ui.md) (00:50–00:52): 'Comente a palavra ideia e eu te mando…' · 🌐 <https://www.socialmediatoday.com/news/instagram-says-using-certain-ctas-can-impact-post-reach/717732/>: Pedir uma palavra pode reduzir o alcance. · 🌐 <https://www.socialmediatoday.com/news/instagram-clarifies-advice-on-single-word-ctas-and-longer-reels/718151/>: Esclarecimento posterior [VERIFICAR o texto]. · 🌐 <https://fastcompany.com/91646353/how-comment-commandeered-your-instagram-feed>
   
 **Ligações:** [02-ctas-dm-e-atribuicao](../10-vendas/02-ctas-dm-e-atribuicao.md)
 
@@ -1013,7 +1013,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** 'Me siga para mais conteúdos' seco.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V15 (00:13–00:20) · 🎞️ V01 (00:19): 'ME SEGUIR' no fim da lista.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V15](../14-estilo-mestre/dossies/V15-camadas-de-gancho-contador-views.md) (00:13–00:20) · 🎞️ [V01](../14-estilo-mestre/dossies/V01-10-ganchos-talking-head.md) (00:19): 'ME SEGUIR' no fim da lista.
   
 **Ligações:** [02-ctas-dm-e-atribuicao](../10-vendas/02-ctas-dm-e-atribuicao.md)
 
@@ -1033,7 +1033,7 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 **Erro comum da IA.** A IA inventa 'de R$ 997 por R$ 97'.
 
-**Força:** 🟩 Referência viral · **Fontes:** 🎞️ V13 (00:28–01:25): Regra 1: o preço surge como comentário despretensioso. Regra 2: o 1º valor é 2–3× maior. Viés de ancoragem.
+**Força:** 🟩 Referência viral · **Fontes:** 🎞️ [V13](../14-estilo-mestre/dossies/V13-truque-preco-antecipado.md) (00:28–01:25): Regra 1: o preço surge como comentário despretensioso. Regra 2: o 1º valor é 2–3× maior. Viés de ancoragem.
   
 **Ligações:** [01-funil-reel-para-venda](../10-vendas/01-funil-reel-para-venda.md)
 
@@ -1060,23 +1060,24 @@ Copie para a ficha de produção. Qualquer caixa vazia = o vídeo volta.
 
 *Quando:* Exportação, capa, legenda e postagem.
 
-#### RV-70 · Duração: o mínimo que cumpre a promessa, até 3 min ⛔ eliminatória
+#### RV-70 · Duração: ~40 s em média, nunca acima de 3 min ⛔ eliminatória
 
-**Regra.** Padrão ÓRBITA de 15–45 s; histórias e aulas até 90 s. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.
+**Regra.** Padrão ÓRBITA: ~40 s em média (decisão do dono, D-026). O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado (D-027), nunca para encher. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.
 
-**Por quê.** Reels de até 3 min são elegíveis a recomendação (jan/2025). Mosseri diz que não há duração ideal. Um estudo de terceiros (2026) viu mais alcance em 90 s–3 min: teste antes de mudar o padrão.
+**Por quê.** O dono definiu a média de ~40 s: cabem a dor, a virada, o resultado e a OpenMind. Reels de até 3 min são elegíveis a recomendação (jan/2025). Mosseri diz que não há duração ideal. Um estudo de terceiros (2026) viu mais alcance em 90 s–3 min: teste antes de mudar o padrão.
 
 **Como aplicar.**
-- Corte tudo que não serve à tese.
+- Mire ~40 s; a faixa de trabalho é 30–50 s [VALIDAR].
+- Cada trecho entrega algo novo (dor, virada, resultado, OpenMind, CTA). Corte tudo que não serve à tese.
 - Teste 60–90 s via Trial Reels antes de adotar.
 
-**Como checar.** Duração ≤ 180 s.
+**Como checar.** Duração ≤ 180 s (eliminatória). A média dos vídeos publicados no mês fica perto de 40 s.
 
-**Exemplo OpenMind.** Reel de dica: 20–30 s. História do fundador: 45–75 s.
+**Exemplo OpenMind.** Reel de apresentação para o empresário: ~40 s (dor que não escala → e se um agente cuidasse de tudo? → resultado → OpenMind → CTA). História do fundador: 45–75 s.
 
-**Erro comum da IA.** Encher linguiça para 'aumentar o tempo assistido'.
+**Erro comum da IA.** Encher linguiça para 'aumentar o tempo assistido', ou cortar a OpenMind e o resultado para caber em 15 s.
 
-**Força:** 🟦 Plataforma · **Fontes:** 🌐 <https://www.socialmediatoday.com/news/instagram-reels-tips-3-minutes-unfiltered-nyc/741722/> · 🌐 <https://buffer.com/resources/instagram-reels-length>: 2,7 mi de Reels (jan–ago/2026): 90 s–3 min com mais alcance.
+**Força:** 🟦 Plataforma · **Fontes:** 🗣️ Dono da OpenMind: D-026 (2026-12-20): 'os vídeos devem ser de em média 40 segundos'. · 🌐 <https://www.socialmediatoday.com/news/instagram-reels-tips-3-minutes-unfiltered-nyc/741722/> · 🌐 <https://buffer.com/resources/instagram-reels-length>: 2,7 mi de Reels (jan–ago/2026): 90 s–3 min com mais alcance.
   
 **Ligações:** [05-algoritmo-instagram](05-algoritmo-instagram.md)
 
@@ -1385,7 +1386,7 @@ RV-62 CTA de seguir disfarçado de dica: Quando o objetivo é seguidor, transfor
 ⛔ RV-63 Ancoragem honesta de preço: Em vídeos de oferta, o primeiro número aparece cedo e de forma despretensiosa, como uma âncora REAL (custo da alternativa, caso real). O preço real vem depois. Nunca invente um preço 'de' falso.
 RV-64 'Link na bio' pode: Quando o destino é site, agenda ou WhatsApp, 'link na bio' é um CTA válido.
 [E6 · PUBLICAÇÃO]
-⛔ RV-70 Duração: o mínimo que cumpre a promessa, até 3 min: Padrão ÓRBITA de 15–45 s; histórias e aulas até 90 s. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.
+⛔ RV-70 Duração: ~40 s em média, nunca acima de 3 min: Padrão ÓRBITA: ~40 s em média (decisão do dono, D-026). O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado (D-027), nunca para encher. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.
 ⛔ RV-71 No máximo 5 hashtags: De 3 a 5 hashtags específicas do tema, somando a legenda e os comentários.
 RV-72 Palavra-chave em 3 lugares: A palavra-chave do tema aparece na fala, no texto da tela e na primeira linha da legenda.
 ⛔ RV-73 Capa legível no recorte 3:4: O título da capa fica no miolo 3:4 do quadro (1080×1440 central) e se lê em tamanho de grade.

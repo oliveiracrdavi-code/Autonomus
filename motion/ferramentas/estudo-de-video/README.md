@@ -3,7 +3,7 @@
 > **Módulo:** Ferramentas · **Status:** 🔵 Base pronta
 > **Para que serve:** transformar qualquer vídeo de referência (Reel, anúncio, gravação de tela) em material de estudo medido. Gera 1 frame a cada 50 ms, a transcrição com tempo por palavra, as métricas de ritmo e cor e os contact sheets. É a base de cada dossiê do [Estilo Mestre](../../14-estilo-mestre/README.md).
 > **Depende de:** ffmpeg, Python 3 + Pillow + numpy · (opcional) faster-whisper · **Alimenta:** [Dossiês](../../14-estilo-mestre/README.md) · [Protocolo de Entrada](../../00-comando/06-protocolo-de-entrada.md)
-> **Dono(a):** ÓRBITA · **Última revisão:** 2026-12-19
+> **Dono(a):** ÓRBITA · **Última revisão:** 2026-12-20
 
 ---
 
@@ -62,6 +62,7 @@ A saída vai para `motion/_entrada/_estudo/`, que fica **fora do git** porque é
 - Em trechos só com música, o Whisper pode **inventar** frases curtas: confira o `no_speech_prob` e ouça.
 - Em gravações de tela do Instagram, a interface do app aparece por cima. Ignore-a no design, mas registre o @, a legenda e o CTA do criador.
 - Sem GPU, a transcrição com large-v3-turbo leva cerca de 0,5× a duração do áudio (4 núcleos).
+- **YouTube:** o download feito daqui (servidor na nuvem) é bloqueado pelo próprio YouTube, que pede login para "confirmar que não é um robô" (teste de 2026-12-20, yt-dlp 2026.12.12). Peça o **arquivo do vídeo** (MP4) e coloque-o na [Caixa de Entrada](../../_entrada/README.md). Não contorne o bloqueio com cookies de conta pessoal.
 
 ---
 ### ✅ Critério de pronto

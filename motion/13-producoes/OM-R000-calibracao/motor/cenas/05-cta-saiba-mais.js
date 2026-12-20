@@ -13,7 +13,9 @@ module.exports = {
   async preload(L) { await C.carregar(L); },
   draw(ctx, f, n, L) {
     const I = C.img(), t = n - INI;
-    const cam = { s: L.lerp(1.0, 1.03, t / 60), x: 0, y: 0 };
+    // v2 (auditoria v1: 0,27 s e 0,37 s parados no cartão final): empurrão contínuo + respiração, varredura de luz na
+    // logo e a mão que relaxa depois do clique. Nada fica parado até o último quadro.
+    const cam = { s: L.lerp(1.0, 1.075, L.E.io(t / 60)), x: 4 * Math.sin(t / 11), y: -10 * L.E.io(t / 60) };
     C.mundoClaro(ctx, L, cam, { ly: 980 });
     ctx.save(); C.cam(ctx, L, cam);
     // luz atrás da logo
@@ -28,6 +30,18 @@ module.exports = {
     ctx.beginPath(); ctx.rect(xOrbeFim, LY - 40, (LX + LW - xOrbeFim + 30) * v, logoH + 80); ctx.clip();
     C.sprite(ctx, L, I.logoH, 540 + (1 - v) * -60, LY + logoH / 2, LW, { sombras: [['rgba(14,30,90,0.20)', 6, 2, 8], ['rgba(14,30,90,0.10)', 30, 18, 40]] });
     ctx.restore();
+    // varredura de luz na logo (CC Light Sweep: faixa inclinada de brilho só onde há logo, em 'screen')
+    const sw = L.kf(t, [[15, 0, 'io'], [33, 1]]);
+    if (sw > 0.001 && sw < 0.999) {
+      const bx = L.lerp(LX - 260, LX + LW + 260, sw);
+      L.layer(ctx, { op: 'screen', alpha: 0.85 }, g => {
+        C.sprite(g, L, I.logoH, 540, LY + logoH / 2, LW);
+        g.globalCompositeOperation = 'source-in';
+        const G = g.createLinearGradient(bx - 150, LY - 40, bx + 150, LY + logoH + 40);
+        G.addColorStop(0, 'rgba(255,255,255,0)'); G.addColorStop(0.5, 'rgba(235,244,255,0.95)'); G.addColorStop(1, 'rgba(255,255,255,0)');
+        g.fillStyle = G; g.fillRect(LX - 40, LY - 60, LW + 80, logoH + 120);
+      });
+    }
     // 2) orbe: o sprite da Orbe (vindo de S4) troca para a orbe da própria logo por dissolução curta
     const troca = L.kf(t, [[6, 0, 'io'], [12, 1]]);
     ctx.save(); ctx.beginPath(); ctx.rect(LX - 60, LY - 60, xOrbeFim - LX + 60, logoH + 120); ctx.clip();
@@ -58,7 +72,8 @@ module.exports = {
     // 4) mão: entra de baixo à direita, mira o botão, clica
     if (t >= 20) {
       const u = L.kf(t, [[20, 0, 'io'], [35, 1]]);
-      const px = L.lerp(1010, PIL.cx + 150, u) + (1 - u) * (1 - u) * 60, py = L.lerp(1700, PIL.cy + 40, u);
+      const relaxa = L.kf(t, [[44, 0, 'io'], [60, 1]]);           // depois do clique a mão recua um pouco (gesto humano)
+      const px = L.lerp(1010, PIL.cx + 150, u) + (1 - u) * (1 - u) * 60 + 46 * relaxa, py = L.lerp(1700, PIL.cy + 40, u) + 70 * relaxa;
       const clk = L.kf(t, [[36, 0, 'out'], [38, 1, 'io'], [43, 0]]);
       const sz = 150 * (1 - 0.1 * clk);
       cursor(ctx, L, 'point', px + 3.4 * sz / 32 + 4, py + 12.8 * sz / 32, sz, -0.12, 1);

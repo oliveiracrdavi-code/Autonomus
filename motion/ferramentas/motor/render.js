@@ -57,7 +57,8 @@ function drawAt(ctx, n) {
   for (const s of act) { ctx.save(); s.draw(ctx, n - s.from, n, L); ctx.restore(); }
 }
 const ativo = (s, n) => n >= s.from && n < s.to;
-function mbSamples(n) { let m = 1; for (const s of cenas) if (ativo(s, n)) m = Math.max(m, typeof s.mb === 'function' ? s.mb(n - s.from) : (s.mb || 1)); return m; }
+// ORBITA_MB=N força N amostras em todo quadro (diagnóstico e pares "bonito × feio": ORBITA_MB=1 = sem motion blur)
+function mbSamples(n) { if (process.env.ORBITA_MB) return Math.max(1, +process.env.ORBITA_MB); let m = 1; for (const s of cenas) if (ativo(s, n)) m = Math.max(m, typeof s.mb === 'function' ? s.mb(n - s.from) : (s.mb || 1)); return m; }
 function shutterAt(n) { let v = 0.5; for (const s of cenas) if (ativo(s, n) && s.shutter) v = Math.max(v, typeof s.shutter === 'function' ? s.shutter(n - s.from) : s.shutter); return v; }
 // A @napi-rs/canvas só devolve a memória nativa (ImageData, bitmaps do Skia) quando o coletor do V8 roda E o loop de
 // eventos gira (finalizadores adiados). Um quadro com 22 amostras de motion blur é síncrono: sem "respirar", as

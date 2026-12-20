@@ -69,11 +69,19 @@ function letras(ctx, L, s, x, y, o, n, t0, op = {}) {
 }
 
 // sprite (render 3D com alfa) centrado em (cx,cy) com largura w; sombras = [[cor, blur, dx, dy], ...] (drop shadow do AE)
+// o.filtro = filtro CSS do objeto (ex.: 'brightness(0.55) saturate(0.8)'): perspectiva atmosférica = o que está longe
+// some na cor do mundo (no escuro, escurece e perde saturação; no claro, clareia). É o "Levels/Hue-Sat" por camada do AE.
 function sprite(ctx, L, im, cx, cy, w, o = {}) {
   const h = im.height * w / im.width;
-  const pinta = g => { g.translate(cx, cy); if (o.rot) g.rotate(o.rot); if (o.sx !== undefined || o.sy !== undefined) g.scale(o.sx ?? 1, o.sy ?? 1); g.drawImage(im, -w / 2, -h / 2, w, h); };
+  const pinta = g => { g.translate(cx, cy); if (o.rot) g.rotate(o.rot); if (o.sx !== undefined || o.sy !== undefined) g.scale(o.sx ?? 1, o.sy ?? 1); if (o.filtro) L.rawFilter(g, o.filtro); g.drawImage(im, -w / 2, -h / 2, w, h); };
   if (o.sombras || (o.blur || 0) >= 0.15 || (o.alpha ?? 1) < 0.999 || o.op) L.layer(ctx, { blur: o.blur, alpha: o.alpha ?? 1, op: o.op, shadows: o.sombras }, pinta);
   else { ctx.save(); pinta(ctx); ctx.restore(); }
+}
+// "Levels: preto de saída" do AE: nenhum pixel abaixo do piso tingido (regra G2: mundo escuro nunca chega a preto puro).
+// 'lighten' fica com o maior valor por canal: só levanta o que está abaixo do piso; o resto não muda.
+function piso(ctx, cor = [11, 4, 6]) {
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'lighten'; ctx.globalAlpha = 1;
+  ctx.fillStyle = `rgb(${cor.join(',')})`; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); ctx.restore();
 }
 // tecla 3D: press 0..1 afunda a tecla e aperta a sombra (contato fica mais escuro e curto)
 function tecla(ctx, L, im, cx, cy, w, press = 0, o = {}) {
@@ -114,4 +122,4 @@ function flare(ctx, L, x, y, tam, a, cor = [180, 215, 255]) {
   L.halo(ctx, x, y, tam * 0.16, tam * 0.16, [255, 255, 255], 1.0 * a, 'lighter');
   ctx.restore();
 }
-module.exports = { MOTION, ARQ, ORBE, LOGOH, COR, carregar, img, rnd, cam, soco, mundoClaro, mundoEscuro, est, texto, larg, letras, sprite, tecla, aperto, pilula, PILULA, lupa, flare };
+module.exports = { MOTION, ARQ, ORBE, LOGOH, COR, carregar, img, rnd, cam, soco, mundoClaro, mundoEscuro, est, texto, larg, letras, sprite, piso, tecla, aperto, pilula, PILULA, lupa, flare };

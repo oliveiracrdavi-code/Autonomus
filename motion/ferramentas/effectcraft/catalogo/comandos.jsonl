@@ -1,0 +1,766 @@
+{"id": "anim.addKeyframe", "rotulo": "Add Keyframe", "menu": ["Animation"], "params": "{} — keys the selected properties at the CTI"}
+{"id": "anim.applyBuiltinPreset", "rotulo": "Apply Built-in Animation Preset", "menu": null, "params": "{preset: id|name (see anim.builtinPresets), layers?}"}
+{"id": "anim.applyPreset", "rotulo": "Apply Animation Preset...", "menu": ["Animation"], "params": "{path | preset, layers?} — saved effects and text animators are added to each layer, with their keys at the CTI"}
+{"id": "anim.applyRecentPreset", "rotulo": "Recent Animation Presets", "menu": null, "params": "{index? | path?, layers?}"}
+{"id": "anim.browsePresets", "rotulo": "Browse Presets...", "menu": ["Animation"], "params": null}
+{"id": "anim.builtinPresets", "rotulo": "Built-in Animation Presets", "menu": null, "params": "{category?}"}
+{"id": "anim.clearRecentPresets", "rotulo": "Clear Recent Presets", "menu": ["Animation", "Recent Animation Presets"], "params": null}
+{"id": "anim.reveal", "rotulo": "Reveal Properties", "menu": null, "params": "{kind: keyframes|animation|modified}"}
+{"id": "anim.savePreset", "rotulo": "Save Animation Preset...", "menu": ["Animation"], "params": "{path (.ecpreset), name?} — saves the selected properties/effects; a text animator with a selected property is saved whole"}
+{"id": "app.about", "rotulo": "About EffectCraft...", "menu": null, "params": null}
+{"id": "app.capabilities", "rotulo": "App Capabilities", "menu": null, "params": "{} → version, command/effect counts, export formats, parity summary"}
+{"id": "app.commandPalette", "rotulo": "Quick Apply...", "menu": ["Edit"], "params": "{query?}"}
+{"id": "app.find", "rotulo": "Find", "menu": ["File"], "params": "{query?: string, status?: all|available|missing}"}
+{"id": "app.gpuInfo", "rotulo": "GPU Information...", "menu": null, "params": null}
+{"id": "app.hide", "rotulo": "Hide EffectCraft", "menu": null, "params": null}
+{"id": "app.hideOthers", "rotulo": "Hide Others", "menu": null, "params": null}
+{"id": "app.keyboardShortcuts", "rotulo": "Keyboard Shortcuts", "menu": ["Edit"], "params": null}
+{"id": "app.quit", "rotulo": "Quit EffectCraft", "menu": null, "params": null}
+{"id": "app.settings", "rotulo": "Settings...", "menu": null, "params": "{page?: general|startup|project|composition|previews|appearance|grids|labels|type|import|export|audio|disk|memory|video|3d|scripting}"}
+{"id": "app.showAll", "rotulo": "Show All", "menu": null, "params": null}
+{"id": "app.templates", "rotulo": "Templates", "menu": null, "params": "{kind: renderSettings|outputModule}"}
+{"id": "cache.diskStats", "rotulo": "Disk Cache Statistics", "menu": null, "params": null}
+{"id": "camera.analyze", "rotulo": "Analyze", "menu": null, "params": "{layer?, effect?: uid|name|index, wait?: block until done}"}
+{"id": "camera.cancel", "rotulo": "Cancel", "menu": null, "params": null}
+{"id": "camera.create", "rotulo": "Create Camera", "menu": null, "params": "{layer?, effect?}"}
+{"id": "camera.createFromSolve", "rotulo": "Create from Camera Solve", "menu": null, "params": "{kind: text|solid|null|shadowCatcher|camera, points?: [id] (default: selected), target?: {center, normal, size?} (comp world), multiple?, layer?, effect?}"}
+{"id": "camera.deletePoints", "rotulo": "Delete Selected Points", "menu": null, "params": "{points?: [id] (default: selected), layer?, effect?, wait?}"}
+{"id": "camera.dolly", "rotulo": "Dolly Camera", "menu": null, "params": "{amount (px, + = forward), mode?: towardsCursor|toCursor|toCameraPoi (alias toCameraTarget; default: along the view axis), cursor? [x,y], point? [x,y,z], layer?, merge?} — returns `pivot` (null: the point of interest or, without mode, the view axis)"}
+{"id": "camera.exportBlender", "rotulo": "Export Scene to Blender...", "menu": null, "params": "{path: .py, comp?, layer?, effect?, sensorWidth?: mm (default 36), unitScale?: Blender units per comp pixel (default 0.01), startFrame?: positive integer (default 1), includePoints?: true}"}
+{"id": "camera.fromModel", "rotulo": "Create Cameras from 3D Model", "menu": ["Layer", "Camera"], "params": "{comp?, layers?: 3D model layers (default selected)}"}
+{"id": "camera.fromView", "rotulo": "Create Camera from 3D View", "menu": ["Layer", "Camera"], "params": "{comp?}"}
+{"id": "camera.linkFocusToLayer", "rotulo": "Link Focus Distance to Layer", "menu": ["Layer", "Camera"], "params": "{comp?, camera?, layer?}"}
+{"id": "camera.linkFocusToPoi", "rotulo": "Link Focus Distance to Point of Interest", "menu": ["Layer", "Camera"], "params": "{comp?, camera?}"}
+{"id": "camera.orbit", "rotulo": "Orbit Camera", "menu": null, "params": "{yaw|dx deg, pitch|dy deg, mode?: aroundCursor|aroundScene|aroundCameraPoi (default; alias aroundCameraTarget), cursor? [x,y] comp px, point? [x,y,z] pivot, layer?, merge?} — current 3D view (camera layer in Active Camera); returns `pivot`, the world point used (null when the tool works about the point of interest)"}
+{"id": "camera.orbitNull", "rotulo": "Create Orbit Null", "menu": ["Layer", "Camera"], "params": "{comp?, layer?: camera (default selected/active)}"}
+{"id": "camera.pan", "rotulo": "Pan Camera", "menu": null, "params": "{dx, dy (comp px), mode?: underCursor|cameraPoi (default; alias toCameraTarget), cursor? [x,y], point? [x,y,z], layer?, merge?} — returns `pivot` (null: the point of interest)"}
+{"id": "camera.points", "rotulo": "3D Camera Tracker Points", "menu": null, "params": "{layer?, effect?, time?: comp seconds} → visible solved points"}
+{"id": "camera.selectPoints", "rotulo": "Select Track Points", "menu": null, "params": "{points: [id], add?, toggle?}"}
+{"id": "camera.setFocusToLayer", "rotulo": "Set Focus Distance to Layer", "menu": ["Layer", "Camera"], "params": "{comp?, camera?, layer?}"}
+{"id": "camera.setGroundPlane", "rotulo": "Set Ground Plane and Origin", "menu": null, "params": "{points?: [id] (default: selected), layer?, effect?}"}
+{"id": "camera.solveStatus", "rotulo": "3D Camera Tracker Status", "menu": null, "params": "{layer?, effect?}"}
+{"id": "camera.stereoRig", "rotulo": "Create Stereo 3D Rig", "menu": ["Layer", "Camera"], "params": "{comp?, configuration?: stereoPair|centerRight|centerLeft, sceneDepth? (% of comp width, default 3), convergence?: bool, convergenceOf?: poi|zoom, zOffset?, view3d?: 3D Glasses view index (default 5 Balanced Colored Red Blue)}"}
+{"id": "command.describe", "rotulo": "Describe Command", "menu": null, "params": "{command} → id, label, menu, shortcut, params doc, JSON `schema`, enabled"}
+{"id": "command.list", "rotulo": "List Commands", "menu": null, "params": "{filter?, enabledOnly?, schemas? (add each command's params JSON Schema)}"}
+{"id": "comp.activateRecent", "rotulo": "Activate Most Recent Composition in Hierarchy", "menu": null, "params": "{comp?}"}
+{"id": "comp.addMarker", "rotulo": "Add Marker", "menu": null, "params": "{time?, comment?}"}
+{"id": "comp.close", "rotulo": "Close Composition", "menu": null, "params": "{comp?}"}
+{"id": "comp.copyFrame", "rotulo": "Copy Frame to Clipboard", "menu": ["Composition"], "params": "{comp?, time?, scale?}"}
+{"id": "comp.cropToLayerBounds", "rotulo": "Crop Comp to Selected Layer(s) Bounds", "menu": ["Composition"], "params": "{layers?}"}
+{"id": "comp.cropToRegionOfInterest", "rotulo": "Crop Comp to Region of Interest", "menu": ["Composition"], "params": "{comp?}"}
+{"id": "comp.deleteAllMarkers", "rotulo": "Delete All Markers", "menu": null, "params": "{comp?}"}
+{"id": "comp.deletePreset", "rotulo": "Delete Composition Preset", "menu": null, "params": "{name}"}
+{"id": "comp.flowchart", "rotulo": "Composition Flowchart", "menu": ["Composition"], "params": null}
+{"id": "comp.info", "rotulo": "Composition Info", "menu": null, "params": "{comp?}"}
+{"id": "comp.miniFlowchart", "rotulo": "Composition Mini-Flowchart", "menu": ["Composition"], "params": null}
+{"id": "comp.new", "rotulo": "New Composition...", "menu": ["Composition"], "params": "{name?, width?, height?, frameRate?, duration? (s), startTime? (s) | startTimecode?, background? [r,g,b]|#hex, pixelAspect?, shutterAngle?, shutterPhase?, motionBlurSamples?, adaptiveSampleLimit? (16–256), preserveFrameRate?: bool, preserveResolution?: bool, renderer?: classic3D|advanced3D, anchor?, open?}"}
+{"id": "comp.open", "rotulo": "Open Composition", "menu": null, "params": "{comp: id|name}"}
+{"id": "comp.openInEssentialGraphics", "rotulo": "Open in Essential Graphics", "menu": ["Composition"], "params": "{comp?} → makes it the Essential Graphics panel's Primary composition and shows the panel"}
+{"id": "comp.presets", "rotulo": "Composition Presets", "menu": null, "params": null}
+{"id": "comp.renderer", "rotulo": "Renderer", "menu": null, "params": "{renderer?: advanced3d|classic3d (omit to read), value?}"}
+{"id": "comp.responsiveTime", "rotulo": "Responsive Design — Time", "menu": null, "params": "{op: intro|outro|workArea}"}
+{"id": "comp.revealInProject", "rotulo": "Reveal Composition in Project", "menu": ["Layer", "Reveal"], "params": "{comp?}"}
+{"id": "comp.saveFrameAs", "rotulo": "File...", "menu": ["Composition", "Save Frame As"], "params": "{path (.png; with queue: an output path or template), time?, scale?, queue?: bool (add a Render Queue item from the Frame Default templates instead of writing now), transparent?: bool (default true)}"}
+{"id": "comp.saveFrameAsExr", "rotulo": "ProEXR...", "menu": ["Composition", "Save Frame As"], "params": "{path (.exr), comp?, time?, scale?} → a multi-layer OpenEXR: composite R,G,B,A + `<layer>.R/G/B/A` per layer (linear, premultiplied)"}
+{"id": "comp.saveFrameAsPsd", "rotulo": "Photoshop Layers...", "menu": ["Composition", "Save Frame As"], "params": "{path (.psd), comp?, time?, scale?} → a layered PSD: one layer per visible comp layer (blend mode, opacity) + the merged frame"}
+{"id": "comp.savePreset", "rotulo": "Save Composition Preset", "menu": null, "params": "{name, width, height, pixelAspect, frameRate} (replaces a saved preset with the same name)"}
+{"id": "comp.scale", "rotulo": "Scale Composition", "menu": null, "params": "{comp?, factor? (2 = twice the size) | width? | height? (the other side keeps the aspect ratio)}"}
+{"id": "comp.setPosterTime", "rotulo": "Set Poster Time", "menu": ["Composition"], "params": null}
+{"id": "comp.setSwitch", "rotulo": "Composition Switch", "menu": null, "params": "{switch: hideShy|motionBlur|frameBlending|draft3d, value?}"}
+{"id": "comp.settings", "rotulo": "Composition Settings...", "menu": ["Composition"], "params": "{comp?, name?, width?, height?, anchor? 0-8 (resize anchor, 4 = center), frameRate?, duration?, startTime? (s) | startTimecode?, background?, shutterAngle?, shutterPhase?, motionBlurSamples?, adaptiveSampleLimit? (16–256), preserveFrameRate?: bool (nested or in the render queue it shows only its own frames), preserveResolution?: bool (nested, it renders at full size), pixelAspect?, renderer?: classic3D|advanced3D}"}
+{"id": "comp.trimToWorkArea", "rotulo": "Trim Comp to Work Area", "menu": ["Composition"], "params": "{comp?}"}
+{"id": "comp.vr.createEnvironment", "rotulo": "Create VR Environment...", "menu": ["Composition", "VR"], "params": "{comp?, size?: face pixels (1024), position?: [x,y,z]}"}
+{"id": "comp.vr.environments", "rotulo": "VR Environments", "menu": null, "params": "{} → [{output, name, cubeMap, faces: [{face, comp, camera}], view: [x, y, z]}]"}
+{"id": "comp.vr.extractCubemap", "rotulo": "Extract Cubemap...", "menu": ["Composition", "VR"], "params": "{comp?, faceSize?}"}
+{"id": "comp.vr.setView", "rotulo": "VR View Orientation", "menu": null, "params": "{comp? (an environment's output / cube map / face comp), orientation?: [x, y, z] degrees, pan?, tilt?, roll?} → turns the six face cameras together"}
+{"id": "comp.workArea", "rotulo": "Set Work Area", "menu": null, "params": "{start?, end?, set?: begin|end (at CTI)}"}
+{"id": "comp.workAreaToSelection", "rotulo": "Set Work Area to Selected Layers", "menu": null, "params": "{comp?, layers? (default the selected layers; the whole composition with none)}"}
+{"id": "contentFill.generate", "rotulo": "Generate Fill Layer", "menu": null, "params": "{layer?, method?: object|surface|edgeBlend, range?: workArea|entire, alphaExpansion? (px), lightingCorrection?: none|subtle|moderate|strong, referenceLayer?, referenceTime? (s), outputDir?, wait?: bool}"}
+{"id": "contentFill.set", "rotulo": "Content-Aware Fill Settings", "menu": null, "params": "{method?: object|surface|edgeBlend, range?: workArea|entire, alphaExpansion? (px), lightingCorrection?: none|subtle|moderate|strong, referenceLayer?: layer|null, referenceTime? (s)}"}
+{"id": "edit.clear", "rotulo": "Clear", "menu": ["Edit"], "params": "{layers?}"}
+{"id": "edit.copy", "rotulo": "Copy", "menu": ["Edit"], "params": "{layers?} (keyframes, effects or shape items when they are selected)"}
+{"id": "edit.copyExpressionOnly", "rotulo": "Copy Expression Only", "menu": ["Edit"], "params": null}
+{"id": "edit.copyWithPropertyLinks", "rotulo": "Copy with Property Links", "menu": ["Edit"], "params": "{layers?} (selected properties, or layers, as expressions linking to the originals)"}
+{"id": "edit.copyWithRelativePropertyLinks", "rotulo": "Copy with Relative Property Links", "menu": ["Edit"], "params": "{layers?} (like Copy with Property Links, using thisComp)"}
+{"id": "edit.cut", "rotulo": "Cut", "menu": ["Edit"], "params": "{layers?} (keyframes, effects or shape items when they are selected)"}
+{"id": "edit.deselectAll", "rotulo": "Deselect All", "menu": ["Edit"], "params": null}
+{"id": "edit.duplicate", "rotulo": "Duplicate", "menu": ["Edit"], "params": "{layers?, merge?} (without layers: during a text edit the edited layer, else the selected effects, shape items or text animators, else the selected layers)"}
+{"id": "edit.editOriginal", "rotulo": "Edit Original...", "menu": ["Edit"], "params": null}
+{"id": "edit.extractWorkArea", "rotulo": "Extract Work Area", "menu": ["Edit"], "params": "{layers?}"}
+{"id": "edit.history", "rotulo": "History", "menu": null, "params": "{steps?: n (undo n steps), redo?: n}"}
+{"id": "edit.history.goto", "rotulo": "Go to History State", "menu": null, "params": "{index? (from edit.history.list) | id? | steps? (negative = back along the line)}"}
+{"id": "edit.history.list", "rotulo": "History", "menu": null, "params": "{} → {states: [{index, id, label, parent, depth, current, line, future}], current, branches}"}
+{"id": "edit.label", "rotulo": "Label", "menu": ["Edit", "Label"], "params": "{label: Red|Yellow|Aqua|…, layers?, keys?, target?: layers}"}
+{"id": "edit.liftWorkArea", "rotulo": "Lift Work Area", "menu": ["Edit"], "params": "{layers?}"}
+{"id": "edit.paste", "rotulo": "Paste", "menu": ["Edit"], "params": "{} (layers, keyframes at the CTI, effects, shape items into the selected shape layers, or property links / expressions)"}
+{"id": "edit.pasteReversedKeyframes", "rotulo": "Paste Reversed Keyframes", "menu": ["Edit"], "params": "{layers?, prop?|path?, time?}"}
+{"id": "edit.pasteSvg", "rotulo": "Paste SVG as Shapes", "menu": null, "params": "{svg: SVG markup, name?, comp?} → {layer, skipped} (Edit ▸ Paste runs it for SVG on the system clipboard)"}
+{"id": "edit.pasteTextFormattingOnly", "rotulo": "Paste Text Formatting Only", "menu": ["Edit"], "params": "{layer?} (the copied text's formatting on the selected text or text layers)"}
+{"id": "edit.pasteTextMatchFormatting", "rotulo": "Paste Text and Match Formatting", "menu": ["Edit"], "params": "{text?} (the clipboard's text in the style at the caret)"}
+{"id": "edit.purge", "rotulo": "Purge", "menu": null, "params": "{what?: all|memoryAndDisk|memory|disk|3d|image|snapshot}"}
+{"id": "edit.purgeUndo", "rotulo": "Undo", "menu": ["Edit", "Purge"], "params": null}
+{"id": "edit.redo", "rotulo": "Redo", "menu": ["Edit"], "params": null}
+{"id": "edit.selectAll", "rotulo": "Select All", "menu": ["Edit"], "params": null}
+{"id": "edit.selectLabelGroup", "rotulo": "Select Label Group", "menu": ["Edit", "Label"], "params": null}
+{"id": "edit.splitLayer", "rotulo": "Split Layer", "menu": ["Edit"], "params": "{layers?}"}
+{"id": "edit.undo", "rotulo": "Undo", "menu": ["Edit"], "params": null}
+{"id": "editor.state", "rotulo": "Editor State", "menu": null, "params": null}
+{"id": "effect.apply", "rotulo": "Apply Effect", "menu": null, "params": "{effect: id|name (e.g. Gaussian Blur), layers?}"}
+{"id": "effect.applyLast", "rotulo": "Last Effect", "menu": ["Effect"], "params": "{layers?}"}
+{"id": "effect.copy", "rotulo": "Copy Effects", "menu": null, "params": "{layer?, effect? | effects?: [uid|name|index]} (default: the selected effects)"}
+{"id": "effect.cryptomatteAt", "rotulo": "Cryptomatte At", "menu": null, "params": "{layer?, effect?: index|uid|name, x, y (effect space), scale?, time?, probeOnly?: bool (don't build the probe)} → {name, hash, layer, selected} | {pending} | null — the Cryptomatte ID under the point"}
+{"id": "effect.duplicate", "rotulo": "Duplicate Effect", "menu": null, "params": "{layer?, effect}"}
+{"id": "effect.editDropdown", "rotulo": "Edit Dropdown Menu", "menu": null, "params": "{layer, path?|prop?, items: [string]}"}
+{"id": "effect.helpers.list", "rotulo": "List Effect Helpers", "menu": null, "params": "{} → {helpers: [{program, name, version, loads, running, effects, restarts, error}], blocked: [effect ids]}"}
+{"id": "effect.helpers.load", "rotulo": "Load Plug-ins Through Helper...", "menu": null, "params": "{path (a file or folder an installed helper accepts, e.g. a folder of .ofx plug-ins for an OpenFX helper; the menu asks for a folder)} → {loaded: [{id, name, category, helper}], errors}"}
+{"id": "effect.helpers.scan", "rotulo": "Scan for Effect Helpers", "menu": null, "params": "{retry?} → {paths, helpers, loaded, errors}: starts the effect helpers installed in helpers/ next to the app, helpers/ in the settings folder and EFFECTCRAFT_HELPER_PATH, and adds their effects; retry turns effects that kept stopping their helper back on"}
+{"id": "effect.list", "rotulo": "List Effects", "menu": null, "params": "{filter?} → [{params: [{id, name, type, default, options?, min?, max?, sliderMin?, sliderMax?, decimals?}]}]; popup indices are zero-based (JSX uses one-based values)"}
+{"id": "effect.manage", "rotulo": "Manage Effects...", "menu": ["Effect"], "params": null}
+{"id": "effect.paste", "rotulo": "Paste Effects", "menu": null, "params": "{layers?} — adds the copied effects to the layers"}
+{"id": "effect.pickColor", "rotulo": "Pick Effect Colour", "menu": null, "params": "{layer?, effect?: index|uid|name, param: id (e.g. screenColour) | prop: uid, x, y (effect space), average?: bool (5×5), time?} — the colour of the effect's input there"}
+{"id": "effect.pickCryptomatte", "rotulo": "Pick Cryptomatte", "menu": null, "params": "{layer?, effect?: index|uid|name, x, y (effect space), mode?: replace|add|remove (default replace), scale? (preview resolution, default 1), time?, probeOnly?} → {name, hash, layer, selection, changed, selected} | {pending} — edits the Cryptomatte effect's Selection with the ID under the point"}
+{"id": "effect.plugins.install", "rotulo": "Install Effect Plug-in...", "menu": null, "params": "{path (.wasm plug-in: copied into the Plug-ins folder and loaded on every start) | folder (a plug-in bundle: every .wasm goes into the Plug-ins folder and every .jsx becomes a ScriptUI panel), bundle? (the menu: ask for a folder)}"}
+{"id": "effect.plugins.list", "rotulo": "List Effect Plug-ins", "menu": null, "params": "{} → {api, wasm, helpers, plugins: [{id, name, category, version, author, source, params, error}]}"}
+{"id": "effect.plugins.load", "rotulo": "Load Effect Plug-in...", "menu": null, "params": "{path (.wasm / .wat plug-in, WebAssembly ABI 1 or 2) | folder (loads every .wasm in it)}"}
+{"id": "effect.remove", "rotulo": "Remove Effect", "menu": null, "params": "{layer?, effect: index|uid|name}"}
+{"id": "effect.removeAll", "rotulo": "Remove All", "menu": ["Effect"], "params": "{layers?}"}
+{"id": "effect.reorder", "rotulo": "Reorder Effect", "menu": null, "params": "{layer?, effect, index}"}
+{"id": "effect.reset", "rotulo": "Reset Effect", "menu": null, "params": "{layer?, effect}"}
+{"id": "effect.setLabel", "rotulo": "Effect Label", "menu": null, "params": "{layer?, effect, label: name|index 0-16 (None clears)}"}
+{"id": "effect.swapTintColors", "rotulo": "Swap Tint Colors", "menu": null, "params": "{comp?, layer?, effect?: index|uid|name} — swaps Tint's Map Black To and Map White To at the current layer time in one undo step"}
+{"id": "effect.toggle", "rotulo": "Toggle Effect", "menu": null, "params": "{layer?, effect, value?}"}
+{"id": "effect.warning", "rotulo": "Effect Warning", "menu": null, "params": "{layer?, effect?: index|uid|name (default: the selected effect), time?} → {effect, warning: string|null} — what Effect Controls warns about (an OCIO config it can't read, transforms it passes through)"}
+{"id": "effects.copyPresetsFolderPath", "rotulo": "Copy Presets Folder Path", "menu": null, "params": null}
+{"id": "engine.batch", "rotulo": "Run Commands (Batch)", "menu": null, "params": "{steps: [{command, params?}], label? (undo step name, default Batch), atomic?: bool (default true: a failing step rolls the whole batch back)} → {steps, results: [each step's result]}; a string param \"$N\" or \"$N.key.0\" is step N's result (1-based), e.g. {\"layer\": \"$1.layer\"}"}
+{"id": "essential.addComment", "rotulo": "Add Comment", "menu": null, "params": "{comp?, text?, group?}"}
+{"id": "essential.addGroup", "rotulo": "Add Group", "menu": null, "params": "{comp?, name?, index?}"}
+{"id": "essential.addMedia", "rotulo": "Add Media Replacement", "menu": null, "params": "{layer, name?, group?}"}
+{"id": "essential.addMirror", "rotulo": "Add Mirror", "menu": null, "params": "{comp?, control, name?, group?, index?}"}
+{"id": "essential.addProperty", "rotulo": "Add Property to Essential Graphics", "menu": ["Animation"], "params": "{comp?, layer?, path?|prop?: uid (default: the selected properties), name?, group?: control id, index?, as?: font (Source Text font family/style/size) | scale (uniform Scale), mirror?: bool (a property already present is added as a mirror; default true)}"}
+{"id": "essential.canAdd", "rotulo": "Can Add Property to Essential Graphics", "menu": null, "params": "{layer, path|prop, as?} → {ok, type?, reason?}"}
+{"id": "essential.exportTemplate", "rotulo": "Essential Graphics Template...", "menu": ["File", "Export"], "params": "{comp?, path (.ectemplate), name?}"}
+{"id": "essential.importTemplate", "rotulo": "Essential Graphics Template...", "menu": ["File", "Import"], "params": "{path (.ectemplate), comp?, addToComp?: bool}"}
+{"id": "essential.instance", "rotulo": "Essential Properties of a precomp layer", "menu": null, "params": "{layer}"}
+{"id": "essential.linkProperty", "rotulo": "Link Property to Control", "menu": null, "params": "{comp?, control, layer?, path?|prop? (default: the selected property)}"}
+{"id": "essential.list", "rotulo": "Essential Graphics controls", "menu": null, "params": "{comp?, supported?: bool}"}
+{"id": "essential.move", "rotulo": "Move Control", "menu": null, "params": "{comp?, control, group?: id (null = top level), index?}"}
+{"id": "essential.pushToComp", "rotulo": "Push Override Values to Source", "menu": null, "params": "{layer, control? (default: all overridden)}"}
+{"id": "essential.remove", "rotulo": "Remove Control", "menu": null, "params": "{comp?, control}"}
+{"id": "essential.rename", "rotulo": "Rename Control", "menu": null, "params": "{comp?, control, name}"}
+{"id": "essential.revert", "rotulo": "Revert", "menu": null, "params": "{layer, control? (default: all overridden)}"}
+{"id": "essential.set", "rotulo": "Set Essential Property", "menu": null, "params": "{layer, control: id|name, value | item (media)}"}
+{"id": "essential.setName", "rotulo": "Essential Graphics Name", "menu": null, "params": "{comp?, name}"}
+{"id": "essential.setPrimary", "rotulo": "Primary Composition", "menu": null, "params": "{comp}"}
+{"id": "essential.soloSupported", "rotulo": "Solo Supported Properties", "menu": null, "params": "{on?}"}
+{"id": "essential.templateInfo", "rotulo": "Read a template's manifest", "menu": null, "params": "{path}"}
+{"id": "essential.unlinkProperty", "rotulo": "Unlink Property", "menu": null, "params": "{comp?, control, layer?, path?|prop? (default: the selected property)}"}
+{"id": "expr.errors", "rotulo": "Expression errors (the error bar)", "menu": null, "params": "{comp?, time? (s)}"}
+{"id": "expr.languageMenu", "rotulo": "Expression Language menu", "menu": null, "params": null}
+{"id": "face.model.download", "rotulo": "Download Face Tracking Model", "menu": null, "params": "{id, wait?} — the official model, verified (desktop; uses the system curl)"}
+{"id": "face.model.install", "rotulo": "Install Face Tracking Model", "menu": null, "params": "{path: model file, id?, wait?} — verified against the registry's SHA-256"}
+{"id": "face.model.remove", "rotulo": "Remove Face Tracking Model", "menu": null, "params": "{id}"}
+{"id": "face.model.select", "rotulo": "Use Face Tracking Model", "menu": null, "params": "{id: classical|mediapipe-face, wait?} (face tracking uses it; wait: loaded before returning)"}
+{"id": "face.models", "rotulo": "Face Tracking Models", "menu": null, "params": null}
+{"id": "file.applyInterpretation", "rotulo": "Apply Interpretation", "menu": ["File", "Interpret Footage"], "params": "{items?|item?}"}
+{"id": "file.autoSave", "rotulo": "Auto-Save Now", "menu": null, "params": null}
+{"id": "file.checkOutput", "rotulo": "Check Output File", "menu": null, "params": "{path} → {path, blocked, source?: footage|proxy|project, reason?}: whether an export may be written to path (it may not replace a file the project reads)"}
+{"id": "file.clearRecent", "rotulo": "Clear Recent Projects", "menu": ["File", "Open Recent"], "params": null}
+{"id": "file.clearRecentFootage", "rotulo": "Clear Recent Footage", "menu": ["File", "Import Recent Footage"], "params": null}
+{"id": "file.close", "rotulo": "Close", "menu": ["File"], "params": "{comp?}"}
+{"id": "file.closeProject", "rotulo": "Close Project", "menu": ["File"], "params": null}
+{"id": "file.collectFiles", "rotulo": "Collect Files...", "menu": ["File", "Dependencies"], "params": "{folder}"}
+{"id": "file.consolidateFootage", "rotulo": "Consolidate All Footage", "menu": ["File", "Dependencies"], "params": null}
+{"id": "file.createProxy", "rotulo": "Create Proxy", "menu": null, "params": "{kind: still|movie, comp?|item?, path?|output? (template), resolution? (default 0.5)}"}
+{"id": "file.cycleBitDepth", "rotulo": "Cycle Project Bit Depth", "menu": null, "params": null}
+{"id": "file.executeFile", "rotulo": "Execute File", "menu": null, "params": "{path, confirmed?}"}
+{"id": "file.exportAep", "rotulo": "Adobe After Effects Project...", "menu": ["File", "Export"], "params": "{path (.aep), allowLosses?: bool (export although parts cannot be exported), dryRun?: bool (only return the report)}"}
+{"id": "file.exportLottie", "rotulo": "Lottie JSON...", "menu": ["File", "Export"], "params": "{comp?, path (.json or .lottie), includeExpressions?: bool, textAsShapes?: bool}"}
+{"id": "file.exportTimeline", "rotulo": "Adobe Premiere Pro Project...", "menu": ["File", "Export"], "params": "{comp?, path (Final Cut Pro XML .xml for Premiere Pro or .fcpxml .otio .edl .aaf .omf), format?: xml|fcpxml|otio|edl|aaf|omf, prerender?: none|unsupported|all, precomps?: nest|prerender, background?: bool (pre-render and write as a job, jobs.list / jobs.wait; returns {job})}"}
+{"id": "file.findMissing", "rotulo": "Find Missing", "menu": null, "params": "{what: footage|effects|fonts}"}
+{"id": "file.import", "rotulo": "File...", "menu": ["File", "Import"], "params": "{paths: [string] (files or folders), sequence?: bool (the Sequence checkbox: true imports numbered stills of one run as one image sequence, one picked file bringing its whole run and several picked files that range; default false: picked or dropped files import as stills, as in After Effects; folders' runs import as sequences; false imports stills and a folder's files individually), alphabetical?: bool (Force Alphabetical Order: every image of that type in the folder, by name), frameRate?: fps (image sequences; default Settings ▸ Import ▸ Sequence Footage), importAs?: footage|composition|compositionLayerSizes (Photoshop, PhotoCraft, PDF, Illustrator and EPS files), layer?: name|index (footage of one Photoshop layer), page?: number from 1 (PDF / Illustrator page), drag?: bool (dropped files: Settings ▸ Import ▸ Default Drag Import As; files import as stills unless sequence), addToComp?: bool (also add them to the active comp, at time?, index?, position? as in layer.addItem), newComp?: bool (make one new composition of the footage and solids imported, as file.newCompFromSelection with single; a layered file imported as a composition is that composition and gets no other; takes precedence over addToComp), background?: bool (probe the files in a background job, jobs.list / jobs.wait; returns {job})}"}
+{"id": "file.importAep", "rotulo": "Adobe After Effects Project...", "menu": ["File", "Import"], "params": "{path (.aep or .aepx), allowLosses?: bool (import although parts cannot be imported), dryRun?: bool (only return the report), applySettings?: bool (take over the file's project settings; default: when the project has no compositions)}"}
+{"id": "file.importLottie", "rotulo": "Lottie...", "menu": ["File", "Import"], "params": "{path (.json or .lottie)}"}
+{"id": "file.importMultiple", "rotulo": "Multiple Files...", "menu": ["File", "Import"], "params": "{paths: [string]}"}
+{"id": "file.importPlaceholder", "rotulo": "Placeholder...", "menu": ["File", "Import"], "params": "{name?, width?, height?, frameRate?, duration? (s)}"}
+{"id": "file.importProject", "rotulo": "EffectCraft Project...", "menu": ["File", "Import"], "params": "{path (.ecproj or .ecprojx)} — merges the project into a folder named after the file; returns {folder, items, comps, rootComps, primaryComp (the only root comp, else null), missingMedia, warnings}"}
+{"id": "file.importRecent", "rotulo": "Import Recent Footage", "menu": null, "params": "{index? | path?}"}
+{"id": "file.importSolid", "rotulo": "Solid...", "menu": ["File", "Import"], "params": "{name?, color?, width?, height?}"}
+{"id": "file.importTimeline", "rotulo": "Adobe Premiere Pro Project...", "menu": ["File", "Import"], "params": "{path (.xml Final Cut Pro XML from Premiere Pro or .fcpxml .otio .edl .aaf .omf), format?: auto|xml|fcpxml|otio|edl|aaf|omf, edlFrameRate?: number}"}
+{"id": "file.importVanishingPoint", "rotulo": "Vanishing Point (.vpe)...", "menu": ["File", "Import"], "params": "{} (always disabled: undocumented format)"}
+{"id": "file.incrementAndSave", "rotulo": "Increment and Save", "menu": ["File"], "params": null}
+{"id": "file.installScript", "rotulo": "Install Script File...", "menu": ["File", "Scripts"], "params": "{path (.jsx / .js)} → copies it to the Scripts folder; it appears in File ▸ Scripts"}
+{"id": "file.installScriptUIPanel", "rotulo": "Install ScriptUI Panel...", "menu": ["File", "Scripts"], "params": "{path (.jsx / .js)} → copies it to the ScriptUI Panels folder; it appears in the Window menu"}
+{"id": "file.interpretFootage", "rotulo": "Main...", "menu": ["File", "Interpret Footage"], "params": "{items?|item?, frameRate?: fps|\"file\", alpha?: straight|premultiplied|ignore|guess, guessAlpha?, matteColor?|premulColor?, invertAlpha?, loop?, pixelAspect?, fields?: off|upper|lower, colorProfile?: srgb|rec709|rec2020|p3|auto, linearLight?, preserveRgb? (the file's values unconverted), overrideStart?: bool (false: Use Source File Timecode), startTimecode?: timecode|frame (Override Start), logConversion? (Cineon Settings of DPX and Cineon files), cineonUnits?: 10bit|8bit|float, convertedBlack?, convertedWhite?, pointUnits?: 10bit|8bit|float (the units of convertedBlack and convertedWhite; default cineonUnits, else the footage's Units), tenBitBlack?, tenBitWhite? (0..1023), currentGamma? (0.1..10), highlightRolloff? (0..100)}"}
+{"id": "file.interpretProxy", "rotulo": "Proxy...", "menu": ["File", "Interpret Footage"], "params": "{items?|item?, alpha?, guessAlpha?, matteColor?|premulColor?, invertAlpha?, frameRate?, loop?, pixelAspect?, fields?, colorProfile?, linearLight?, preserveRgb?, overrideStart?, startTimecode? (as file.interpretFootage), logConversion?, cineonUnits?, convertedBlack?, convertedWhite?, pointUnits?, tenBitBlack?, tenBitWhite?, currentGamma?, highlightRolloff? (Cineon Settings of DPX and Cineon proxies)}"}
+{"id": "file.newCompFromSelection", "rotulo": "New Comp from Selection...", "menu": ["File"], "params": "{duration? (s, for stills), single?: bool (one comp for all), dimensionsFrom?: index, sequence?: bool, overlap?: bool, overlapDuration? (s), transition?: off|dissolveFront|crossDissolve, addToRenderQueue?: bool} → {comps}"}
+{"id": "file.newFromTemplate", "rotulo": "New Project from Template...", "menu": ["File", "New"], "params": "{} → the Home screen's Templates tab"}
+{"id": "file.newProject", "rotulo": "New Project", "menu": ["File", "New"], "params": null}
+{"id": "file.open", "rotulo": "Open Project...", "menu": ["File"], "params": "{path}"}
+{"id": "file.openDemoProject", "rotulo": "Open Demo Project", "menu": ["Help"], "params": null}
+{"id": "file.openRecent", "rotulo": "Open Recent", "menu": null, "params": "{index? | path?}"}
+{"id": "file.projectSettings", "rotulo": "Project Settings...", "menu": ["File"], "params": "{bitDepth?: 8|16|32, colorEngine?: adobe|ocio, workingSpace?: none|srgb|rec709|rec2020|p3|acescg|aces2065, workingGamma?: 2.2|2.4 (with no working space), linearize?, blendLinear?, hdr?: clip|compand|toneMap, outputSpace?: srgb|rec709|rec2020|p3|rec2100pq|rec2100hlg, renderer?: gpu|software, timeDisplay?: timecode|frames|feet35|feet16, frameStart?: 0|1 (Frame Count: Start at 0 / Start at 1)}"}
+{"id": "file.recoveryInfo", "rotulo": "Auto-Save Status", "menu": null, "params": null}
+{"id": "file.reduceProject", "rotulo": "Reduce Project", "menu": ["File", "Dependencies"], "params": "{} (keeps the selected comps and what they use)"}
+{"id": "file.relinkFootage", "rotulo": "Relink Missing Footage...", "menu": ["File", "Dependencies"], "params": "{folder: string (recursive desktop search, no symlinks; max 100000 entries), dryRun?: bool (report only), wait?: bool (return results inline; otherwise jobs.list/jobs.wait)} — relinks only unique exact filenames with compatible metadata; preserves interpretation and sequence ranges. Reports high/low confidence and ambiguous, incompatible, unsupported or notFound items."}
+{"id": "file.reloadFootage", "rotulo": "Reload Footage", "menu": ["File"], "params": "{items?|item?}"}
+{"id": "file.rememberInterpretation", "rotulo": "Remember Interpretation", "menu": ["File", "Interpret Footage"], "params": "{item?}"}
+{"id": "file.removeUnusedFootage", "rotulo": "Remove Unused Footage", "menu": ["File", "Dependencies"], "params": null}
+{"id": "file.replaceFootage", "rotulo": "File...", "menu": ["File", "Replace Footage"], "params": "{path, item?, sequence?: bool (a numbered still brings its image sequence; default: the item keeps its kind, so a still stays a still and a sequence stays a sequence), alphabetical?: bool}"}
+{"id": "file.replaceWithLayeredComp", "rotulo": "With Layered Comp", "menu": ["File", "Replace Footage"], "params": "{item?}"}
+{"id": "file.replaceWithPlaceholder", "rotulo": "Placeholder...", "menu": ["File", "Replace Footage"], "params": "{item?, width?, height?, frameRate?, duration?}"}
+{"id": "file.replaceWithPrecomp", "rotulo": "Replace with Precomposition", "menu": null, "params": "{item?}"}
+{"id": "file.replaceWithSolid", "rotulo": "Solid...", "menu": ["File", "Replace Footage"], "params": "{item?, color?, width?, height?}"}
+{"id": "file.revealInFinder", "rotulo": "Reveal in Finder", "menu": ["File"], "params": "{item?}"}
+{"id": "file.revert", "rotulo": "Revert", "menu": ["File"], "params": null}
+{"id": "file.runScript", "rotulo": "Run Script File...", "menu": ["File", "Scripts"], "params": "{path (.jsx/.js JavaScript, or a .jsonl/.json command script) | name (an installed or sample script, see file.scripts.list) | recent: index (File ▸ Scripts ▸ Recent Script Files, 0 = the most recent) | steps: [{command, params}]}"}
+{"id": "file.runShutdownScripts", "rotulo": "Run Shutdown Scripts", "menu": null, "params": "{} → closes the project, then runs the scripts in Scripts/Shutdown in alphabetical order (frontends call it as the app quits; their modal dialogs close as if canceled) → {ran: [name], waiting: [name], failed: [{name, error}]}"}
+{"id": "file.runStartupScripts", "rotulo": "Run Startup Scripts", "menu": null, "params": "{} → runs the scripts in Scripts/Startup in alphabetical order (frontends call it at launch) → {ran: [name], waiting: [name] (in a modal dialog), failed: [{name, error}]}"}
+{"id": "file.save", "rotulo": "Save", "menu": ["File"], "params": "{path?}"}
+{"id": "file.saveAs", "rotulo": "Save As...", "menu": ["File", "Save As"], "params": "{path}"}
+{"id": "file.saveCopy", "rotulo": "Save a Copy...", "menu": ["File", "Save As"], "params": "{path}"}
+{"id": "file.saveCopyAsXml", "rotulo": "Save a Copy As XML...", "menu": ["File", "Save As"], "params": "{path: .ecprojx}"}
+{"id": "file.scripts.list", "rotulo": "List Scripts", "menu": null, "params": "{} → [{name (`Folder/File.jsx` in a subfolder), panel, source: installed|sample|extension}]"}
+{"id": "file.setProxy", "rotulo": "File...", "menu": ["File", "Set Proxy"], "params": "{path, items?|item?}"}
+{"id": "file.setProxyNone", "rotulo": "None", "menu": ["File", "Set Proxy"], "params": "{items?|item?}"}
+{"id": "file.timelineFormats", "rotulo": "Timeline Interchange Formats", "menu": null, "params": null}
+{"id": "file.uninstallScript", "rotulo": "Uninstall Script", "menu": null, "params": "{name (a script at the top of a Scripts folder, not `Folder/File.jsx`)}"}
+{"id": "file.useProxy", "rotulo": "Use Proxy", "menu": null, "params": "{items?|item?, on?}"}
+{"id": "file.watchFolder", "rotulo": "Watch Folder...", "menu": ["File"], "params": "{folder, stop?: bool} → watches the folder for .ecproj files with queued renders, renders them and writes `<project>.status.json`"}
+{"id": "file.watchFolder.poll", "rotulo": "Poll Watch Folder", "menu": null, "params": "{folder? (default: the watched one)} → renders new projects now: {watching, rendered: [{project, state: done|failed, items: [{comp, status, output}]}]}"}
+{"id": "footage.check", "rotulo": "Check Footage", "menu": null, "params": "{items?: [id], wait?} — look for every footage file (in the background unless `wait`) and flag missing items"}
+{"id": "footage.clearInOut", "rotulo": "Clear In and Out", "menu": null, "params": null}
+{"id": "footage.info", "rotulo": "Footage Panel State", "menu": null, "params": null}
+{"id": "footage.missing", "rotulo": "Missing Footage", "menu": null, "params": "{} → {missing: [{item, name, path}]}"}
+{"id": "footage.open", "rotulo": "Open in Footage Panel", "menu": null, "params": "{item: id|name}"}
+{"id": "footage.overlayEdit", "rotulo": "Overlay Edit", "menu": null, "params": "{item?, comp?, in? (s), out? (s), at? (comp s; default the current time)}"}
+{"id": "footage.relink", "rotulo": "Relink Footage", "menu": null, "params": "{item, path} — point a footage item at its file's new location (keeps the interpretation) and relink the other missing files found in the same place"}
+{"id": "footage.reloadChanged", "rotulo": "Reload Changed Footage", "menu": null, "params": "{} — reload the footage whose file changed on disk since it was last seen (size or modification time; Settings ▸ Import ▸ Automatically Reload Footage runs this in the background; image sequences only with All Footage); files seen for the first time are only remembered. Returns {files, reloaded}"}
+{"id": "footage.rippleInsertEdit", "rotulo": "Ripple Insert Edit", "menu": null, "params": "{item?, comp?, in? (s), out? (s), at? (comp s; default the current time)}"}
+{"id": "footage.setIn", "rotulo": "Set In Point", "menu": null, "params": "{time? | frame? (default: the panel's time)}"}
+{"id": "footage.setOut", "rotulo": "Set Out Point", "menu": null, "params": "{time? | frame? (default: the panel's time)}"}
+{"id": "footage.setTime", "rotulo": "Footage Panel Time", "menu": null, "params": "{time? (s, source) | frame?}"}
+{"id": "help.appPage", "rotulo": "EffectCraft Home Page", "menu": ["Help"], "params": null}
+{"id": "help.discord", "rotulo": "Join the ArtCraft Discord...", "menu": ["Help"], "params": null}
+{"id": "help.docs", "rotulo": "EffectCraft Help...", "menu": null, "params": "{page?: help|scripting|expressions|effects|agents}"}
+{"id": "help.enableLogging", "rotulo": "Enable Logging", "menu": ["Help"], "params": "{on?}"}
+{"id": "help.exportRepro", "rotulo": "Save Bug Repro...", "menu": null, "params": "{path? (default: Repros in the settings folder)} → {path, steps}: the steps since the project was opened, for a bug report (commands and parameters only)"}
+{"id": "help.github", "rotulo": "EffectCraft on GitHub", "menu": ["Help"], "params": null}
+{"id": "help.inAppTutorials", "rotulo": "In-App Tutorials...", "menu": ["Help"], "params": "{} → the Home screen's Learn tab"}
+{"id": "help.onlineTutorials", "rotulo": "Online Tutorials...", "menu": ["Help"], "params": null}
+{"id": "help.reportIssue", "rotulo": "Provide Feedback...", "menu": ["Help"], "params": null}
+{"id": "help.revealLogFile", "rotulo": "Reveal Logging File", "menu": ["Help"], "params": null}
+{"id": "help.sibling", "rotulo": "Other ArtCraft Apps", "menu": null, "params": "{app: photocraft|vectorcraft|filmcraft|lightcraft|pdfcraft|designcraft, kind?: page|github}"}
+{"id": "help.systemInfo", "rotulo": "System Information", "menu": null, "params": null}
+{"id": "help.systemReport", "rotulo": "System Compatibility Report...", "menu": ["Help"], "params": "{quiet?}"}
+{"id": "help.website", "rotulo": "ArtCraft Website", "menu": ["Help"], "params": null}
+{"id": "item.metadata", "rotulo": "Metadata", "menu": null, "params": "{item?: id|name}"}
+{"id": "jobs.cancel", "rotulo": "Cancel Job", "menu": null, "params": "{job?: render|track|maskTrack|warp|camera|roto|task:<n>|all}"}
+{"id": "jobs.list", "rotulo": "Background Jobs", "menu": null, "params": null}
+{"id": "jobs.wait", "rotulo": "Wait for Background Jobs", "menu": null, "params": null}
+{"id": "journal.export", "rotulo": "Export Command Journal", "menu": null, "params": "{path? (write the script there)} → {script, steps} or {path, steps}: the commands run since the project was last opened, as a replay script (docs/agents.md, Repro scripts)"}
+{"id": "keys.audioToKeyframes", "rotulo": "Convert Audio to Keyframes", "menu": ["Animation", "Keyframe Assistant"], "params": "{comp?}"}
+{"id": "keys.copy", "rotulo": "Copy Keyframes", "menu": null, "params": null}
+{"id": "keys.delete", "rotulo": "Delete Keyframes", "menu": null, "params": null}
+{"id": "keys.deselectAll", "rotulo": "Deselect All Keyframes and Properties", "menu": null, "params": null}
+{"id": "keys.easyEase", "rotulo": "Easy Ease", "menu": ["Animation", "Keyframe Assistant"], "params": "{which?: both|in|out}"}
+{"id": "keys.easyEaseIn", "rotulo": "Easy Ease In", "menu": ["Animation", "Keyframe Assistant"], "params": null}
+{"id": "keys.easyEaseOut", "rotulo": "Easy Ease Out", "menu": ["Animation", "Keyframe Assistant"], "params": null}
+{"id": "keys.exponentialScale", "rotulo": "Exponential Scale", "menu": ["Animation", "Keyframe Assistant"], "params": "{} — two selected Scale keys"}
+{"id": "keys.info", "rotulo": "Keyframe Info", "menu": null, "params": "{keys?: [{layer, prop, time}]}"}
+{"id": "keys.interpolation", "rotulo": "Keyframe Interpolation...", "menu": ["Animation"], "params": "{interpolation?: linear|bezier|continuousBezier|autoBezier|hold, in?|out?: linear|bezier|hold, autoBezier?, continuous?, spatial?: linear|bezier|continuousBezier|autoBezier, roving?}"}
+{"id": "keys.move", "rotulo": "Move Keyframes", "menu": null, "params": "{delta (s), merge?}"}
+{"id": "keys.nudge", "rotulo": "Nudge Keyframes", "menu": null, "params": "{frames, merge?}"}
+{"id": "keys.nudgeBackward", "rotulo": "Move Keyframes 1 Frame Earlier", "menu": null, "params": null}
+{"id": "keys.nudgeBackward10", "rotulo": "Move Keyframes 10 Frames Earlier", "menu": null, "params": null}
+{"id": "keys.nudgeForward", "rotulo": "Move Keyframes 1 Frame Later", "menu": null, "params": null}
+{"id": "keys.nudgeForward10", "rotulo": "Move Keyframes 10 Frames Later", "menu": null, "params": null}
+{"id": "keys.paste", "rotulo": "Paste Keyframes", "menu": null, "params": "{layers?, prop?|path?, time?}"}
+{"id": "keys.quickOffset", "rotulo": "Quick Offset Keyframes", "menu": null, "params": "{delta (comp s: the last layer's keys' move), merge?, fromStart?: bool (with merge: delta is the whole drag)}"}
+{"id": "keys.rpfCameraImport", "rotulo": "RPF Camera Import", "menu": ["Animation", "Keyframe Assistant"], "params": "{path: .json|.csv camera data, comp?}"}
+{"id": "keys.select", "rotulo": "Select Keyframes", "menu": null, "params": "{keys: [{layer, prop: uid | path (or `path`), time (layer s by default)}], timeBase?: layer|comp, add?, toggle?: bool (Shift+click: in or out of the selection), selectProperties?: bool (their properties and layers too, as a Timeline click does)}"}
+{"id": "keys.selectAll", "rotulo": "Select All Keyframes", "menu": null, "params": "{layers?, visible?: [{layer, prop}] (every key of these properties)}"}
+{"id": "keys.selectEqual", "rotulo": "Select Equal Keyframes", "menu": null, "params": null}
+{"id": "keys.selectFollowing", "rotulo": "Select Following Keyframes", "menu": null, "params": null}
+{"id": "keys.selectLabelGroup", "rotulo": "Select Keyframe Label Group", "menu": null, "params": "{scope: selected|all|visibleSelected|visibleAll, visible?: [prop uid]}"}
+{"id": "keys.selectPrevious", "rotulo": "Select Previous Keyframes", "menu": null, "params": null}
+{"id": "keys.set", "rotulo": "Edit Keyframe", "menu": null, "params": "{layer?, path|prop, time (layer s by default), newTime? (same base), timeBase?: layer|comp, value?, merge?}"}
+{"id": "keys.setEase", "rotulo": "Set Keyframe Ease", "menu": null, "params": "{layer?, path|prop, time (layer s), side: in|out, dim?, speed?, influence? %, merge?}"}
+{"id": "keys.setLabel", "rotulo": "Keyframe Label", "menu": null, "params": "{label: name|none|0–16}"}
+{"id": "keys.setMuted", "rotulo": "Mute Keyframes", "menu": ["Animation"], "params": "{muted?: bool (default true)}"}
+{"id": "keys.setSpatialTangents", "rotulo": "Edit Spatial Tangents", "menu": null, "params": "{layer?, path|prop, time (layer s), in?: [dx,dy,dz?], out?, break?, merge?}"}
+{"id": "keys.smooth", "rotulo": "Smoother", "menu": null, "params": "{tolerance? (property units, 1)}"}
+{"id": "keys.timeReverse", "rotulo": "Time-Reverse Keyframes", "menu": ["Animation", "Keyframe Assistant"], "params": null}
+{"id": "keys.toggleHold", "rotulo": "Toggle Hold Keyframe", "menu": ["Animation"], "params": null}
+{"id": "keys.toggleTransform", "rotulo": "Add or Remove Transform Keyframe", "menu": null, "params": "{layers?, prop: anchor|position|scale|rotation|opacity} (Alt+Shift+A/P/S/R/T)"}
+{"id": "keys.transform", "rotulo": "Transform Keyframes", "menu": null, "params": "{timeScale?, timeAnchor? (comp s), timeOffset? (s), valueScale?, valueAnchor?, valueOffset?, dim? | dims?: [d…], merge?, fromStart?: bool (with merge: values are the whole transform since the drag started)}"}
+{"id": "keys.velocity", "rotulo": "Keyframe Velocity...", "menu": ["Animation"], "params": "{inSpeed?, inInfluence? %, outSpeed?, outInfluence? % (numbers or per-dimension arrays), continuous?}"}
+{"id": "keys.wiggle", "rotulo": "Wiggler", "menu": null, "params": "{apply?: spatial|temporal, noise?: smooth|jagged, dimensions?: one|same|independent, dimension? (index for `one`), frequency? (keys/s, 5), magnitude?, seed?}"}
+{"id": "layer.addItem", "rotulo": "Add Footage to Comp", "menu": ["File"], "params": "{item: id|name, time? (s, where the layer starts), index? (1-based stack position; default above the selected layer), position? ([x, y] comp px; default the centre), duration? (s, for a still), in? (s, the In point in comp time; default the start), out? (s, the Out point; default the end of the footage or the comp; in must be before out), anchor? ([x, y] layer px; default the centre)}"}
+{"id": "layer.addMarker", "rotulo": "Add Marker", "menu": ["Layer", "Markers"], "params": "{layers?, time?, comment?}"}
+{"id": "layer.addMask", "rotulo": "New Mask", "menu": ["Layer", "Mask"], "params": "{layer?, shape?: rect|ellipse|rounded|polygon|star, rect? [x,y,w,h] (layer space; a polygon or star fits its width), roundness? (a rounded rectangle's corner radius in px; default 20), mode?}"}
+{"id": "layer.addShapeItem", "rotulo": "Add (Shape)", "menu": null, "params": "{layer?, kind: group|rect|ellipse|star|polygon|path|fill|stroke|gfill|gstroke|trim|repeater|round|offset|pucker|twist|zigzag|wiggle|wiggler|merge|frontColor|bevelColor|sideColor|backColor, group?: uid|path} → {uid, path} (frontColor…backColor: the group's Front / Bevel / Side / Back item, which colours that surface of every extruded paint in the group in Advanced 3D)"}
+{"id": "layer.addTextAnimator", "rotulo": "Animate Text", "menu": null, "params": "{layer?, properties: [anchor|position|scale|skew|rotation|opacity|transformAll|lineAnchor|lineSpacing|characterOffset|characterValue|blur|fillColor|fillHue|fillSaturation|fillBrightness|fillOpacity|strokeColor|strokeHue|strokeSaturation|strokeBrightness|strokeOpacity|strokeWidth|tracking|frontColor|bevelColor|sideColor|backColor|perChar3d], name?}"}
+{"id": "layer.addTextAnimatorProperty", "rotulo": "Add Property", "menu": null, "params": "{layer?, animator?: uid|index (1-based; a uid match wins over an index), property: (see layer.addTextAnimator)}"}
+{"id": "layer.addTextSelector", "rotulo": "Add Text Selector", "menu": null, "params": "{layer?, animator?: uid|index (1-based; a uid match wins over an index), kind: range|wiggly|expression}"}
+{"id": "layer.align", "rotulo": "Align Layers", "menu": null, "params": "{edge: left|hcenter|right|top|vcenter|bottom, to?: composition|selection (default composition), layers?}"}
+{"id": "layer.alignVideoToData", "rotulo": "Align Video to Data", "menu": ["Layer", "Time"], "params": "{layer?, data?: data footage id|name, key?: time field, videoStart?: ISO date-time | hh:mm:ss | timecode | seconds (default: file creation time), dataStart? (comp s of the first sample, 0)}"}
+{"id": "layer.applyTextPreset", "rotulo": "Apply Text Animation Preset", "menu": null, "params": "{layer?, preset: typewriter|fadeUpCharacters|bounceInWords|trackingIn|scramble|blurIn|jitter|dropInLines}"}
+{"id": "layer.arrange", "rotulo": "Arrange", "menu": ["Layer", "Arrange"], "params": "{layers?, to: front|forward|backward|back, index?, above?: layer}"}
+{"id": "layer.autoOrient", "rotulo": "Auto-Orient...", "menu": ["Layer", "Transform"], "params": "{mode: off|alongPath|towardsCamera|towardsPointOfInterest, layers?}"}
+{"id": "layer.autoTrace", "rotulo": "Auto-trace...", "menu": ["Layer"], "params": "{layer?, timeSpan?: currentFrame|workArea, channel?: alpha|red|green|blue|luminance, invert?, blur? (px, 1), tolerance? (px, 1), threshold? (%, 50), minimumArea? (px, 10), cornerRoundness? (%, 50), applyToNewLayer?}"}
+{"id": "layer.cameraSettings", "rotulo": "Camera Settings...", "menu": ["Layer", "Camera"], "params": "{layer?, name?, type?, preset?, zoom?, focalLength?, angleOfView?, dof?, focusDistance?, aperture?, fStop?, blurLevel?, position?, poi?}"}
+{"id": "layer.castsShadows", "rotulo": "Casts Shadows", "menu": null, "params": "{layers?, value?}"}
+{"id": "layer.centerAnchor", "rotulo": "Center Anchor Point in Layer Content", "menu": ["Layer", "Transform"], "params": "{layers?}"}
+{"id": "layer.channels", "rotulo": "Layer Channels", "menu": null, "params": "{layer?} → {channels: [name], layers: [{name, rgba: [r, g, b, a channel]}]} — a multi-layer OpenEXR layer's channels (EXtractoR's red / green / blue / alpha take these names)"}
+{"id": "layer.create", "rotulo": "Create", "menu": null, "params": "{op: editableText|shapesFromText|masksFromText|shapesFromVector|instance3d, layers?}"}
+{"id": "layer.deleteAllMarkers", "rotulo": "Delete All Markers", "menu": ["Layer", "Markers"], "params": "{layers?}"}
+{"id": "layer.distribute", "rotulo": "Distribute Layers", "menu": null, "params": "{mode: left|hcenter|right|top|vcenter|bottom (edges or centres), layers?}"}
+{"id": "layer.enablePerChar3D", "rotulo": "Enable Per-character 3D", "menu": null, "params": "{layer?, enabled?: bool, toggle?: bool}"}
+{"id": "layer.enableTimeRemap", "rotulo": "Enable Time Remapping", "menu": ["Layer", "Time"], "params": "{layers?, value?}"}
+{"id": "layer.environment", "rotulo": "Environment Layer", "menu": ["Layer"], "params": "{layers?, on?}"}
+{"id": "layer.expressions", "rotulo": "Enable/Disable Expressions", "menu": null, "params": "{layers?, enabled: bool}"}
+{"id": "layer.extendSelectionNext", "rotulo": "Extend Selection to Next Layer", "menu": null, "params": null}
+{"id": "layer.extendSelectionPrevious", "rotulo": "Extend Selection to Previous Layer", "menu": null, "params": null}
+{"id": "layer.frameBlending", "rotulo": "Frame Blending", "menu": null, "params": "{layers?, mode: off|frameMix|pixelMotion}"}
+{"id": "layer.freezeFrame", "rotulo": "Freeze Frame", "menu": ["Layer", "Time"], "params": "{layers?}"}
+{"id": "layer.freezeOnLastFrame", "rotulo": "Freeze On Last Frame", "menu": ["Layer", "Time"], "params": "{layers?}"}
+{"id": "layer.hideOtherVideo", "rotulo": "Hide Other Video", "menu": ["Layer", "Switches"], "params": "{layers?}"}
+{"id": "layer.lightSettings", "rotulo": "Light Settings...", "menu": null, "params": "{layer?, name?, kind?: Parallel|Spot|Point|Ambient|Environment (changing to Environment switches a Classic 3D comp to Advanced 3D), color?, intensity?, coneAngle?, coneFeather?, falloff?, radius?, falloffDistance?, castsShadows?, shadowDarkness?, shadowDiffusion?, position?, poi?}"}
+{"id": "layer.markersLock", "rotulo": "Lock Markers", "menu": ["Layer", "Markers"], "params": "{layers?, value?}"}
+{"id": "layer.mask.featherFalloff", "rotulo": "Feather Falloff", "menu": null, "params": "{layer?, mask?, mode: smooth|linear}"}
+{"id": "layer.mask.hideLocked", "rotulo": "Hide Locked Masks", "menu": ["Layer", "Mask"], "params": "{value?}"}
+{"id": "layer.mask.invert", "rotulo": "Inverted", "menu": ["Layer", "Mask"], "params": "{layer?, mask?, value?}"}
+{"id": "layer.mask.lock", "rotulo": "Locked", "menu": ["Layer", "Mask"], "params": "{layer?, mask?, value?}"}
+{"id": "layer.mask.lockOthers", "rotulo": "Lock Other Masks", "menu": ["Layer", "Mask"], "params": "{layer?, mask?}"}
+{"id": "layer.mask.mode", "rotulo": "Mask Mode", "menu": null, "params": "{layer?, mask?, mode: None|Add|Subtract|Intersect|Lighten|Darken|Difference}"}
+{"id": "layer.mask.motionBlur", "rotulo": "Motion Blur", "menu": null, "params": "{layer?, mask?, mode: sameAsLayer|on|off}"}
+{"id": "layer.mask.remove", "rotulo": "Remove Mask", "menu": ["Layer", "Mask"], "params": "{layer?, mask?}"}
+{"id": "layer.mask.removeAll", "rotulo": "Remove All Masks", "menu": ["Layer", "Mask"], "params": "{layers?}"}
+{"id": "layer.mask.reset", "rotulo": "Reset Mask", "menu": ["Layer", "Mask"], "params": "{layer?, mask?}"}
+{"id": "layer.mask.selectNext", "rotulo": "Select Next Mask", "menu": null, "params": "{layer?}"}
+{"id": "layer.mask.selectPrevious", "rotulo": "Select Previous Mask", "menu": null, "params": "{layer?}"}
+{"id": "layer.mask.set", "rotulo": "Mask Settings", "menu": null, "params": "{layer?, mask?, field: feather|opacity|expansion, value}"}
+{"id": "layer.mask.shape", "rotulo": "Mask Shape...", "menu": ["Layer", "Mask"], "params": "{layer?, mask?, rect: [x, y, w, h], shape?: rect|ellipse}"}
+{"id": "layer.mask.unlockAll", "rotulo": "Unlock All Masks", "menu": ["Layer", "Mask"], "params": "{layers?}"}
+{"id": "layer.moveEarlier", "rotulo": "Move Layers 1 Frame Earlier", "menu": null, "params": "{layers?}"}
+{"id": "layer.moveEarlier10", "rotulo": "Move Layers 10 Frames Earlier", "menu": null, "params": "{layers?}"}
+{"id": "layer.moveInToStart", "rotulo": "Move Layer In Point to Beginning of Comp", "menu": null, "params": "{layers?}"}
+{"id": "layer.moveLater", "rotulo": "Move Layers 1 Frame Later", "menu": null, "params": "{layers?}"}
+{"id": "layer.moveLater10", "rotulo": "Move Layers 10 Frames Later", "menu": null, "params": "{layers?}"}
+{"id": "layer.moveOutToEnd", "rotulo": "Move Layer Out Point to End of Comp", "menu": null, "params": "{layers?}"}
+{"id": "layer.new3dPrimitive", "rotulo": "3D Primitive", "menu": null, "params": "{kind: cube|sphere|plane|torus|cone|cylinder, name?, width?, height?, depth?, radius?, tubeRadius?, segments?, rings?, position? [x,y,z], baseColor?, metallic?, roughness?, emissive?, castsShadows?, acceptsShadows?, acceptsLights?}; switches a Classic 3D comp to Advanced 3D"}
+{"id": "layer.newAdjustment", "rotulo": "Adjustment Layer", "menu": ["Layer", "New"], "params": "{name?}"}
+{"id": "layer.newCamera", "rotulo": "Camera...", "menu": ["Layer", "New"], "params": "{name?, type?: oneNode|twoNode (default twoNode), preset?: 15mm|20mm|24mm|28mm|35mm|50mm|80mm|135mm|200mm, zoom?, focalLength? mm, angleOfView? deg, dof?, focusDistance?, aperture?, fStop?, blurLevel?, lockToZoom?, position? [x,y,z], poi? [x,y,z]}"}
+{"id": "layer.newContentAwareFill", "rotulo": "Content-Aware Fill Layer...", "menu": ["Layer", "New"], "params": "{layer?, method?: object|surface|edgeBlend, range?: workArea|entire, alphaExpansion? (px), lightingCorrection?: none|subtle|moderate|strong, referenceLayer?, referenceTime? (s), outputDir?, wait?: bool}"}
+{"id": "layer.newLight", "rotulo": "Light...", "menu": ["Layer", "New"], "params": "{kind?: Parallel|Spot|Point|Ambient|Environment (default Spot; Environment lights and reflects from an equirectangular image layer: prop.set its lightOptions/source to that layer's id, or leave it empty for the comp's Environment Layer or a flat default environment of its colour and intensity, see layer.environment; an Environment light switches a Classic 3D comp to Advanced 3D), name?, color?, intensity?, coneAngle?, coneFeather?, falloff?: None|Smooth|Inverse Square Clamped, radius?, falloffDistance?, castsShadows?, shadowDarkness?, shadowDiffusion?, position? [x,y,z], poi? [x,y,z]}"}
+{"id": "layer.newModel", "rotulo": "3D Model Layer", "menu": null, "params": "{item?: id or name of a 3D model footage item, path?: a .gltf, .glb, .obj, .stl or .fbx file to import, name?, time? (s), index? (1-based stack position), position? ([x, y] comp px)}; switches a Classic 3D comp to Advanced 3D"}
+{"id": "layer.newNull", "rotulo": "Null Object", "menu": ["Layer", "New"], "params": "{name?}"}
+{"id": "layer.newPrimitive", "rotulo": "New 3D Primitive", "menu": null, "params": "{kind: cube|sphere|plane|torus|cone|cylinder, name?, width?, height?, depth?, radius?, tubeRadius?, segments?, rings?, position? [x,y,z], baseColor?, metallic?, roughness?, emissive?, castsShadows?, acceptsShadows?, acceptsLights?}; switches a Classic 3D comp to Advanced 3D"}
+{"id": "layer.newShape", "rotulo": "Shape Layer", "menu": ["Layer", "New"], "params": "{kind?: rect|rounded|ellipse|star|polygon|none, name?, size?, fill?, fillType?, fillBlend?, fillOpacity?, stroke?, strokeType?, strokeBlend?, strokeOpacity?, strokeWidth?, position?}"}
+{"id": "layer.newSolid", "rotulo": "Solid...", "menu": ["Layer", "New"], "params": "{name?, color? #hex|[r,g,b], width?, height?, pixelAspect?}"}
+{"id": "layer.newText", "rotulo": "Text", "menu": ["Layer", "New"], "params": "{text?, name? (layer name; default the text, which the name then follows; a given name stays), position? [x,y], box? [x,y,w,h] (paragraph text, comp space), vertical?, edit? (start editing), font?, style?, size?, fill?, stroke?, applyFill?, applyStroke?, strokeWidth?, tracking?, leading?, baselineShift?, hScale?, vScale?, tsume?, fauxBold?, fauxItalic?, allCaps?, smallCaps?, baseline?, superscript?, subscript?, kerning?, ligatures?, justify?, indentLeft?, indentRight?, indentFirst?, spaceBefore?, spaceAfter?, direction?, composer?, hangingPunctuation?, strokeOverFill?, lineJoin?} (attributes as layer.setText)"}
+{"id": "layer.nudge", "rotulo": "Nudge Layers", "menu": null, "params": "{x?, y? (comp pixels), layers?, merge?}"}
+{"id": "layer.openLayer", "rotulo": "Open Layer", "menu": ["Layer"], "params": "{layer?}"}
+{"id": "layer.openSource", "rotulo": "Open Layer Source", "menu": ["Layer"], "params": "{layer?}"}
+{"id": "layer.precompose", "rotulo": "Pre-compose...", "menu": ["Layer"], "params": "{layers?, name?, mode?: move|leave, adjustDuration?, open?}"}
+{"id": "layer.quality", "rotulo": "Quality", "menu": null, "params": "{layers?, quality: best|draft|wireframe}"}
+{"id": "layer.quickOffset", "rotulo": "Quick Offset", "menu": null, "params": "{delta (comp s: the last layer's move), layers? (in order; default the selection), merge?, fromStart?: bool (with merge: delta is the whole drag)}"}
+{"id": "layer.quickSetAnchor", "rotulo": "Quick Set Anchor", "menu": ["Layer", "Transform", "Quick Set Anchor"], "params": "{point: topLeft|top|topRight|left|center|right|bottomLeft|bottom|bottomRight, layers?} → {layers}: moves the Anchor Point of 2D layers to that point of their content and compensates Position (and its keys); skips 3D and locked layers and those with an animated Anchor Point, Scale or Rotation"}
+{"id": "layer.rename", "rotulo": "Rename", "menu": null, "params": "{layer?, name} — a text layer's name follows its text until renamed; an empty name follows it again"}
+{"id": "layer.replaceSource", "rotulo": "Replace Layer Source", "menu": null, "params": "{comp?, layers?, layer?, item?: id|name (default the Project panel selection), fixExpressions?: bool (accepted for After Effects compatibility)} → {layers, item}"}
+{"id": "layer.revealExpressionErrors", "rotulo": "Reveal Expression Errors", "menu": ["Layer", "Reveal"], "params": "{comp?}"}
+{"id": "layer.revealInFinder", "rotulo": "Reveal in Finder", "menu": ["Layer"], "params": "{layer?}"}
+{"id": "layer.revealSource", "rotulo": "Reveal Layer Source in Project", "menu": ["Layer", "Reveal"], "params": "{layers?}"}
+{"id": "layer.sampling", "rotulo": "Sampling", "menu": null, "params": "{layers?, sampling: bilinear|bicubic, toggle?}"}
+{"id": "layer.sceneEditDetection", "rotulo": "Scene Edit Detection...", "menu": ["Layer"], "params": "{layer?, mode?: markers|split|splitPrecompose, threshold? (0…1, 0.25), wait?: bool}"}
+{"id": "layer.select", "rotulo": "Select Layers", "menu": null, "params": "{layers: [id|name|#n], add?, toggle?}"}
+{"id": "layer.selectNext", "rotulo": "Select Next Layer", "menu": null, "params": "{add?}"}
+{"id": "layer.selectPrevious", "rotulo": "Select Previous Layer", "menu": null, "params": "{add?}"}
+{"id": "layer.sequence", "rotulo": "Sequence Layers...", "menu": ["Animation", "Keyframe Assistant"], "params": "{layers? (in order), overlap?: bool, duration? (s), transition?: off|dissolveFront|crossDissolve}"}
+{"id": "layer.setBlendMode", "rotulo": "Blending Mode", "menu": null, "params": "{layers?, mode?: Normal|Multiply|Screen|…, step?: ±1}"}
+{"id": "layer.setComment", "rotulo": "Layer Comment", "menu": null, "params": "{layers?, comment}"}
+{"id": "layer.setMask", "rotulo": "Mask Mode", "menu": null, "params": "{layer?, mask: index|uid|name, mode?, inverted?}"}
+{"id": "layer.setParent", "rotulo": "Parent", "menu": null, "params": "{layers?, parent: layer|null, compensate?: bool}"}
+{"id": "layer.setSwitch", "rotulo": "Layer Switch", "menu": null, "params": "{layers?, switch: video|audio|solo|lock|shy|collapse|quality|fx|frameBlend|motionBlur|adjustment|threeD|guide|preserveTransparency, value?, merge?, others? (the named layers alone: the other layers get the opposite state, or come back)}"}
+{"id": "layer.setText", "rotulo": "Edit Text", "menu": null, "params": "{layer?, range?: [start, end] (characters; default all), text? (also renames a text layer whose name still follows its text), font?, style?, size?, fill?, stroke?, applyFill?, applyStroke?, strokeWidth?, tracking?, leading?: px|\"auto\", baselineShift? px, hScale? %, vScale? %, tsume? %, fauxBold?, fauxItalic?, allCaps?, smallCaps?, baseline?: normal|superscript|subscript, superscript?, subscript?, kerning?: metrics|optical|number, ligatures?, discretionaryLigatures? (OpenType), contextualAlternates?, stylisticAlternates?, stylisticSets?: [1–20], ss01?, ss02?, ss03?, ss04?, ss05?, ss06?, ss07?, ss08?, ss09?, ss10?, ss11?, ss12?, ss13?, ss14?, ss15?, ss16?, ss17?, ss18?, ss19?, ss20?, swash?, titling?, ordinals?, fractions?, allSmallCaps?, figureStyle?: default|lining|oldStyle, figureWidth?: default|proportional|tabular, figures?, variations?: {tag: value} (variable font axes; null resets), justify?: left|center|right|justifyLeft|justifyCenter|justifyRight|justifyAll, indentLeft?, indentRight?, indentFirst?, spaceBefore?, spaceAfter?, direction?: ltr|rtl, composer?: everyLine|singleLine, hangingPunctuation?, strokeOverFill?, lineJoin?: miter|round|bevel, box?: [x,y,w,h]|null (layer space), vertical?}"}
+{"id": "layer.setTrackMatte", "rotulo": "Track Matte", "menu": null, "params": "{layers? | layer?, matte: layer|null, kind?: alpha|alphaInverted|luma|lumaInverted|preserve}"}
+{"id": "layer.setTransform", "rotulo": "Transform Value", "menu": null, "params": "{layers?, prop: anchor|position|scale|orientation|rotation|opacity, value}"}
+{"id": "layer.settings", "rotulo": "Layer Settings...", "menu": ["Layer"], "params": "{layer?, name? (an empty name makes a text layer's name follow its text again), color?, width?, height?, pixelAspect?, affectAll?: bool (default true; false gives this layer its own copy of a solid other layers use)} → {layer, solid?}"}
+{"id": "layer.showAllVideo", "rotulo": "Show All Video", "menu": ["Layer", "Switches"], "params": "{comp?}"}
+{"id": "layer.slip", "rotulo": "Slip Edit", "menu": null, "params": "{layers?, delta? (seconds) | frames?, merge?} → {requested, slipped: [{layer, delta, clamped}]}"}
+{"id": "layer.slipBack", "rotulo": "Slip Edit 1 Frame Earlier", "menu": null, "params": "{layers?}"}
+{"id": "layer.slipForward", "rotulo": "Slip Edit 1 Frame Later", "menu": null, "params": "{layers?}"}
+{"id": "layer.stretchInToTime", "rotulo": "Stretch Layer In Point to Current Time", "menu": null, "params": "{layers?}"}
+{"id": "layer.stretchOutToTime", "rotulo": "Stretch Layer Out Point to Current Time", "menu": null, "params": "{layers?}"}
+{"id": "layer.style.add", "rotulo": "Add Layer Style", "menu": null, "params": "{style: dropShadow|innerShadow|outerGlow|innerGlow|bevelEmboss|satin|colorOverlay|gradientOverlay|stroke (or display name), or blendingOptions (the Layer Styles group with Blending Options only), layers?, merge?}"}
+{"id": "layer.style.bevelEmboss", "rotulo": "Bevel and Emboss", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.colorOverlay", "rotulo": "Color Overlay", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.convertToEditable", "rotulo": "Convert to Editable Styles", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.dropShadow", "rotulo": "Drop Shadow", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.globalLight", "rotulo": "Global Light", "menu": null, "params": "{comp?, angle? (deg), altitude? (deg, 0..90), time? (s)} — no values returns the current setting"}
+{"id": "layer.style.gradientOverlay", "rotulo": "Gradient Overlay", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.innerGlow", "rotulo": "Inner Glow", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.innerShadow", "rotulo": "Inner Shadow", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.list", "rotulo": "List Layer Styles", "menu": null, "params": "{layer?}"}
+{"id": "layer.style.options", "rotulo": "Layer Style Options...", "menu": ["Layer", "Layer Styles"], "params": "{layer?, style?: blendingOptions|dropShadow|…}"}
+{"id": "layer.style.outerGlow", "rotulo": "Outer Glow", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.remove", "rotulo": "Remove Layer Style", "menu": null, "params": "{layer?, style: id|name|uid|layerStyles}"}
+{"id": "layer.style.removeAll", "rotulo": "Remove All", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.satin", "rotulo": "Satin", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.showAll", "rotulo": "Show All", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.stroke", "rotulo": "Stroke", "menu": ["Layer", "Layer Styles"], "params": "{layers?}"}
+{"id": "layer.style.toggle", "rotulo": "Toggle Layer Style", "menu": null, "params": "{layer?, style: id|name|uid|layerStyles, value?}"}
+{"id": "layer.timeReverse", "rotulo": "Time-Reverse Layer", "menu": ["Layer", "Time"], "params": "{layers?}"}
+{"id": "layer.timeStretch", "rotulo": "Time Stretch...", "menu": ["Layer", "Time"], "params": "{layers?, percent?|duration? (s), hold?: in|current|out, op?: reverse}"}
+{"id": "layer.timing", "rotulo": "Layer Timing", "menu": null, "params": "{layers?, op?: moveInToTime|moveOutToTime|moveInToStart|moveOutToEnd|trimInToTime|trimOutToTime, delta?, start?, in?, out?, inDelta?, outDelta? (seconds, per layer), merge?}"}
+{"id": "layer.trackMatte", "rotulo": "Track Matte", "menu": null, "params": "{layers?, op: none|alpha|alphaInverted|luma|lumaInverted|above|below}"}
+{"id": "layer.transform", "rotulo": "Transform", "menu": ["Layer", "Transform"], "params": "{layers?, op: reset|center|fit|fitWidth|fitHeight|flipH|flipV}"}
+{"id": "layer.tree", "rotulo": "Layer Property Tree", "menu": null, "params": "{layer?, comp?, depth?, time? (comp s)} → nodes with `path`"}
+{"id": "layer.unlockAll", "rotulo": "Unlock All Layers", "menu": ["Layer", "Switches"], "params": "{comp?}"}
+{"id": "layer.unprecompose", "rotulo": "Un-precompose", "menu": ["Layer"], "params": "{layer?, force?, dryRun?} → {layers, warnings}: expands the selected pre-comp layer into its composition's layers (copies, in order, with timing and position carried over). A locked pre-comp layer is refused, changing nothing. What would change the picture (the pre-comp layer has a parent, matte, effects, masks, layer styles, a non-default Scale/Rotation/Opacity, an animated transform, time remap/stretch, a blending mode, Video/Audio off, Solo/Guide on, is 3D/collapsing/adjustment, is used by another layer or named in another layer's expression; or the nested comp has cameras, lights, adjustment, 3D, collapsing, soloed or blend-mode / Preserve Transparency layers, preserves another frame rate, has another motion-blur shutter, or has Position expressions the move can't reach) is an error listing the reasons, changing nothing, unless `force`: then it unpacks anyway in one undo step, drops what the pre-comp layer carried, removes other layers' parent/matte/property links to it and lists the reasons as `warnings`. `dryRun` returns {dryRun, warnings} and changes nothing"}
+{"id": "layer.updateMarkersFromSource", "rotulo": "Update Markers From Source", "menu": ["Layer", "Markers"], "params": "{layers?}"}
+{"id": "learn.list", "rotulo": "Learn Tutorials", "menu": null, "params": "{} → [{id, title, summary, minutes, steps}]"}
+{"id": "learn.start", "rotulo": "Start Tutorial", "menu": null, "params": "{id}"}
+{"id": "learn.state", "rotulo": "Tutorial State", "menu": null, "params": "{} → {tutorial, step, steps, done, current: {title, text, target, accepts}} | null"}
+{"id": "learn.step", "rotulo": "Tutorial Step", "menu": null, "params": "{action?: next|back|showMe|goto, index?}"}
+{"id": "learn.stop", "rotulo": "Close Tutorial", "menu": null, "params": null}
+{"id": "library.install", "rotulo": "Install Plug-in", "menu": null, "params": "{id, version?, wait?} — downloads the release (a GitHub release asset, in the package's repo when it names one), checks its SHA-256 against the catalog, loads it"}
+{"id": "library.list", "rotulo": "Plug-in Library", "menu": null, "params": "{query?, tag?, installed?: bool} → {catalog, fetched, packages: [{id, name, author, description, license, repo, tags, latest, effects, installed, updateAvailable, needsNewerApp, loaded, restartNeeded, video, previewed, unlisted?}], tags, busy, error, folder, available}"}
+{"id": "library.loadInstalled", "rotulo": "Load Installed Plug-ins", "menu": null, "params": "{} → {loaded, errors} (the app runs it at start-up)"}
+{"id": "library.missing", "rotulo": "Missing Effects in the Plug-in Library", "menu": null, "params": "{} → {effects: [{effect, packages: [package id]}]} — effects the project uses that aren't installed, and the catalog packages that provide them"}
+{"id": "library.preview", "rotulo": "Preview Plug-in", "menu": null, "params": "{id, version?, wait?} → {id, version, width, height, fps, frames, changes, animated, effect: manifest} — downloads the release (checked like an install) and renders its effect on a sample frame at default settings, without installing it"}
+{"id": "library.refresh", "rotulo": "Refresh Plug-in Catalog", "menu": null, "params": "{catalog?: https:// or file:// URL of an index.json (default: the community catalog; file:// takes a local path, not a network path such as //server/share), wait?}"}
+{"id": "library.uninstall", "rotulo": "Remove Plug-in", "menu": null, "params": "{id} — its effects stay registered until the next start"}
+{"id": "library.update", "rotulo": "Update Plug-ins", "menu": null, "params": "{id? (default: every package with an update), wait?}"}
+{"id": "light.controlWithCamera", "rotulo": "Control Light with Camera", "menu": ["Layer", "Light"], "params": "{comp?, layers?: lights (default selected), camera? (default active), on?: bool (default toggle)}"}
+{"id": "light.environmentBackground", "rotulo": "Create Environment Light Background Layer", "menu": ["Layer", "Light"], "params": "{comp?, layer?: environment light (default selected / first)}"}
+{"id": "light.fromModel", "rotulo": "Create Lights from 3D Model", "menu": ["Layer", "Light"], "params": "{comp?, layers?: 3D model layers (default selected)}"}
+{"id": "liquify.clear", "rotulo": "Clear Liquify Mesh", "menu": null, "params": "{layer?, effect?: uid}"}
+{"id": "liquify.stroke", "rotulo": "Liquify Stroke", "menu": null, "params": "{layer?, effect?: uid, tool?: warp|turbulence|twirlClockwise|twirlCounterclockwise|pucker|bloat|shiftPixels|reflection|clone|reconstruction|freeze|thaw, points: [[x,y],…] (effect space), size?, pressure? (1-100), jitter? (1-100), cloneOffset?: [dx,dy], time? (s) | frame?}"}
+{"id": "markers.convert", "rotulo": "Convert Marker", "menu": null, "params": "{layer? (layer marker → comp marker), index? | at?, toLayer? (comp marker → layer marker)}"}
+{"id": "markers.delete", "rotulo": "Delete Marker", "menu": null, "params": "{layer?, index? | at? (comp s)}"}
+{"id": "markers.list", "rotulo": "List Markers", "menu": null, "params": "{layer? (omit for composition markers)}"}
+{"id": "markers.nested", "rotulo": "Nested Comp Markers", "menu": null, "params": "{layer: a precomp layer, comp?} — its comp's markers at their times in this comp (as on the layer bar)"}
+{"id": "markers.set", "rotulo": "Marker Settings", "menu": null, "params": "{layer? (omit: comp marker), index? (0-based) | at? (comp s) | new?: true, time? (comp s), duration? (s), comment?, chapter?, url?, frameTarget?, cuePoint?: {name, navigation?, params?: [[name, value]…]} | null, protected?, label?}"}
+{"id": "mask.addVertex", "rotulo": "Add Mask Vertex", "menu": null, "params": "{layer?, mask, point: [x,y], in?, out?, index?}"}
+{"id": "mask.convertVertex", "rotulo": "Convert Vertex", "menu": null, "params": "{layer?, mask: uid (mask or shape Path item), index, smooth?}"}
+{"id": "mask.deleteVertices", "rotulo": "Delete Mask Vertices", "menu": null, "params": "{vertices?}"}
+{"id": "mask.featherPoint.add", "rotulo": "Add Mask Feather Point", "menu": null, "params": "{layer?, mask, segment?, t?: 0..1, point?: [x,y] (layer space), radius? (px, negative = inner), tension? (%)} → {index}"}
+{"id": "mask.featherPoint.list", "rotulo": "Mask Feather Points", "menu": null, "params": "{layer?, mask}"}
+{"id": "mask.featherPoint.remove", "rotulo": "Delete Mask Feather Point", "menu": null, "params": "{layer?, mask, index? | all?}"}
+{"id": "mask.featherPoint.set", "rotulo": "Move Mask Feather Point", "menu": null, "params": "{layer?, mask, index, segment?, t?, point? (slide along the path), radius?, toward?: [x,y] (radius from the drag point, layer space), tension? (%), merge?}"}
+{"id": "mask.insertVertex", "rotulo": "Add Vertex", "menu": null, "params": "{layer?, mask: uid (mask or shape Path item), segment, t?: 0..1}"}
+{"id": "mask.interpolate", "rotulo": "Apply Mask Interpolation", "menu": null, "params": "{layer?, mask?, times?: [from, to] (s; default the selected Mask Path keys), keyframeRate?: n|auto, keyframeFields?, linearVertexPaths?, bendingResistance? (0-100), quality? (0-100), addVertices?: n|false, addVerticesUnit?: pixels|total|percent, matchingMethod?: auto|curve|polyline, oneToOne?, firstVerticesMatch?}"}
+{"id": "mask.interpolationOptions", "rotulo": "Mask Interpolation Options", "menu": null, "params": "{keyframeRate?: n|auto, keyframeFields?, linearVertexPaths?, bendingResistance?, quality?, addVertices?: n|false, addVerticesUnit?: pixels|total|percent, matchingMethod?: auto|curve|polyline, oneToOne?, firstVerticesMatch?}"}
+{"id": "mask.moveVertices", "rotulo": "Move Mask Vertices", "menu": null, "params": "{vertices?: [{layer, mask, index}], delta: [dx,dy], merge?}"}
+{"id": "mask.new", "rotulo": "New Mask from Points", "menu": null, "params": "{layer?, vertices: [[x,y]…], inTangents?, outTangents?, closed?, mode?}"}
+{"id": "mask.remove", "rotulo": "Remove Mask", "menu": null, "params": "{layer?, mask}"}
+{"id": "mask.removeAll", "rotulo": "Remove All Masks", "menu": null, "params": "{layer?}"}
+{"id": "mask.selectVertices", "rotulo": "Select Mask Vertices", "menu": null, "params": "{vertices: [{layer, mask, index}], add?, toggle?}"}
+{"id": "mask.setClosed", "rotulo": "Closed", "menu": null, "params": "{layer?, mask, closed?}"}
+{"id": "mask.setRoundness", "rotulo": "Set Mask Roundness", "menu": null, "params": "{layer?, mask, roundness (corner radius in px; 0 = square)}"}
+{"id": "mask.setVertex", "rotulo": "Set Mask Vertex", "menu": null, "params": "{layer?, mask, index, point?, in?, out?, merge?}"}
+{"id": "material.duplicateAssign", "rotulo": "Duplicate and Assign Material", "menu": ["Layer", "Material"], "params": "{layers? (first = source)}"}
+{"id": "material.reset", "rotulo": "Reset Material", "menu": ["Layer", "Material"], "params": "{layers?}"}
+{"id": "material.revealSource", "rotulo": "Reveal Material Source in Project", "menu": ["Layer", "Material"], "params": "{layer?}"}
+{"id": "material.set", "rotulo": "Material Options", "menu": null, "params": "{layers?, time?, castsShadows?: off|on|only, acceptsShadows?: off|on|only, acceptsLights?, appearsInReflections? (model and primitive layers), baseColor?, metallic?, roughness?, emissive? (primitive layers; a model layer keeps its file's materials), lightTransmission?, ambient?, diffuse?, specularIntensity?, specularShininess?, metal? (footage, solid, text, shape and precomp layers)}; a parameter none of the layers has is an error"}
+{"id": "mediaBrowser.action", "rotulo": "Media Browser Action", "menu": null, "params": "{action}: an action from mediaBrowser.list's `actions` (web: openFolder, addFiles, uploadFolder)"}
+{"id": "mediaBrowser.addFavorite", "rotulo": "Add to Favorites", "menu": null, "params": "{path?}"}
+{"id": "mediaBrowser.fileInfo", "rotulo": "File Info", "menu": null, "params": "{path}"}
+{"id": "mediaBrowser.go", "rotulo": "Go to Folder", "menu": null, "params": "{path?: folder | \"..\", importableOnly?}"}
+{"id": "mediaBrowser.import", "rotulo": "Import", "menu": null, "params": "{paths, sequence? (default true: a numbered still brings its image sequence), addToComp?, time?, index?, position? (where the layers go, as in layer.addItem)}"}
+{"id": "mediaBrowser.list", "rotulo": "List Folder", "menu": null, "params": "{path?, importableOnly?}"}
+{"id": "mediaBrowser.removeFavorite", "rotulo": "Remove from Favorites", "menu": null, "params": "{path?}"}
+{"id": "motion.sketch", "rotulo": "Motion Sketch", "menu": null, "params": "{layer?, points: [[t, x, y]…] (t = capture seconds) | [[x, y]…] (one per frame), start? (s, default current time), captureSpeed? (%, 100), smoothing? (px, 1)}"}
+{"id": "objectMatte.apply", "rotulo": "Object Matte", "menu": null, "params": "{layer?, effect? (uid: re-prompt this Object Matte instead of adding one), point: [x, y] (layer pixels: the object), box?: [x0, y0, x1, y1] (layer pixels, around the object), frame? (reference layer frame; default current), track?: follow the object from that frame (default true), before?, after? (frames to follow it; default 30, up to 600)}"}
+{"id": "objectMatte.freeze", "rotulo": "Freeze Object Matte", "menu": null, "params": "{layer?, effect?, wait?}"}
+{"id": "objectMatte.propagate", "rotulo": "Track Object Matte", "menu": null, "params": "{layer?, effect?, direction?: forward|backward|both, wait?: block until done} (a background job like Roto Brush propagation; roto.cancel stops it)"}
+{"id": "objectMatte.status", "rotulo": "Object Matte Status", "menu": null, "params": "{layer?, effect?}: the job's progress, whether the instance is frozen, its frames and which are computed"}
+{"id": "objectMatte.unfreeze", "rotulo": "Unfreeze Object Matte", "menu": null, "params": "{layer?, effect?}"}
+{"id": "paint.brushPreset", "rotulo": "Brush Preset", "menu": null, "params": "{preset?: index | name}"}
+{"id": "paint.options", "rotulo": "Paint Options", "menu": null, "params": "{color?, background?, opacity?, flow?, mode?, channels?, durationMode?, customFrames?, eraseMode?, diameter?, angle?, roundness?, hardness?, spacing?, preset?, sizePressure?, minSize?, opacityPressure?, flowPressure?, clonePreset?, cloneSource?, clonePoint?, cloneOffset?, aligned?, lockSourceTime?, cloneTimeShift?, cloneTime?, showOverlay?, overlayOpacity?, overlayDifference?, reset?}"}
+{"id": "paint.presets", "rotulo": "Brush Presets", "menu": null, "params": null}
+{"id": "paint.removeStroke", "rotulo": "Delete Paint Stroke", "menu": null, "params": "{layer?, stroke: uid | name}"}
+{"id": "paint.setCloneSource", "rotulo": "Set Clone Source", "menu": null, "params": "{layer?, point: [x,y]}"}
+{"id": "paint.stroke", "rotulo": "Paint Stroke", "menu": null, "params": "{layer?, kind?: brush|clone|eraser, points: [[x,y,pressure?],…] (effect space), time? (s) | frame?, duration? (s, drawing time for Write On), color?: [r,g,b,a], diameter?, angle?, hardness?, roundness?, spacing?, opacity?, flow?, mode?, channels?: RGBA|RGB|Alpha, durationMode?: constant|writeOn|singleFrame|custom, customFrames?, eraseMode?: layerSourceAndPaint|paintOnly|lastStrokeOnly, cloneSource?: layer id, clonePosition?: [x,y], cloneTimeShift? (s), lockSourceTime?, cloneTime? (s), sizePressure?, minSize?, opacityPressure?, flowPressure?}"}
+{"id": "path.convertToBezier", "rotulo": "Convert To Bezier Path", "menu": ["Layer", "Mask and Shape Path"], "params": "{layer?, layers?, mask?, items?: [uid]}"}
+{"id": "path.freeTransform", "rotulo": "Free Transform Points", "menu": ["Layer", "Mask and Shape Path"], "params": "{layer?, mask?, scale?: % | [x%, y%], rotation?: deg, offset?: [dx, dy], anchor?: [x, y], merge?: string}"}
+{"id": "path.groupShapes", "rotulo": "Group Shapes", "menu": ["Layer"], "params": "{layer?, items?: [uid]}"}
+{"id": "path.rotoBezier", "rotulo": "RotoBezier", "menu": ["Layer", "Mask and Shape Path"], "params": "{layer?, mask?, value?}"}
+{"id": "path.setFirstVertex", "rotulo": "Set First Vertex", "menu": ["Layer", "Mask and Shape Path"], "params": "{layer?, mask?: uid, index?}"}
+{"id": "path.toggleClosed", "rotulo": "Closed", "menu": ["Layer", "Mask and Shape Path"], "params": null}
+{"id": "path.ungroupShapes", "rotulo": "Ungroup Shapes", "menu": ["Layer"], "params": "{layer?, items?: [group uid]}"}
+{"id": "paths.nullsFollowPoints", "rotulo": "Nulls Follow Points", "menu": null, "params": "{layer?, path?|prop?, pins?: [uid | name…]} → a null per vertex (or puppet pin) following it (Position expressions)"}
+{"id": "paths.pointsFollowNulls", "rotulo": "Points Follow Nulls", "menu": null, "params": "{layer?, path?|prop?, pins?: [uid | name…]} → a null per vertex (or Position / Advanced puppet pin); the path (pins) follow them (expressions)"}
+{"id": "paths.tracePath", "rotulo": "Trace Path", "menu": null, "params": "{layer?, path?|prop?, loop?: bool} → a null moving along the path (Progress slider)"}
+{"id": "playback.audio", "rotulo": "Audio", "menu": ["Composition", "Preview"], "params": "{value?: include audio in previews}"}
+{"id": "playback.cacheWhenIdle", "rotulo": "Cache Frames When Idle", "menu": ["Composition", "Preview"], "params": "{value?}"}
+{"id": "playback.scrubAudio", "rotulo": "Scrub Audio", "menu": null, "params": "{time? (s, default the current time)} — plays one frame of the comp's audio there (Ctrl/Cmd-drag the current time)"}
+{"id": "playback.settings.get", "rotulo": "Preview Settings", "menu": null, "params": "{shortcut?: spacebar|shiftSpacebar|numpad0|shiftNumpad0|altNumpad0 (default: the one shown in the Preview panel)} → options + plan {start, end, first, step, fps}"}
+{"id": "playback.settings.set", "rotulo": "Change Preview Settings", "menu": null, "params": "{shortcut?, current?: shortcut shown in the panel, reset?: bool, values?: {…}, includeVideo?, includeAudio?, includeOverlays?, includeLayerControls?, loop?, cacheBeforePlayback?, range?: workArea|workAreaExtended|entireDuration|aroundCurrentTime, preRoll?, postRoll?: seconds, playFrom?: rangeStart|currentTime, frameRate?: fps|\"auto\", skip?, resolution?: auto|full|half|third|quarter|custom, customResolution?, fullScreen?, playCachedFrames?, moveTimeToPreviewTime?}"}
+{"id": "playback.toggle", "rotulo": "Play Current Preview", "menu": ["Composition", "Preview"], "params": "{shortcut?: spacebar|shiftSpacebar|numpad0|shiftNumpad0|altNumpad0 (whose Preview panel options to use; default spacebar)}"}
+{"id": "prefs.get", "rotulo": "Get Setting", "menu": null, "params": "{key?: e.g. general.undoLevels (omit for all settings)}"}
+{"id": "prefs.open", "rotulo": "Open Settings", "menu": null, "params": "{page?: general|startup|project|composition|previews|appearance|grids|labels|type|import|export|audio|disk|memory|video|3d|scripting}"}
+{"id": "prefs.pages", "rotulo": "Settings Pages", "menu": null, "params": null}
+{"id": "prefs.reset", "rotulo": "Reset Settings", "menu": null, "params": "{page?: general|labels|project|…}"}
+{"id": "prefs.set", "rotulo": "Change Setting", "menu": null, "params": "{key, value, values?: {key: value}}"}
+{"id": "project.delete", "rotulo": "Delete Project Items", "menu": null, "params": "{items?: [id|name] (default: selected)} (folders with their contents; layers using the items go too)"}
+{"id": "project.deleteWithoutConfirmation", "rotulo": "Delete Project Items Without Confirmation", "menu": null, "params": "{} — the Project panel's selection, with the layers that use it; one undo step"}
+{"id": "project.duplicate", "rotulo": "Duplicate Project Items", "menu": null, "params": "{items?: [id|name] (default: selected)} → {items}"}
+{"id": "project.move", "rotulo": "Move to Folder", "menu": null, "params": "{items?: [id|name] (default: selected), folder: id|name|null (root)}"}
+{"id": "project.newFolder", "rotulo": "New Folder", "menu": ["File", "New"], "params": "{name?, parent?, items?: [id|name] (moved into it)}"}
+{"id": "project.rename", "rotulo": "Rename Item", "menu": null, "params": "{item?: id|name (default: selected), name}"}
+{"id": "project.select", "rotulo": "Select Project Items", "menu": null, "params": "{items: [id|name], add?}"}
+{"id": "project.setComment", "rotulo": "Item Comment", "menu": null, "params": "{items?, comment}"}
+{"id": "project.setLabel", "rotulo": "Item Label", "menu": null, "params": "{items?, label: name|index}"}
+{"id": "project.setProjectComment", "rotulo": "Project Comment", "menu": null, "params": "{comment}"}
+{"id": "project.summary", "rotulo": "Project Summary", "menu": null, "params": null}
+{"id": "project.usage", "rotulo": "Project Item Usage", "menu": null, "params": "{items?: [id|name] (default: selected)} → {items, layers, comps} that deleting them removes"}
+{"id": "project.usedIn", "rotulo": "Project Item Used In", "menu": null, "params": "{item?: id|name (default: selected)} → {item, count, comps: [{id, name, layers}]}"}
+{"id": "prop.addKey", "rotulo": "Add Keyframe", "menu": null, "params": "{layer?, path|prop, time? (layer s by default), timeBase?: layer|comp, value?}"}
+{"id": "prop.convertExpressionToKeyframes", "rotulo": "Convert Expression to Keyframes", "menu": ["Animation", "Keyframe Assistant"], "params": "{layer?, path|prop}"}
+{"id": "prop.deselect", "rotulo": "Deselect Property", "menu": null, "params": "{layer?, path|prop}"}
+{"id": "prop.duplicateGroup", "rotulo": "Duplicate Property Group", "menu": null, "params": "{layer?, prop: uid} → {prop: new uid}"}
+{"id": "prop.editGradient", "rotulo": "Edit Gradient...", "menu": null, "params": "{layer?, path|prop, comp?} — a gradient property; opens the Gradient Editor at the current time"}
+{"id": "prop.get", "rotulo": "Get Property", "menu": null, "params": "{layer?, path|prop, time? (comp s)}"}
+{"id": "prop.moveGroup", "rotulo": "Reorder Property Group", "menu": null, "params": "{layer?, prop: uid, index (1-based among its siblings)}"}
+{"id": "prop.pickWhip", "rotulo": "Pick Whip (Link Property)", "menu": null, "params": "{layer?, path|prop, target: {layer, path|prop, dimension?}, expression?, range?: [start, end], byIndex?: bool} → sets an AE reference expression (`dimension`: one of the target's values, `position[0]`; with `expression`: inserts it there, replacing the characters in `range`, default the end; `byIndex`: an effect's properties by their index, `effect(\"Color Control\")(1)`, as an Alt pick whip does)"}
+{"id": "prop.removeGroup", "rotulo": "Delete Property Group", "menu": null, "params": "{layer?, prop: uid}"}
+{"id": "prop.renameGroup", "rotulo": "Rename Property Group", "menu": null, "params": "{layer?, prop: uid, name}"}
+{"id": "prop.reset", "rotulo": "Reset Property", "menu": null, "params": "{layer?, path|prop, default?} → removes the expression; the value becomes `default`, else the property's own (an effect parameter's, a Transform property's), as a keyframe at the current time when the property is animated"}
+{"id": "prop.select", "rotulo": "Select Property", "menu": null, "params": "{layer?, path|prop, add?, selectKeys?}"}
+{"id": "prop.separateDimensions", "rotulo": "Separate Dimensions", "menu": ["Animation"], "params": "{layer?, value?}"}
+{"id": "prop.set", "rotulo": "Set Property Value", "menu": null, "params": "{layer?, path|prop, value, time? (layer s by default), timeBase?: layer|comp, merge?, selected? (also the other selected layers), offset? (them by the same change), proportional? (with offset: Proportional Scrubbing, each layer by its share in selection order, the first none, the last all), dims? (with selected, a typed value: the components edited, e.g. [2] for Z; the other layers keep the rest of their own value), follow? (with dims: components that move on each other layer by the change its first typed component takes), factor? (with selected, a typed `*` or `/`: the other layers take their own value times it, in the dims components of a vector), addend? (the same for a typed `+`: their own value plus it)}"}
+{"id": "prop.setExpression", "rotulo": "Add Expression", "menu": ["Animation"], "params": "{layer?, path|prop?, expression?, enabled?} (no path/prop: the selected properties)"}
+{"id": "prop.setGroupEnabled", "rotulo": "Enable Property Group", "menu": null, "params": "{layer?, prop: uid, value?}"}
+{"id": "prop.toggleAnimation", "rotulo": "Toggle Stopwatch", "menu": null, "params": "{layer?, path|prop, value?, merge?, selected?}"}
+{"id": "prop.toggleKey", "rotulo": "Add or Remove Keyframe at Current Time", "menu": null, "params": "{layer?, path|prop, selected?}"}
+{"id": "puppet.addPin", "rotulo": "Add Puppet Pin", "menu": null, "params": "{layer?, kind?: position|advanced|bend|starch|overlap, position: [x,y] (effect space), time? (s) | frame?, mesh?: uid, newMesh?, density?, expansion?, triangles?}"}
+{"id": "puppet.follow", "rotulo": "Follow-Through...", "menu": null, "params": "{layer?, leader?: uid | name (default: the first selected pin), pins?: [uid | name…] (default: the other selected pins), delay? (s, 0.1), amount? (%, 100), cascade? (true: the k-th nearest pin trails k × delay)}"}
+{"id": "puppet.info", "rotulo": "Puppet Mesh Info", "menu": null, "params": "{layer?, time? | frame?}"}
+{"id": "puppet.mesh", "rotulo": "Puppet Mesh Options", "menu": null, "params": "{layer?, mesh?: uid, density?, expansion?, triangles?, showMesh?, time?, merge?}"}
+{"id": "puppet.movePin", "rotulo": "Move Puppet Pin", "menu": null, "params": "{layer?, pin: uid | name, position: [x,y], time? | frame?, merge?}"}
+{"id": "puppet.recordOptions", "rotulo": "Record Options...", "menu": null, "params": "{speed? (%, 100), smoothing? (0-100), useDraftDeformation?, showMesh?}"}
+{"id": "puppet.recordPin", "rotulo": "Record Puppet Pin", "menu": null, "params": "{layer?, pin: uid | name, samples: [[t, x, y]…] (t = seconds since the drag began, effect space), pins?: [uid | name…] (more pins that move by the same displacement), start? (s, default current time), speed? (%, Record Options), smoothing? (Record Options)}"}
+{"id": "puppet.removePin", "rotulo": "Delete Puppet Pin", "menu": null, "params": "{layer?, pin?: uid | name, pins?: [uid | name…]} (default: the selected pins)"}
+{"id": "puppet.selectPins", "rotulo": "Select Puppet Pins", "menu": null, "params": "{layer?, pins: [uid | name…] ([] deselects), add?, toggle?}"}
+{"id": "puppet.setPin", "rotulo": "Edit Puppet Pin", "menu": null, "params": "{layer?, pin: uid | name, position?, scale? (%), rotation? (°), amount? (%), extent? (px), inFront?, time? | frame?, merge?}"}
+{"id": "render.addOutputModule", "rotulo": "Add Output Module", "menu": ["Composition"], "params": "{item?|index? (default: the last item), format?, output?, channels?, quality?, bitrate?, proresProfile?, exrCompression?, exrBitDepth?, audio?}"}
+{"id": "render.backend", "rotulo": "Video Rendering and Effects", "menu": null, "params": "{backend?: gpu|cpu}"}
+{"id": "render.preRender", "rotulo": "Pre-render...", "menu": ["Composition"], "params": "{comp?, output?: path|template, format?}"}
+{"id": "render.saveCurrentPreview", "rotulo": "Save Current Preview...", "menu": ["Composition"], "params": "{comp?, path}"}
+{"id": "renderQueue.add", "rotulo": "Add to Render Queue", "menu": ["Composition"], "params": "{comp?: id|name, template?: Render Settings template, format?: h264|hevc|av1|prores|uncompressed|webm|png|jpeg|tiff|exr|tga|gif|wav|aiff, output?: path|template, log?: errorsOnly|plusSettings|plusPerFrameInfo, quality?: best|draft|1-100 (jpeg, webm), resolution?: full|half|third|quarter|scale, proxyUse?, effects?, solo?, guideLayers?, colorDepth?, frameBlending?, fieldRender?, pulldown?, motionBlur?, timeSpan?: workArea|comp|custom, start?: s, end?: s, duration?: s, frameRate?: fps|null, skipExisting?: bool, storageOverflow?: bool, channels?: rgb|rgba|alpha, color?, bitrate?: kbps, webmBitrate?, keyframeInterval?, proresProfile?, exrCompression?, exrBitDepth?, profile?, level?, rateControl?, webmCodec?, audioBitrate?, opusApplication?, crop?, resize?, includeProjectLink?, audio?: auto|on|off, sampleRate?, audioChannels?, audioFormat?, loop?: bool (values as in setRenderSettings / setOutputModule)}"}
+{"id": "renderQueue.applyTemplate", "rotulo": "Apply Template", "menu": null, "params": "{item?|index?, renderSettings?: template name, outputModule?: template name, module?: n}"}
+{"id": "renderQueue.deleteTemplate", "rotulo": "Delete Template", "menu": null, "params": "{kind: renderSettings|outputModule, name}"}
+{"id": "renderQueue.duplicate", "rotulo": "Duplicate Render Item", "menu": null, "params": "{item?|index?}"}
+{"id": "renderQueue.formats", "rotulo": "Output Formats", "menu": null, "params": null}
+{"id": "renderQueue.list", "rotulo": "Render Queue Items", "menu": null, "params": null}
+{"id": "renderQueue.move", "rotulo": "Move in Render Queue", "menu": null, "params": "{item?|index?, to: n (1-based)}"}
+{"id": "renderQueue.remove", "rotulo": "Remove from Render Queue", "menu": null, "params": "{item?: id, index?: n}"}
+{"id": "renderQueue.render", "rotulo": "Render", "menu": null, "params": "{wait?: bool (default true; the UI renders in the background)}"}
+{"id": "renderQueue.saveTemplate", "rotulo": "Save Template...", "menu": null, "params": "{kind: renderSettings|outputModule, name, item?|index? (save from this item), from?: template to copy, module?, params?: {setRenderSettings / setOutputModule keys}}"}
+{"id": "renderQueue.setLog", "rotulo": "Render Queue: Log", "menu": null, "params": "{item?|index?, log: errorsOnly|plusSettings|plusPerFrameInfo}"}
+{"id": "renderQueue.setNotify", "rotulo": "Notify When Done", "menu": null, "params": "{notify?: bool (toggles)}"}
+{"id": "renderQueue.setOutput", "rotulo": "Output To...", "menu": null, "params": "{item?|index?, module?: n, path: file path or template like [compName].[fileExtension]}"}
+{"id": "renderQueue.setOutputModule", "rotulo": "Output Module Settings...", "menu": null, "params": "{item?|index?, module?: n (1 = first), template?: name, format?: h264|hevc|av1|prores|uncompressed|webm|png|jpeg|tiff|exr|tga|gif|wav|aiff, channels?: rgb|rgba|alpha, color?: straight|premultiplied, quality?: 1-100, bitrate?: kbps, webmBitrate?: bool, keyframeInterval?: frames (0 = auto), proresProfile?: proxy|lt|standard|hq|4444|4444xq, exrCompression?: none|rle|zips|zip|piz|pxr24|b44|b44a|dwaa|dwab (OpenEXR, scan lines; default zip; lossy: pxr24 on float, b44/b44a on half, dwaa/dwab), exrBitDepth?: half|float (OpenEXR; default float), profile?: main|main10 (HEVC/AV1), level?: auto|4.1, rateControl?: bitrate|quality, webmCodec?: vp9|av1, audioBitrate?: Opus kbps, opusApplication?: audio|voice, crop?: bool|{useRoi?, roi?, top?, left?, bottom?, right?}, cropTop?, cropLeft?, cropBottom?, cropRight?, resize?: bool|{preset?, width?, height?, lockAspect?, quality?: low|high}, resizeWidth?, resizeHeight?, postRenderAction?: none|import|importAndReplace|setProxy, includeProjectLink?: bool, audio?: auto|on|off, sampleRate?, audioChannels?: mono|stereo, audioFormat?: 16|24|32, loop?: bool, output?}"}
+{"id": "renderQueue.setOverflowFolders", "rotulo": "Storage Overflow Folders", "menu": null, "params": "{folders: [path, …] (used in order when the output volume is full)}"}
+{"id": "renderQueue.setRender", "rotulo": "Render Queue: Render Checkbox", "menu": null, "params": "{item?|index?, render?: bool (toggles)}"}
+{"id": "renderQueue.setRenderSettings", "rotulo": "Render Settings...", "menu": null, "params": "{item?|index?, template?: name, quality?: best|draft, resolution?: full|half|third|quarter|scale, proxyUse?: current|all|comp|none, effects?: current|allOn|allOff, solo?: current|allOff, guideLayers?: current|allOff, colorDepth?: current|8|16|32, frameBlending?: current|onForChecked|offForAll, fieldRender?: off|upper|lower, pulldown?: off|WSSWW|SSWWW|SWWWS|WWWSS|WWSSW, motionBlur?: bool|current|onForChecked|offForAll, timeSpan?: workArea|comp|custom, start?: s, end?: s, duration?: s, frameRate?: fps|null, skipExisting?: bool, storageOverflow?: bool}"}
+{"id": "renderQueue.setTemplateDefault", "rotulo": "Set Template Default", "menu": null, "params": "{kind: renderSettings|outputModule, slot: movie|still|preRender|movieProxy|stillProxy, name}"}
+{"id": "renderQueue.stop", "rotulo": "Stop Rendering", "menu": null, "params": null}
+{"id": "renderQueue.templates", "rotulo": "Render Templates", "menu": null, "params": null}
+{"id": "roto.cancel", "rotulo": "Stop Roto Brush", "menu": null, "params": null}
+{"id": "roto.clearStrokes", "rotulo": "Remove Roto Brush Strokes", "menu": null, "params": "{layer?, effect?, frame? (only this layer frame), kind?, object? (only this object's strokes)}"}
+{"id": "roto.freeze", "rotulo": "Freeze", "menu": null, "params": "{layer?, effect?, wait?}"}
+{"id": "roto.model.download", "rotulo": "Download Roto Brush Model", "menu": null, "params": "{id, wait?} — the official weights, verified (desktop; uses the system curl)"}
+{"id": "roto.model.install", "rotulo": "Install Roto Brush Model", "menu": null, "params": "{path: weights file, id?, wait?} — verified against the registry's SHA-256"}
+{"id": "roto.model.remove", "rotulo": "Remove Roto Brush Model", "menu": null, "params": "{id}"}
+{"id": "roto.model.select", "rotulo": "Use Roto Brush Model", "menu": null, "params": "{id: classical|mobilesam|sam2.1-hiera-tiny|sam2.1-hiera-small|sam2.1-hiera-base-plus|sam2.1-hiera-large, wait?} (Roto Brush 2.0 / 3.0 use it; wait: loaded before returning)"}
+{"id": "roto.models", "rotulo": "Roto Brush Models", "menu": null, "params": null}
+{"id": "roto.options", "rotulo": "Roto Brush Options", "menu": null, "params": "{diameter?, refineDiameter?, view?: alphaBoundary|alpha|alphaOverlay|none, overlayColor?: [r,g,b], overlayOpacity?, boundaryColor?: [r,g,b], autoPropagate?, object? (the object new strokes belong to, 0–31)}"}
+{"id": "roto.propagate", "rotulo": "Propagate Roto Brush", "menu": null, "params": "{layer?, effect?, direction?: forward|backward|both, to? (layer frame: extend the span), wait?: block until done}"}
+{"id": "roto.span", "rotulo": "Set Segmentation Span", "menu": null, "params": "{layer?, effect?, start?, end? (layer frames)}"}
+{"id": "roto.status", "rotulo": "Roto Brush Status", "menu": null, "params": "{layer?, effect?, frame? (layer frame: also report its matte), matte?: include the matte (RLE, base64), compute?: compute the frame if needed, compareTo?: RLE matte to report the IoU against}"}
+{"id": "roto.stroke", "rotulo": "Roto Brush Stroke", "menu": null, "params": "{layer?, kind?: fg|bg|refine|refineErase, points: [[x, y], …] (layer pixels), frame? (layer frame; default current), radius? (layer px; default the tool's diameter / 2), effect?, object? (0–31; default the current object: with a tracker each object is followed on its own and the mattes are united)}"}
+{"id": "roto.unfreeze", "rotulo": "Unfreeze", "menu": null, "params": "{layer?, effect?}"}
+{"id": "scopes.analyze", "rotulo": "Video Scopes", "menu": null, "params": "{comp?, time?|frame?, scope?: waveformRgb|waveformLuma|waveformYc|vectorscopeYuv|vectorscopeHls|histogram|paradeRgb|paradeYuv, standard?: rec601|rec709|rec2020, float?, clamp?, size?}"}
+{"id": "script.run", "rotulo": "Run Script", "menu": null, "params": "{code (JavaScript: app, app.project, CompItem, Layer, Property… like After Effects scripting), name?, console? (Script Console context)} → {ok, result, output, error: {message, line, column} | null}"}
+{"id": "script.runTasks", "rotulo": "Run Scheduled Script Tasks", "menu": null, "params": "{} → runs the app.scheduleTask tasks that are due (frontends do it every frame) → {ran, output, errors, next (ms until the next task, or null)}"}
+{"id": "script.settings.get", "rotulo": "Get Script Setting", "menu": null, "params": "{section, key} → {have, value} (app.settings.haveSetting / getSetting)"}
+{"id": "script.settings.save", "rotulo": "Save Script Setting", "menu": null, "params": "{section, key, value (text)} → kept in the settings store (app.settings.saveSetting)"}
+{"id": "scriptui.click", "rotulo": "Click Script Window Control", "menu": null, "params": "{window?: id | title, widget: id | \"#id\" | properties.name | text} (buttons, checkboxes, radio buttons, tabs)"}
+{"id": "scriptui.close", "rotulo": "Close Script Window", "menu": null, "params": "{window?, result? (a dialog's show() returns it; default 2 = Cancel)}"}
+{"id": "scriptui.fileDialog", "rotulo": "Answer Script File Dialog", "menu": null, "params": "{id? (from scriptui.fileDialogs; default the only one), host?, paths: [path…] | null (cancelled)} → the waiting script goes on with the picked files"}
+{"id": "scriptui.fileDialogs", "rotulo": "Script File Dialogs", "menu": null, "params": "{} → [{id, host, kind: open|save|folder, prompt, exts, label, any, many, start, shown}]: the file dialogs scripts wait on (File.openDialog, File.saveDialog, Folder.selectDialog…)"}
+{"id": "scriptui.get", "rotulo": "Script Window Controls", "menu": null, "params": "{window?: id | title} → {id, title, kind, root: {id, type, name, text, value, checked, items, selection, bounds, enabled, draw (onDraw paint list), children…}}"}
+{"id": "scriptui.list", "rotulo": "List Script Windows", "menu": null, "params": "{} → [{window, title, kind: dialog|palette|window|panel, script, modal, size}]"}
+{"id": "scriptui.mouse", "rotulo": "Mouse Event on Script Window Control", "menu": null, "params": "{window?, widget, type: mousedown | mouseup | mousemove | mouseover | mouseout | click (default), x?, y? (relative to the control; default its centre), button? (0 left, 1 middle, 2 right), buttons? (held: 1 left, 2 right, 4 middle), detail? (click count), screenX?, screenY?, altKey?, ctrlKey?, metaKey?, shiftKey?} → the script's addEventListener listeners on the control and its containers receive a MouseEvent"}
+{"id": "scriptui.resize", "rotulo": "Resize Script Window", "menu": null, "params": "{window?, size: [width, height] (pixels)} → the window takes the size, lays itself out again and its onResizing / onResize run (a docked ScriptUI panel gets its dock's size)"}
+{"id": "scriptui.set", "rotulo": "Set Script Window Control", "menu": null, "params": "{window?, widget, value: text | number | bool | item index | item text, changing?: bool (a live update: each keystroke / slider step; fires onChanging only)} (edit text, sliders, checkboxes, lists) → fires onChanging / onChange"}
+{"id": "shape.dashes.add", "rotulo": "Add Dash or Gap", "menu": null, "params": "{layer?, prop?: stroke uid}"}
+{"id": "shape.dashes.remove", "rotulo": "Remove Dash or Gap", "menu": null, "params": "{layer?, prop?: stroke uid}"}
+{"id": "shape.fillStroke", "rotulo": "Fill and Stroke", "menu": null, "params": "{layers?, fillType?: none|solid|linear|radial, strokeType?, fill?: color, stroke?: color, strokeWidth?, merge?} → {fill, stroke, strokeWidth, fillType, strokeType} (first layer)"}
+{"id": "shape.newPath", "rotulo": "Pen Tool (Shape Path)", "menu": null, "params": "{layer?, vertices: [[x,y]…], inTangents?, outTangents?, closed?, space?: comp|layer, fill?: [r,g,b]|#hex|false, fillType?, fillBlend?, fillOpacity?, stroke?, strokeType?, strokeBlend?, strokeOpacity?, strokeWidth? (default the Tools bar's, shape.toolOptions), name?}"}
+{"id": "shape.newShape", "rotulo": "Shape Tool", "menu": null, "params": "{layer?, kind?: rect|rounded|ellipse|polygon|star, size? [w,h], position? [x,y] (the centre), space?: comp|layer, name? (a new layer's), fill?, fillType?, fillBlend?, fillOpacity?, stroke?, strokeType?, strokeBlend?, strokeOpacity?, strokeWidth? (default the Tools bar's, shape.toolOptions)} → {layer, group}"}
+{"id": "shape.stroke.taper", "rotulo": "Stroke Taper", "menu": null, "params": "{layer?, prop?: stroke uid, units?: pixels|percent, startLength?, endLength?, startWidth? (%), endWidth? (%), startEase? (%), endEase? (%)}"}
+{"id": "shape.stroke.wave", "rotulo": "Stroke Wave", "menu": null, "params": "{layer?, prop?: stroke uid, amount? (%), units?: pixels|cycles, wavelength?, cycles?, phase? (°)}"}
+{"id": "shape.toolOptions", "rotulo": "Shape Tool Options", "menu": null, "params": "{createsMask?: bool (Tool Creates Mask with a shape layer selected), fill?: [r,g,b]|#hex|false, fillType?: none|solid|linear|radial, fillBlend?: blend mode, fillOpacity? %, stroke?, strokeType?, strokeBlend?, strokeOpacity?, strokeWidth? px, reset?} → the options"}
+{"id": "shortcuts.conflicts", "rotulo": "Keyboard Shortcut Conflicts", "menu": null, "params": null}
+{"id": "shortcuts.export", "rotulo": "Export Keyboard Shortcuts", "menu": null, "params": "{preset?, path?}"}
+{"id": "shortcuts.import", "rotulo": "Import Keyboard Shortcuts", "menu": null, "params": "{path? | preset?: exported document, name?}"}
+{"id": "shortcuts.list", "rotulo": "List Keyboard Shortcuts", "menu": null, "params": "{query?, keys?, assigned?: bool}"}
+{"id": "shortcuts.preset", "rotulo": "Keyboard Shortcut Preset", "menu": null, "params": "{op: select|new|duplicate|delete|rename, name?, from?, newName?}"}
+{"id": "shortcuts.reset", "rotulo": "Reset Keyboard Shortcuts", "menu": null, "params": "{command?, params?}"}
+{"id": "shortcuts.set", "rotulo": "Set Keyboard Shortcut", "menu": null, "params": "{command, params?, keys: \"Cmd+Shift+K\" | [keys] | null}"}
+{"id": "storage.clear", "rotulo": "Clear Browser Storage", "menu": null, "params": "{what: diskCache|media|projects|autoSaves|all} → {cleared, entries, bytes}"}
+{"id": "storage.info", "rotulo": "Browser Storage", "menu": null, "params": "{} → {available, backend, usage, quota, persisted, files: {count, bytes, media, projects, autoSaves}, diskCache: {enabled, entries, bytes, maxBytes, hits, misses, writes, evictions}}"}
+{"id": "storage.persist", "rotulo": "Request Persistent Storage", "menu": null, "params": "{} → {requested, persisted}"}
+{"id": "templates.create", "rotulo": "New Project from Template", "menu": null, "params": "{id (templates.list) | path (.ectemplate), projectPath? (save the new project there; embedded footage goes to `<stem> Footage/` next to it), footageDir?} → an untitled copy (embedded footage extracted: `footage` lists the files)"}
+{"id": "templates.delete", "rotulo": "Delete Template", "menu": null, "params": "{id: user/<file>}"}
+{"id": "templates.list", "rotulo": "Project Templates", "menu": null, "params": "{thumbnails?: bool} → [{id, name, description, category, builtin, width, height, frameRate, duration, controls, thumbnail? (hex RGB 256×144)}]"}
+{"id": "templates.saveAs", "rotulo": "Save as Template...", "menu": ["File"], "params": "{name, description?, category?, overwrite?: bool (default true), embedFootage?: bool (default true: the footage files go into the template), embedLimitMB? (default 256: footage beyond it stays linked, with a warning)} → {id, path, embedded, embeddedBytes, linked: [{item, name, reason}], warning?}"}
+{"id": "templates.thumbnail", "rotulo": "Template Thumbnail", "menu": null, "params": "{id} → {id, width, height, rgb (hex)}"}
+{"id": "text.addSelector", "rotulo": "Add Text Selector", "menu": null, "params": "{layer?, animator?: uid|index (1-based; a uid match wins over an index), kind: range|wiggly|expression}"}
+{"id": "text.animatorFontAxes", "rotulo": "Variable Font Axes", "menu": ["Animation", "Animate Text"], "params": "{layer?, axis?: tag|name (omit to list the font's axes), animator?: uid|index (1-based; a uid match wins over an index)}"}
+{"id": "text.animatorProperties", "rotulo": "Text Animator Properties", "menu": null, "params": null}
+{"id": "text.delete", "rotulo": "Delete Text", "menu": null, "params": "{layer?, direction?: backward|forward, word?, range?: [start, end], merge?}"}
+{"id": "text.deleteSurrounding", "rotulo": "Delete Text Around Selection", "menu": null, "params": "{layer?, before?, after?, bytes?, merge?} (input-method replacement: the characters before and after the selection are deleted, the selection stays; bytes counts UTF-8 bytes)"}
+{"id": "text.edit", "rotulo": "Edit Text", "menu": null, "params": "{layer?, select?: [anchor, caret]|\"none\", caret?, created?} → {layer, anchor, caret}"}
+{"id": "text.endEdit", "rotulo": "Exit Text Editing", "menu": null, "params": null}
+{"id": "text.fontFeatures", "rotulo": "OpenType Features", "menu": null, "params": "{layer?, font?, style?} → {family, style, features: [tags], options: {smallCaps, superscript, stylisticSets: [n], fractions, …}} (what the font sets with its own glyphs)"}
+{"id": "text.fonts", "rotulo": "List Fonts", "menu": null, "params": "{query?, variable?, rescan?} → {count, families: [{family, styles, origin: bundled|system|user, variable, nativeName?}], added} (variable: only variable fonts; rescan picks up fonts installed since launch)"}
+{"id": "text.insert", "rotulo": "Type Text", "menu": null, "params": "{layer?, text, range?: [start, end], merge?} (replaces the selection)"}
+{"id": "text.moveCaret", "rotulo": "Move Text Caret", "menu": null, "params": "{to: left|right|wordLeft|wordRight|lineStart|lineEnd|up|down|paraStart|paraEnd|start|end, extend?}"}
+{"id": "text.presets", "rotulo": "Text Animation Presets", "menu": null, "params": null}
+{"id": "text.removeAllAnimators", "rotulo": "Remove All Text Animators", "menu": ["Animation"], "params": "{layers?}"}
+{"id": "text.setSelection", "rotulo": "Set Text Selection", "menu": null, "params": "{layer?, start, end?} | {anchor, caret} | {select: \"all\"} (character indices)"}
+{"id": "time.back10", "rotulo": "Back 10 Frames", "menu": null, "params": null}
+{"id": "time.end", "rotulo": "Go to End", "menu": null, "params": null}
+{"id": "time.forward10", "rotulo": "Forward 10 Frames", "menu": null, "params": null}
+{"id": "time.go", "rotulo": "Go To", "menu": null, "params": "{to: start|end|workStart|workEnd|layerIn|layerOut|nextInOut|prevInOut|nextKey|prevKey, prop?: uid, visible?: [{layer, prop}]}"}
+{"id": "time.layerIn", "rotulo": "Go to Layer In Point", "menu": null, "params": null}
+{"id": "time.layerOut", "rotulo": "Go to Layer Out Point", "menu": null, "params": null}
+{"id": "time.nextFrame", "rotulo": "Next Frame", "menu": null, "params": null}
+{"id": "time.nextInOut", "rotulo": "Go to Next In or Out Point", "menu": null, "params": null}
+{"id": "time.nextKey", "rotulo": "Go to Next Keyframe or Marker", "menu": null, "params": "{visible?: [{layer, prop}] (only these properties' keys, as the Timeline shows them)}"}
+{"id": "time.previousFrame", "rotulo": "Previous Frame", "menu": null, "params": null}
+{"id": "time.previousInOut", "rotulo": "Go to Previous In or Out Point", "menu": null, "params": null}
+{"id": "time.previousKey", "rotulo": "Go to Previous Keyframe or Marker", "menu": null, "params": "{visible?: [{layer, prop}]}"}
+{"id": "time.set", "rotulo": "Go to Time...", "menu": ["View"], "params": "{time? (s) | frame? | timecode?}"}
+{"id": "time.start", "rotulo": "Go to Start", "menu": null, "params": null}
+{"id": "time.step", "rotulo": "Step Frames", "menu": null, "params": "{frames}"}
+{"id": "time.workAreaEnd", "rotulo": "Go to Work Area End", "menu": null, "params": null}
+{"id": "time.workAreaStart", "rotulo": "Go to Work Area Start", "menu": null, "params": null}
+{"id": "timeline.revealMask", "rotulo": "Reveal Created Mask", "menu": null, "params": "{comp, layer, mask, projectEpoch} — engine-supplied creation identity"}
+{"id": "track.analyze", "rotulo": "Analyze", "menu": null, "params": "{layer?, tracker?, direction?: forward|backward|frameForward|frameBackward, start? (s), end? (s), wait?: block until done}"}
+{"id": "track.apply", "rotulo": "Apply", "menu": null, "params": "{layer?, tracker?, dimensions?: xy|x|y}"}
+{"id": "track.camera", "rotulo": "Track Camera", "menu": ["Animation"], "params": "{layer?, shotType?: fixed|variable|specify, aov?: degrees, solveMethod?: auto|typical|flat|tripod, detailed?, lensDistortion?: solve k1/k2, undistort?: render undistorted, wait?}"}
+{"id": "track.delete", "rotulo": "Delete Tracker", "menu": null, "params": "{layer?, tracker?}"}
+{"id": "track.editTargetDialog", "rotulo": "Edit Target...", "menu": null, "params": null}
+{"id": "track.extractFaceMeasurements", "rotulo": "Extract & Copy Face Measurements", "menu": null, "params": "{layer?} → keys a Face Measurements effect from the layer's Face Track Points (one key per tracked frame) and copies those keys"}
+{"id": "track.mask", "rotulo": "Track Mask", "menu": ["Animation"], "params": "{layer?, mask?: uid|index|name, method?: position|positionScale|positionScaleRotation|positionScaleRotationSkew|perspective|faceOutline|faceDetailed, direction?: forward|backward|frameForward|frameBackward, start? (s), end? (s), wait?: block until done}"}
+{"id": "track.maskMethod", "rotulo": "Mask Tracking Method", "menu": null, "params": "{method: position|positionScale|positionScaleRotation|positionScaleRotationSkew|perspective|faceOutline|faceDetailed}"}
+{"id": "track.motion", "rotulo": "Track Motion", "menu": ["Animation"], "params": "{layer?}"}
+{"id": "track.new", "rotulo": "New Tracker", "menu": null, "params": "{layer?, kind?: transform|stabilize|affine|perspective|raw, position?, rotation?, scale?, target?: layer}"}
+{"id": "track.options", "rotulo": "Motion Tracker Options", "menu": null, "params": "{layer?, tracker?, name?, channel?: rgb|luminance|saturation, blur? (px, 0 = off), enhance?, subpixel?, adaptEveryFrame?, threshold? (%), action?: continue|stop|extrapolate|adapt, trackShape?}"}
+{"id": "track.optionsDialog", "rotulo": "Options...", "menu": null, "params": null}
+{"id": "track.property", "rotulo": "Track this Property", "menu": ["Animation"], "params": "{layer?, source?: layer}"}
+{"id": "track.reset", "rotulo": "Reset", "menu": null, "params": "{layer?, tracker?}"}
+{"id": "track.select", "rotulo": "Current Track", "menu": null, "params": "{layer?, tracker?: uid|name|#n}"}
+{"id": "track.setPoint", "rotulo": "Move Track Point", "menu": null, "params": "{layer?, tracker?, point: n (1-based), center?: [x,y], featureSize?: [w,h], searchOffset?: [x,y], searchSize?: [w,h], attachOffset?: [x,y], move?: [dx,dy], time? (s)}"}
+{"id": "track.setTarget", "rotulo": "Edit Target", "menu": null, "params": "{layer?, tracker?, target: layer|null}"}
+{"id": "track.setType", "rotulo": "Track Type", "menu": null, "params": "{layer?, tracker?, kind?: transform|stabilize|affine|perspective|raw, position?, rotation?, scale?}"}
+{"id": "track.stabilize", "rotulo": "Stabilize Motion", "menu": ["Animation"], "params": "{layer?}"}
+{"id": "track.status", "rotulo": "Tracker Status", "menu": null, "params": "{layer?, tracker?}"}
+{"id": "track.stop", "rotulo": "Stop Analysis", "menu": null, "params": null}
+{"id": "track.warpStabilizer", "rotulo": "Warp Stabilizer VFX", "menu": ["Animation"], "params": "{layer?, wait?}"}
+{"id": "view.3d.activeCamera", "rotulo": "Active Camera", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.back", "rotulo": "Back", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.bottom", "rotulo": "Bottom", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.custom1", "rotulo": "Custom View 1", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.custom2", "rotulo": "Custom View 2", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.custom3", "rotulo": "Custom View 3", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.default", "rotulo": "Default", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.front", "rotulo": "Front", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.last", "rotulo": "Switch to Last 3D View", "menu": ["View"], "params": "{comp?}"}
+{"id": "view.3d.left", "rotulo": "Left", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.right", "rotulo": "Right", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.3d.top", "rotulo": "Top", "menu": ["View", "Switch 3D View"], "params": "{comp?}"}
+{"id": "view.addGuide", "rotulo": "Add Guide...", "menu": ["View"], "params": "{orientation?: vertical|horizontal, position? (comp px, or percent with percent: true), percent?: bool}"}
+{"id": "view.addPercentGuide", "rotulo": "Add Percentage Guide...", "menu": ["View"], "params": "{orientation?: vertical|horizontal, position? (percent of the comp)}"}
+{"id": "view.assign3dShortcut", "rotulo": "Assign Shortcut to 3D View", "menu": null, "params": "{slot: F10|F11|F12, comp?}"}
+{"id": "view.channel", "rotulo": "Show Channel", "menu": null, "params": "{channel: rgb|red|green|blue|alpha|rgbStraight, colorized?, toggle?}"}
+{"id": "view.channel.alpha", "rotulo": "Show Channel: Alpha", "menu": null, "params": null}
+{"id": "view.channel.blue", "rotulo": "Show Channel: Blue", "menu": null, "params": null}
+{"id": "view.channel.blueColorized", "rotulo": "Show Channel: Blue, Colorized", "menu": null, "params": null}
+{"id": "view.channel.green", "rotulo": "Show Channel: Green", "menu": null, "params": null}
+{"id": "view.channel.greenColorized", "rotulo": "Show Channel: Green, Colorized", "menu": null, "params": null}
+{"id": "view.channel.red", "rotulo": "Show Channel: Red", "menu": null, "params": null}
+{"id": "view.channel.redColorized", "rotulo": "Show Channel: Red, Colorized", "menu": null, "params": null}
+{"id": "view.channel.rgbStraight", "rotulo": "Show Channel: RGB Straight", "menu": null, "params": null}
+{"id": "view.clearGuides", "rotulo": "Clear Guides", "menu": ["View"], "params": "{comp?}"}
+{"id": "view.closeLockedViewer", "rotulo": "Close Locked Viewer", "menu": null, "params": null}
+{"id": "view.convertGuides", "rotulo": "Convert Guides to Percentage", "menu": ["View"], "params": "{comp?, to?: percent|pixels, index?}"}
+{"id": "view.customRgb", "rotulo": "My Custom RGB...", "menu": null, "params": "{name?, red?/green?/blue?/white?: [x, y] (CIE xy), gamma?, srgbCurve?: bool, icc?: path (RGB ICC profile, matrix/TRC or LUT-based A2B0: read when it changes, \"\" clears; a LUT profile simulates through its tables, `lutProfile` in the reply; typed-in numbers replace it), reload?, from?: a Simulate Output profile to start from, reset?, preserveRgb?, apply?: bool (default true: simulate it)} → the definition (kept in Settings)"}
+{"id": "view.displayColor", "rotulo": "Viewer Color State", "menu": null, "params": "{} → display colour management, output simulation, display profile, locked viewer"}
+{"id": "view.displayColorManagement", "rotulo": "Use Display Color Management", "menu": ["View"], "params": "{value?}"}
+{"id": "view.exportGuides", "rotulo": "Export Guides...", "menu": ["View"], "params": "{path}"}
+{"id": "view.exposure", "rotulo": "Adjust Exposure", "menu": null, "params": "{stops? | delta?}"}
+{"id": "view.extendedViewer", "rotulo": "Extended Viewer", "menu": null, "params": "{value?}"}
+{"id": "view.fastPreviewMode", "rotulo": "Fast Previews", "menu": null, "params": "{mode: off|adaptive|draft|fastDraft|wireframe}"}
+{"id": "view.fastPreviews.adaptive", "rotulo": "Fast Previews: Adaptive Resolution", "menu": null, "params": null}
+{"id": "view.fastPreviews.draft", "rotulo": "Fast Previews: Draft", "menu": null, "params": null}
+{"id": "view.fastPreviews.fastDraft", "rotulo": "Fast Previews: Fast Draft", "menu": null, "params": null}
+{"id": "view.fastPreviews.off", "rotulo": "Fast Previews: Off (Final Quality)", "menu": null, "params": null}
+{"id": "view.fastPreviews.wireframe", "rotulo": "Fast Previews: Wireframe", "menu": null, "params": null}
+{"id": "view.fullScreen", "rotulo": "Enter Full Screen", "menu": ["View"], "params": null}
+{"id": "view.get3D", "rotulo": "3D View State", "menu": null, "params": "{comp?} → current 3D view, view camera, active camera layer, lights"}
+{"id": "view.grid", "rotulo": "Show Grid", "menu": ["View"], "params": "{value?}"}
+{"id": "view.guides", "rotulo": "Show Guides", "menu": ["View"], "params": "{value?}"}
+{"id": "view.importGuides", "rotulo": "Import Guides...", "menu": ["View"], "params": "{path}"}
+{"id": "view.layerControls", "rotulo": "Show Layer Controls", "menu": ["View"], "params": "{value?}"}
+{"id": "view.layout", "rotulo": "Switch View Layout", "menu": null, "params": "{views: 1|2|4}"}
+{"id": "view.lockGuides", "rotulo": "Lock Guides", "menu": ["View"], "params": "{value?}"}
+{"id": "view.lookAtAll", "rotulo": "Look at All Layers", "menu": ["View"], "params": "{comp?}"}
+{"id": "view.lookAtSelected", "rotulo": "Look at Selected Layers", "menu": ["View"], "params": "{comp?, layers?}"}
+{"id": "view.moveGuide", "rotulo": "Move Guide", "menu": null, "params": "{comp?, index, position (comp px), merge?}"}
+{"id": "view.newViewer", "rotulo": "New Viewer", "menu": ["View"], "params": "{} — another Composition viewer of the active comp; the one in use is locked"}
+{"id": "view.options", "rotulo": "View Options...", "menu": ["View"], "params": null}
+{"id": "view.panelBackground", "rotulo": "Panel Background Color", "menu": null, "params": "{color?: black|darkGray|mediumGray|lightGray|white|custom|#hex, pick?: true}"}
+{"id": "view.removeGuide", "rotulo": "Remove Guide", "menu": null, "params": "{comp?, index}"}
+{"id": "view.res.auto", "rotulo": "Resolution: Auto", "menu": null, "params": "{comp?}"}
+{"id": "view.res.custom", "rotulo": "Custom...", "menu": ["View", "Resolution"], "params": "{factor?: 1..40 (render every n-th pixel), comp?}"}
+{"id": "view.res.full", "rotulo": "Full", "menu": ["View", "Resolution"], "params": "{comp?}"}
+{"id": "view.res.half", "rotulo": "Half", "menu": ["View", "Resolution"], "params": "{comp?}"}
+{"id": "view.res.quarter", "rotulo": "Quarter", "menu": ["View", "Resolution"], "params": "{comp?}"}
+{"id": "view.res.third", "rotulo": "Third", "menu": ["View", "Resolution"], "params": "{comp?}"}
+{"id": "view.reset3DView", "rotulo": "Reset 3D View", "menu": ["View"], "params": "{comp?}"}
+{"id": "view.resetExposure", "rotulo": "Reset Exposure", "menu": null, "params": null}
+{"id": "view.rulers", "rotulo": "Show Rulers", "menu": ["View"], "params": "{value?}"}
+{"id": "view.set3DView", "rotulo": "Switch 3D View", "menu": null, "params": "{view: activeCamera|default|front|left|top|back|right|bottom|custom1|custom2|custom3, comp?}"}
+{"id": "view.set3DViewCamera", "rotulo": "Set 3D View Camera", "menu": null, "params": "{view, eye? [x,y,z], poi? [x,y,z], zoom?}"}
+{"id": "view.setPaneView", "rotulo": "Set View of Pane", "menu": null, "params": "{pane: 0 (main) | 1 | 2 | 3, view: activeCamera|default|front|left|top|back|right|bottom|custom1|custom2|custom3, comp?}"}
+{"id": "view.setRegionOfInterest", "rotulo": "Region of Interest", "menu": null, "params": "{rect?: [x, y, w, h] | null}"}
+{"id": "view.shareViewOptions", "rotulo": "Share View Options", "menu": ["View", "Switch View Layout"], "params": "{value?}"}
+{"id": "view.showSnapshot", "rotulo": "Show Snapshot", "menu": null, "params": "{value?}"}
+{"id": "view.simulateOutput", "rotulo": "Simulate Output", "menu": null, "params": "{profile: none|rec709|ntsc|pal|mac18|srgb|rec2020|p3|linear|myCustom|custom, preserveRgb?, space? (custom)}"}
+{"id": "view.snapToGrid", "rotulo": "Snap to Grid", "menu": ["View"], "params": "{value?}"}
+{"id": "view.snapToGuides", "rotulo": "Snap to Guides", "menu": ["View"], "params": "{value?}"}
+{"id": "view.snapping", "rotulo": "Snapping", "menu": ["View"], "params": "{value?}"}
+{"id": "view.snappingOptions", "rotulo": "Snapping Options", "menu": null, "params": "{edgesExtended? (Snap Edges Extended), collapsedFeatures? (Snap to Features in Collapsed Compositions and Text Layers): bool, toggle?: one of those keys} → the options"}
+{"id": "view.splitLockedViewer", "rotulo": "Split with New Locked Viewer", "menu": ["View"], "params": "{comp?, view?: 3D view id}"}
+{"id": "view.takeSnapshot", "rotulo": "Take Snapshot", "menu": null, "params": "{comp?, scale?: 0.05..1}"}
+{"id": "view.zoomIn", "rotulo": "Zoom In", "menu": ["View"], "params": null}
+{"id": "view.zoomOut", "rotulo": "Zoom Out", "menu": ["View"], "params": null}
+{"id": "warp.analyze", "rotulo": "Analyze", "menu": null, "params": "{layer?, effect?: uid|name|index, wait?: block until done}"}
+{"id": "warp.cancel", "rotulo": "Cancel", "menu": null, "params": null}
+{"id": "warp.status", "rotulo": "Warp Stabilizer Status", "menu": null, "params": "{layer?, effect?}"}
+{"id": "window.assignWorkspaceShortcut", "rotulo": "Assign Shortcut to Workspace", "menu": null, "params": "{slot: Shift+F10|Shift+F11|Shift+F12, workspace?}"}
+{"id": "window.editWorkspaces", "rotulo": "Edit Workspaces...", "menu": ["Window", "Workspace"], "params": "{name, rename?: new name, delete?: bool}"}
+{"id": "window.panel", "rotulo": "Show Panel", "menu": null, "params": "{panel: project|effectControls|composition|layer|timeline|info|audio|preview|effectsPresets|properties|character|paragraph|align|tracker|wiggler|smoother|motionSketch|paint|brushes|renderQueue|flowchart|history|markers|tools|lumetriScopes|footage|mediaBrowser|metadata|progress|contentAwareFill|createNullsFromPaths|vrCompEditor}"}
+{"id": "window.resetWorkspace", "rotulo": "Reset to Saved Layout", "menu": ["Window", "Workspace"], "params": null}
+{"id": "window.restoreScriptPanels", "rotulo": "Restore ScriptUI Panels", "menu": null, "params": "{} → reopens the ScriptUI panels open when EffectCraft last quit (frontends call it at launch) → {opened: [name], failed: [{name, error}]}"}
+{"id": "window.saveWorkspace", "rotulo": "Save Changes to this Workspace", "menu": ["Window", "Workspace"], "params": null}
+{"id": "window.saveWorkspaceAs", "rotulo": "Save as New Workspace...", "menu": ["Window", "Workspace"], "params": "{name}"}
+{"id": "window.scriptPanel", "rotulo": "ScriptUI Panel", "menu": null, "params": "{name (a script in the ScriptUI Panels folder, e.g. `Layer Tools.jsx`, or `Folder/Panel.jsx` in a subfolder)} → opens it as a dockable panel"}
+{"id": "window.workspace", "rotulo": "Workspace", "menu": null, "params": "{name: Default|Standard|Small Screen|Animation|Effects|Motion Tracking|Paint|Text|Minimal|All Panels}"}

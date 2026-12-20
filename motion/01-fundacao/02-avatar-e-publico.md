@@ -1,17 +1,64 @@
 # 🧭 Avatar & Público
 
-> **Módulo:** 01 · Fundação · **Status:** 🔴 Vazio
+> **Módulo:** 01 · Fundação · **Status:** 🟡 Em preenchimento
 > **Para que serve:** descrever, com as palavras do próprio cliente, quem precisa parar de rolar o feed e o que essa pessoa precisa ouvir para seguir, salvar, mandar para alguém e comprar.
 > **Depende de:** [Empresa & Oferta](01-empresa-e-oferta.md), [Kickoff](../00-comando/03-kickoff-questionario.md) · **Alimenta:** [Posicionamento & Voz](03-posicionamento-e-voz.md), [Pilares & Mix](../04-motor-viral/01-pilares-e-mix.md), [Banco de Ganchos](../04-motor-viral/03-banco-de-ganchos.md), [Template de Roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md), [Funil Reel → Venda](../10-vendas/01-funil-reel-para-venda.md)
-> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-19
+> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-20
 
 > Regra: **dado real > intuição**. Cada célula preenchida "no chute" ganha `(hipótese)` até ser confirmada por comentário, DM, entrevista ou venda.
+
+## 0. Quem assiste: o empresário que quer resultado (direção do dono, 2026-12-20)
+
+> **Palavras do dono:** "empresário hoje em dia quer saber de resultado, o quanto aquilo vale a pena e o quanto vai crescer na empresa. Pense e imagine no tipo de pessoa que assistiria." Decisão [D-027](../00-comando/05-decisoes-e-changelog.md).
+> O que é direção do dono está marcado assim. O resto desta seção é **(hipótese)** da ÓRBITA, para escrever roteiro pensando na pessoa certa, até ser confirmado por comentário, DM, entrevista ou venda (§7).
+
+### 0.1 Imagine a cena (hipótese)
+Terça, 22h10. Ele fechou o dia agora: respondeu o último cliente, conferiu a planilha que só ele entende, deixou recado para a equipe. Abre o Instagram no sofá e passa três vídeos em quatro segundos.
+- **O que faz ele parar:** ver a própria rotina na tela. A mesma tarefa repetida, as mensagens acumulando, tudo passando por ele.
+- **O que faz ele ficar:** a frase que ele já pensou sozinho: "isso não escala".
+- **O que faz ele agir:** entender, na língua dele, **quanto ganha** e **qual é o próximo passo** amanhã de manhã.
+- **O que faz ele mandar o vídeo:** pensar "é a gente" e encaminhar para o sócio ou o gestor.
+
+### 0.2 As perguntas que ele faz (e o vídeo responde)
+| # | Pergunta na cabeça do empresário | Origem | Como o vídeo responde |
+|---|---|---|---|
+| 1 | "Isso é pra mim?" | (hipótese) | Nos 3 primeiros segundos, a dor dele com as palavras dele |
+| 2 | **"Quanto isso vale a pena?"** | direção do dono | O custo de continuar igual × o ganho com o agente, em tempo e dinheiro |
+| 3 | **"Quanto a minha empresa vai crescer?"** | direção do dono | O resultado: mais capacidade sem a operação travar |
+| 4 | "Em quanto tempo? Dá trabalho?" | (hipótese) | Prazo e esforço de implantação, em uma linha |
+| 5 | "Quem já usou? Funciona mesmo?" | (hipótese) | Prova real: caso, número ou depoimento com autorização |
+| 6 | "E os meus dados e os dos meus clientes?" | (hipótese) | Uma linha de confiança (LGPD), só com o que a OpenMind faz de verdade |
+
+### 0.3 Resultado na tela, sem inventar
+O empresário quer número, e a regra é **sem dado, sem número na tela**. Cada resposta abaixo espera um dado real da OpenMind (ver [Empresa & Oferta](01-empresa-e-oferta.md)). Enquanto o dado não chega, o roteiro usa **pergunta** ("quanto vale o seu tempo?") e nunca número inventado.
+
+| O que ele quer ver | Forma na tela | Dado que falta |
+|---|---|---|
+| Tempo de volta | "[N] horas por semana de volta" | [PREENCHER: horas economizadas, medidas em cliente real] |
+| Quanto vale a pena | custo da tarefa manual × custo do agente | [PREENCHER: preço ou faixa + custo médio da tarefa manual] |
+| Quanto a empresa cresce | antes × depois de um cliente (atendimentos, pedidos, respostas) | [PREENCHER: caso real com autorização] |
+| Em quanto tempo funciona | prazo de implantação | [PREENCHER: prazo médio real] |
+| Segurança | uma linha sobre dados | [PREENCHER: política real de dados] |
+
+### 0.4 Como falar com ele: o estilo "isso não escala"
+Direção do dono: a dor é dita **como ele diria**, curta e direta, de dono para dono. Exemplos e ganchos em [Banco de Ganchos](../04-motor-viral/03-banco-de-ganchos.md) §4.1.
+- **Funciona (hipótese):** frase curta e afirmativa ("Copiar. Colar. Repetir. Isso não escala."); a rotina dele na tela; dinheiro e tempo; a pergunta que ele já se fez; a OpenMind como **quem resolve** ("e se um agente cuidasse de tudo?").
+- **Afasta (hipótese):** jargão técnico (LLM, API, prompt); "o futuro chegou", "revolucione"; a IA como protagonista no lugar dele; promessa sem prova; vídeo bonito que não diz o que ele ganha.
+
+### 0.5 Teste do espectador (rodar em todo roteiro)
+- [ ] Em até 3 s ele se reconhece: a dor dele, com as palavras dele.
+- [ ] Antes da metade do vídeo ele entende o custo de continuar igual ("isso não escala").
+- [ ] Ele vê o resultado na língua dele (tempo, dinheiro, crescimento), com número real ou sem número, **nunca** com número inventado.
+- [ ] A OpenMind aparece como quem resolve, não como uma logo solta no fim (D-026).
+- [ ] Nenhum jargão; todo termo técnico vira uma frase que um dono de empresa entende.
+- [ ] O fim dá um próximo passo concreto e de baixo esforço.
+- [ ] Ele mandaria o vídeo para o sócio ou o gestor.
 
 ## 1. Resumo em uma linha por avatar
 
 | Avatar | Apelido (para o time) | Quem é, em 1 linha | Peso no faturamento |
 |---|---|---|---|
-| Primário | [PREENCHER: ex. "quem vive apagando incêndio"] | [PREENCHER] | [PREENCHER: %] |
+| Primário | O empresário que quer resultado (§0) | Dono(a) ou sócio(a) que quer crescer, mas vê a operação manual travar a empresa (direção do dono; o detalhe é hipótese) | [PREENCHER: %] |
 | Secundário 1 | [PREENCHER] | [PREENCHER] | [PREENCHER: %] |
 | Secundário 2 | [PREENCHER] | [PREENCHER] | [PREENCHER: %] |
 
@@ -47,7 +94,7 @@
 ### 2.4 Desejos, medos, objeções e gatilhos
 | Campo | Resposta |
 |---|---|
-| Desejos (o que quer ter, ser, sentir) | [PREENCHER] |
+| Desejos (o que quer ter, ser, sentir) | Resultado: saber quanto aquilo vale a pena e quanto a empresa vai crescer (direção do dono, D-027). Resto: [PREENCHER] |
 | Medos (o que acontece se nada mudar) | [PREENCHER] |
 | Objeções de compra | [PREENCHER]. Tabela completa em [Empresa & Oferta](01-empresa-e-oferta.md) §8 |
 | Gatilhos de compra (o que faz agir **agora**) | [PREENCHER: evento, data, dor que piorou, prova que viu…] |

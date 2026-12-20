@@ -4,7 +4,9 @@
 const C = require('../comum');
 const INI = 262, FIM = 330;
 // pose da Orbe: centro do DISCO na tela e raio do disco (px)
-const P0 = { x: 556, y: 1236, r: 312 };
+// v2 (auditoria v1): raio 312 → 280 e sprite centrado. Com 312 o anel encostava/cortava na borda direita e parecia
+// acidente (anel = 2,25 × raio; com os pulsos de chegada, +7 %). Agora sobram ≥ 55 px de cada lado no pior quadro.
+const P0 = { x: 552, y: 1236, r: 280 };
 const P1 = { x: 251.6, y: 905.1, r: 163.1 * 840 / 1600 };          // = orbe da logo horizontal em S5 (largura 840)
 const TECLAS = [
   { k: 'teclaC', de: [-340, 640], t0: 4, w: 520, giro: 2.4 },

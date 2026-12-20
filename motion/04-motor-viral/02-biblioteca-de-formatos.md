@@ -11,17 +11,19 @@
 
 ## Índice rápido
 
+> ⏱️ **Duração (D-026, decisão do dono):** os vídeos têm **~40 s em média**; a faixa de trabalho de 30–50 s é proposta da ÓRBITA [VALIDAR]. O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado ([RV-70](06-livro-de-regras-virais.md)), nunca para encher.
+
 | ID | Formato | Prompt | Duração | Funil | Esforço [VALIDAR] |
 |---|---|---|---|---|---|
-| F01 | Talking-Head Orbital | [OM-01](../06-fabrica-de-prompts/openmind/OM-01-reel-talking-head.md) | 15–30 s | Topo / Meio | Alto |
-| F02 | Full 3D Explainer vertical | [OM-02](../06-fabrica-de-prompts/openmind/OM-02-reel-full-3d.md) | 12–25 s | Topo / Meio | Alto |
-| F03 | Série Numerada | OM-01 ou OM-02 | 10–20 s por episódio | Topo | Médio |
-| F04 | Número-Gancho | OM-01 ou OM-02 | 8–20 s | Topo | Médio |
-| F05 | Mito × Verdade / Antes × Depois | OM-02 | 10–20 s | Topo / Meio | Médio |
-| F06 | Demo de Produto com Toque Simulado | [OM-03](../06-fabrica-de-prompts/openmind/OM-03-launch-film.md) ou OM-02 | 12–25 s | Meio / Fundo | Alto |
-| F07 | Launch Film | OM-03 | ~30–43 s (16:9) + cortes | Fundo | Muito alto |
+| F01 | Talking-Head Orbital | [OM-01](../06-fabrica-de-prompts/openmind/OM-01-reel-talking-head.md) | 30–50 s, média ~40 s (D-026) | Topo / Meio | Alto |
+| F02 | Full 3D Explainer vertical | [OM-02](../06-fabrica-de-prompts/openmind/OM-02-reel-full-3d.md) | 30–50 s, média ~40 s (D-026) | Topo / Meio | Alto |
+| F03 | Série Numerada | OM-01 ou OM-02 | 30–50 s, média ~40 s (D-026) por episódio | Topo | Médio |
+| F04 | Número-Gancho | OM-01 ou OM-02 | 30–50 s, média ~40 s (D-026) | Topo | Médio |
+| F05 | Mito × Verdade / Antes × Depois | OM-02 | 30–50 s, média ~40 s (D-026) | Topo / Meio | Médio |
+| F06 | Demo de Produto com Toque Simulado | [OM-03](../06-fabrica-de-prompts/openmind/OM-03-launch-film.md) ou OM-02 | 30–50 s, média ~40 s (D-026) | Meio / Fundo | Alto |
+| F07 | Launch Film | OM-03 | ~30–43 s (16:9) + cortes verticais de ~40 s | Fundo | Muito alto |
 | F08 | Carrossel Premium | [OM-05](../06-fabrica-de-prompts/openmind/OM-05-carrossel-e-stills.md) | 6–10 slides | Topo / Meio | Baixo |
-| F09 | Prova Social Animada | OM-01 ou OM-02 | 15–30 s | Meio / Fundo | Médio |
+| F09 | Prova Social Animada | OM-01 ou OM-02 | 30–50 s, média ~40 s (D-026) | Meio / Fundo | Médio |
 | F10 | Stories de Conversão | OM-05 + OM-02 | 3–5 stories | Fundo | Baixo |
 | F11 | Trend Remix | OM-01 ou OM-02 | Conforme a trend | Topo | Variável |
 
@@ -30,7 +32,7 @@
 ### F01 · Talking-Head Orbital
 - **O que é:** alguém da OpenMind falando para a câmera, com **palavra gigante atrás da cabeça**, **objetos 3D orbitando** (passam atrás e na frente da pessoa) e **b-roll 3D** intercalado. É a cara da marca.
 - **Prompt:** OM-01 (base [P4](../06-fabrica-de-prompts/base/P4-talking-head-premium-9x16.md) + [P5](../06-fabrica-de-prompts/base/P5-reel-world-class-9x16.md)).
-- **Duração:** 15–30 s · shots de ~2,4–2,6 s (P5) ou 2–3 s (P4).
+- **Duração:** 30–50 s, média ~40 s (D-026) · shots de ~2,4–2,6 s (P5) ou 2–3 s (P4).
 - **Beats (P5):** 1 gancho falando (número/palavra gigante atrás da cabeça) → 2 3D completo (objeto-herói + título) → 3 falando + objetos no anel orbital + chip que ganha check → 4 3D físico (cair/empilhar/construir, palavra atravessada pelo objeto) → 5 punch-in ~1,9× com texto de 2 linhas atrás do ombro → 6 CTA 3D (objeto sobe pelos anéis, título slam, botão **Seguir → Seguindo ✓**).
 - **Objetivo / funil:** autoridade + alcance; humaniza a marca.
 - **Métricas-chave:** skip rate, % assistido, envios por alcance, seguidores por alcance.
@@ -41,7 +43,7 @@
 ### F02 · Full 3D Explainer vertical
 - **O que é:** sem rosto. Objetos 3D heróis explicam um conceito ou uma feature, uma frase por cena. É a versão 9:16 dos filmes de [P2](../06-fabrica-de-prompts/base/P2-promo-motion-graphics.md) e [P3](../06-fabrica-de-prompts/base/P3-saas-launch-preencher.md).
 - **Prompt:** OM-02.
-- **Duração:** 12–25 s [VALIDAR].
+- **Duração:** 30–50 s, média ~40 s (D-026).
 - **Beats:** gancho visual (objeto entra com slam + shockwave + palavra gigante) → promessa → 3 cenas de ideia/feature (objeto com física + 1 interação que **prova** a ideia — P3) → payoff → end card com CTA e [Assinatura OpenMind](../03-motion-system/06-assinatura-openmind.md).
 - **Objetivo / funil:** desejo pelo conceito ou produto; topo/meio.
 - **Métricas-chave:** skip rate, tempo médio assistido, envios e saves por alcance.
@@ -52,7 +54,7 @@
 ### F03 · Série Numerada ("Regra 01", "Hábito 02")
 - **O que é:** cada episódio entrega 1 item de uma lista numerada, com kicker + palavra gigante — exatamente a gramática das referências ("HABIT 01", "HABIT 02", "rule one"). Cria motivo para seguir.
 - **Prompt:** OM-01 ou OM-02 + campo "série/episódio" no roteiro.
-- **Duração:** 10–20 s por episódio [VALIDAR].
+- **Duração:** 30–50 s, média ~40 s (D-026) por episódio.
 - **Beats:** kicker ("HÁBITO 01" em label espaçado om.glow, ou "regra um" em serif itálico) + palavra gigante → 2–3 shots de explicação → CTA "Segue pra parte 2".
 - **Objetivo / funil:** seguidores + recorrência; topo.
 - **Métricas-chave:** seguidores por alcance, saves, visitas ao perfil vindas do episódio.
@@ -63,7 +65,7 @@
 ### F04 · Número-Gancho
 - **O que é:** abre com um número grande rolando no **odômetro** (dígitos giram com motion blur e assentam — P5); o resto do vídeo explica o número.
 - **Prompt:** OM-01 (shot 1) ou OM-02.
-- **Duração:** 8–20 s.
+- **Duração:** 30–50 s, média ~40 s (D-026).
 - **Beats:** número rola e assenta em 0,2–0,6 s + kicker do que ele significa → contexto → 2 batidas → payoff → CTA.
 - **Objetivo / funil:** curiosidade; topo.
 - **Métricas-chave:** skip rate, % assistido, envios por alcance.
@@ -74,7 +76,7 @@
 ### F05 · Mito × Verdade / Antes × Depois
 - **O que é:** a crença comum aparece em palavra gigante e "quebra" (slam, rachadura de vidro); a verdade acende em om.glow. Variante Antes × Depois: estado bagunçado → organizado com física (cards que se reordenam sozinhos — P2, cena 3).
 - **Prompt:** OM-02 (ou OM-01 usando o shot de b-roll 3D).
-- **Duração:** 10–20 s.
+- **Duração:** 30–50 s, média ~40 s (D-026).
 - **Beats:** mito → quebra → verdade → razão/prova → CTA.
 - **Objetivo / funil:** envios (contraintuitivo) + autoridade; topo/meio.
 - **Métricas-chave:** envios por alcance, comentários por alcance.
@@ -85,7 +87,7 @@
 ### F06 · Demo de Produto com Toque Simulado
 - **O que é:** celular 3D (moldura de titânio, vidro curvo) com a tela do produto + **toque simulado**: círculo translúcido aparece, aperta (squish), emite um anel de ripple e a UI reage — botão muda de estado, toggle vira, card desliza, widget abre como app (fonte: [P1](../06-fabrica-de-prompts/base/P1-launch-film-1m.md)).
 - **Prompt:** OM-03 (cenas de feature) ou OM-02.
-- **Duração:** 12–25 s.
+- **Duração:** 30–50 s, média ~40 s (D-026).
 - **Beats:** dor em 1 frase → toque 1 resolve → toque 2 aprofunda → resultado (contador sobe) → CTA.
 - **Objetivo / funil:** desejo + ação; meio/fundo.
 - **Métricas-chave:** cliques no link, comentários com palavra-chave, DMs.
@@ -96,7 +98,7 @@
 ### F07 · Launch Film
 - **O que é:** o filme de lançamento "padrão $1M" em 16:9 — peça-âncora para site, página de vendas e anúncios — com cortes 9:16 e 4:5 para o Instagram.
 - **Prompt:** OM-03 (base P1 + P3).
-- **Duração:** ~30 s (P1) a ~43 s (P3) em 16:9; corte vertical de 15–30 s [VALIDAR].
+- **Duração:** ~30 s (P1) a ~43 s (P3) em 16:9; corte vertical de ~40 s (D-026).
 - **Beats (P3):** Despertar → Hero → Feature 1 → Feature 2 → Feature 3 → Outro.
 - **Objetivo / funil:** lançamento; fundo.
 - **Métricas-chave:** views no período, cliques, vendas atribuídas.
@@ -118,7 +120,7 @@
 ### F09 · Prova Social Animada
 - **O que é:** depoimento ou resultado **real e autorizado**, com odômetro do resultado, chips de prova e o cliente em talking-head (se houver vídeo).
 - **Prompt:** OM-01 (depoimento em vídeo) ou OM-02 (só dados/texto).
-- **Duração:** 15–30 s.
+- **Duração:** 30–50 s, média ~40 s (D-026).
 - **Beats:** resultado em número → quem é → como era antes → o que mudou → CTA.
 - **Objetivo / funil:** confiança; meio/fundo.
 - **Métricas-chave:** visitas ao perfil, DMs, cliques, vendas.

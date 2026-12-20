@@ -3,7 +3,7 @@
 > **Módulo:** 04 · Motor Viral · **Status:** 🔵 Base pronta
 > **Para que serve:** anatomia, regras, fórmulas em PT-BR e o banco testado de ganchos da OpenMind — os primeiros 3 segundos que decidem tudo.
 > **Depende de:** [Avatar & Público](../01-fundacao/02-avatar-e-publico.md), [Posicionamento & Voz](../01-fundacao/03-posicionamento-e-voz.md), [Texto Cinético & Legendas](../03-motion-system/02-texto-cinetico-e-legendas.md) · **Alimenta:** [Template de Roteiro](../05-roteiro-e-copy/01-template-de-roteiro.md), [Swipe File](../05-roteiro-e-copy/03-swipe-file.md), [Testes & Hall da Fama](../11-laboratorio/03-testes-e-hall-da-fama.md)
-> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-19
+> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-20
 
 > 🎨 **Ganchos extraídos dos 16 vídeos de referência (FONTE-004):** veja as [Dicas de Viralização](../14-estilo-mestre/06-dicas-de-viralizacao.md) do Estilo Mestre, com os 10 ganchos do V01, o empilhamento de ganchos do V15 e as aberturas dos outros dossiês, cada um com a fórmula por trás.
 
@@ -59,13 +59,30 @@ Fórmulas são moldes: troque os colchetes pelo tema. Os tratamentos estão deta
 | ID | Texto em tela | Fala | 1º frame | Categoria | Pilar | Usado em | Skip rate | % assistido | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | *Exemplo* | *1 HORA* | *"Esses 3 hábitos me devolveram 1 hora por dia."* | *Odômetro 00→60 MIN atrás da cabeça* | *1 Número* | *Mente Aberta* | *—* | *—* | *—* | *💡* |
-| G-001 | [PREENCHER] | | | | | | | | |
-| G-002 | [PREENCHER] | | | | | | | | |
-| G-003 | [PREENCHER] | | | | | | | | |
-| G-004 | [PREENCHER] | | | | | | | | |
-| G-005 | [PREENCHER] | | | | | | | | |
+| G-001 | ISSO NÃO ESCALA. | "Copiar, colar, repetir… isso não escala." | Teclas Ctrl, C e V batendo sozinhas, cada vez mais rápido, até travar | 2 Alerta / erro | 📣 Manifesto | — | — | — | 💡 |
+| G-002 | VOCÊ É O GARGALO | "Se tudo passa por você, a sua empresa não cresce. Ela trava." | As tarefas descem por um funil e entopem num único ponto | 3 Contraintuitivo | 📣 Manifesto | — | — | — | 💡 |
+| G-003 | E SE UM AGENTE CUIDASSE DE TUDO? | "E se um agente cuidasse de tudo isso por você?" (frase do dono) | O Orbe pousa sobre as teclas e elas param | 5 Curiosidade | 🔥 Ignição | — | — | — | 💡 |
+| G-004 | QUANTO VALE O SEU TEMPO? | "Quanto custa, por mês, o tempo que você gasta no que um agente faria?" | Relógio girando rápido, sem número inventado | 2 Alerta / erro | 🔥 Ignição | — | — | — | 💡 |
+| G-005 | QUANTO VOCÊ CRESCERIA? | "Se o operacional rodasse sozinho, quanto a sua empresa cresceria?" | Uma linha que sobe no instante em que as teclas param (sem número) | 5 Curiosidade | 🔥 Ignição | — | — | — | 💡 |
 
 Status: 💡 ideia · 🧪 em teste · 🏆 vencedor · ❌ descartado. *A linha de exemplo é ilustrativa — não é fala nem dado da OpenMind.*
+G-001 a G-005 são ideias da ÓRBITA a partir da direção do dono ([D-027](../00-comando/05-decisoes-e-changelog.md)): texto `[VALIDAR]` e **sem número** até haver dado real ([Avatar & Público](../01-fundacao/02-avatar-e-publico.md) §0.3).
+
+### 4.1 Estilo "isso não escala" (direção do dono, D-027)
+Quem assiste é o **empresário que quer resultado**: quer saber quanto aquilo vale a pena e quanto a empresa vai crescer ([Avatar & Público](../01-fundacao/02-avatar-e-publico.md) §0). A dor vira frase de dono para dono, curta e afirmativa. É o roteiro dor → virada → mecanismo → ganho → ação do [Método do Vídeo Viral](../14-estilo-mestre/15-metodo-do-video-viral.md), dito para ele, num vídeo de ~40 s ([D-026](../00-comando/05-decisoes-e-changelog.md)).
+
+| Batida | Função | Exemplo `[VALIDAR]` |
+|---|---|---|
+| Dor | a rotina manual dele na tela | "Copiar. Colar. Repetir." |
+| Veredito | a frase que ele já pensou sozinho | "Isso não escala." |
+| Custo | o preço de continuar igual | "Quanto vale o seu tempo?" (pergunta, até haver dado) |
+| Virada | a pergunta do dono | "E se um agente cuidasse de tudo?" |
+| Resultado | o que ele ganha, na língua dele: tempo, dinheiro, crescimento | [PREENCHER: resultado real de cliente da OpenMind] |
+| OpenMind + CTA | quem resolve e o próximo passo | logo oficial + [PREENCHER: CTA real] |
+
+- A palavra gigante continua com **1–2 palavras por batida** (ex.: "NÃO" / "ESCALA."); a frase inteira vai na fala ou na legenda.
+- Nada de jargão (LLM, API, prompt). O protagonista é o empresário e o resultado dele, não a IA.
+- Número de resultado só com dado real e fonte na ficha. Sem dado, a batida vira pergunta.
 
 ## 5. Como testar ganchos
 1. **Mesmo corpo, gancho diferente:** troque só o shot 1 (1º frame + texto em tela + fala).

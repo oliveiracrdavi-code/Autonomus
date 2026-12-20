@@ -58,7 +58,7 @@ Cada segundo precisa **comprar o próximo**. As regras-base vêm do prompt base:
 | Payoff | 21–26 s | Batida 3 + entrega da promessa |
 | CTA | 26–30 s | End card + loop |
 
-> **Regra de duração:** o vídeo dura o mínimo necessário para cumprir a promessa. Padrão de 15 s para F01/F02; só subir para 22–30 s quando os de 15 s já retêm bem [VALIDAR].
+> **Regra de duração (D-026, decisão do dono):** ~40 s em média ([RV-70](06-livro-de-regras-virais.md)). O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado ([D-027](../00-comando/05-decisoes-e-changelog.md)), nunca para encher: cada trecho entrega algo novo. A linha do tempo de 15 s do §2 continua valendo como **anatomia do gancho e das batidas**; um vídeo de 40 s encadeia mais batidas e re-ganchos (estrutura detalhada a definir depois do estudo dos vídeos novos do dono [VALIDAR]).
 
 ## 6. Ferramentas de retenção
 

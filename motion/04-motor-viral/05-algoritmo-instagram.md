@@ -23,7 +23,7 @@
 | Conteúdo **original** é favorecido; reposts e marca d'água de outros apps atrapalham | 2024–2025 | Sempre publicar o master limpo exportado pela ÓRBITA |
 | A regra de originalidade foi **estendida a fotos e carrosséis**: agregadores saem das recomendações. Borda, marca d'água, legenda ou crédito **não** tornam o post original; mudar a velocidade ou postar print é edição de "baixo esforço". A conta volta a ser elegível quando a maioria dos posts dos últimos 30 dias é original | abr/2026 | Referência entra só como técnica ([RV-09](06-livro-de-regras-virais.md)) |
 | **Limite de 5 hashtags** por post/Reel, somando legenda e comentários (rollout gradual) | dez/2025 | 3–5 hashtags de tema ([RV-71](06-livro-de-regras-virais.md)) |
-| Reels de **até 3 min** são elegíveis a recomendação para não seguidores | jan/2025 | Padrão 15–45 s; nunca acima de 180 s ([RV-70](06-livro-de-regras-virais.md)) |
+| Reels de **até 3 min** são elegíveis a recomendação para não seguidores | jan/2025 | Padrão ÓRBITA de ~40 s em média (D-026); nunca acima de 180 s ([RV-70](06-livro-de-regras-virais.md)) |
 | "Plays" virou **Views**, e as **repetições contam** | abr/2025 | Loop invisível vale views extras ([RV-32](06-livro-de-regras-virais.md)) |
 | Posts públicos de contas profissionais aparecem no **Google** (legenda e texto do post contam) | 10/07/2025 | Palavra-chave na fala, na tela e na legenda ([RV-72](06-livro-de-regras-virais.md)) |
 | Conteúdo de IA **fotorrealista** (imagem, vídeo, áudio) exige o rótulo de IA; estilo cartoon é isento. Sem rótulo, o post perde as recomendações | rótulo: 2024 · punição: dez/2026 | Preferir motion estilizado; rotular quando houver IA realista ([RV-76](06-livro-de-regras-virais.md)) |

@@ -198,6 +198,8 @@ Cada lição custou horas no kit. Elas são a diferença entre "bonito" e "parec
 > Peça **interna** de calibração, com **copy ilustrativa** `[VALIDAR]`. Ela não é anúncio e não promete nada.
 > Serve para provar que o motor e o método chegam ao nível das referências com conteúdo próprio da OpenMind.
 > Projeto: [`13-producoes/OM-R000-calibracao/`](../13-producoes/OM-R000-calibracao/ficha-de-producao.md).
+>
+> ⚠️ **Parecer do dono (2026-12-20, [D-025](../00-comando/05-decisoes-e-changelog.md)):** a ideia das teclas é criativa e o vídeo melhorou, mas ainda está ruim e tem vários pontos de atenção: **não é base**. Use este exemplo para aprender com os erros, não como molde. Também falta o que a direção nova pede: ~40 s, apresentar a OpenMind e mostrar ao empresário o resultado ([D-026 e D-027](../00-comando/05-decisoes-e-changelog.md)).
 
 ### 6.1 O roteiro (13 s · 390 quadros · 5 cenas)
 
