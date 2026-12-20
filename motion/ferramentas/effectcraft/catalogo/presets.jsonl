@@ -1,0 +1,76 @@
+{"id": "fadeIn", "nome": "Fade In", "categoria": "Transitions", "direcao": "in", "descricao": "The layer fades up from transparent over half a second.", "comando": "anim.applyBuiltinPreset"}
+{"id": "fadeOut", "nome": "Fade Out", "categoria": "Transitions", "direcao": "out", "descricao": "The layer fades down to transparent over half a second.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wipeInFromLeft", "nome": "Wipe In from Left", "categoria": "Transitions", "direcao": "in", "descricao": "A soft edge sweeps across from the left and reveals the layer.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wipeInFromRight", "nome": "Wipe In from Right", "categoria": "Transitions", "direcao": "in", "descricao": "A soft edge sweeps across from the right and reveals the layer.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wipeInFromTop", "nome": "Wipe In from Top", "categoria": "Transitions", "direcao": "in", "descricao": "The layer is revealed from the top edge downwards.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wipeInFromBottom", "nome": "Wipe In from Bottom", "categoria": "Transitions", "direcao": "in", "descricao": "The layer is revealed from the bottom edge upwards.", "comando": "anim.applyBuiltinPreset"}
+{"id": "diagonalSweepIn", "nome": "Diagonal Sweep In", "categoria": "Transitions", "direcao": "in", "descricao": "A wide, very soft edge sweeps in from the bottom-left corner.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wipeOutToRight", "nome": "Wipe Out to Right", "categoria": "Transitions", "direcao": "out", "descricao": "A soft edge travels left to right and takes the layer away.", "comando": "anim.applyBuiltinPreset"}
+{"id": "clockReveal", "nome": "Clock Reveal", "categoria": "Transitions", "direcao": "in", "descricao": "A clock hand sweeps once around the centre and reveals the layer.", "comando": "anim.applyBuiltinPreset"}
+{"id": "fanOpen", "nome": "Fan Open", "categoria": "Transitions", "direcao": "in", "descricao": "The layer opens like a fan, from the top down both sides.", "comando": "anim.applyBuiltinPreset"}
+{"id": "clockWipeOut", "nome": "Clock Wipe Out", "categoria": "Transitions", "direcao": "out", "descricao": "A clock hand sweeps once around the centre and removes the layer.", "comando": "anim.applyBuiltinPreset"}
+{"id": "blindsOpen", "nome": "Blinds Open", "categoria": "Transitions", "direcao": "in", "descricao": "Vertical slats widen until the layer is whole.", "comando": "anim.applyBuiltinPreset"}
+{"id": "slatsDown", "nome": "Slats Down", "categoria": "Transitions", "direcao": "in", "descricao": "Horizontal slats thicken until the layer is whole.", "comando": "anim.applyBuiltinPreset"}
+{"id": "blindsClose", "nome": "Blinds Close", "categoria": "Transitions", "direcao": "out", "descricao": "Vertical slats narrow until the layer is gone.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pixelDissolveIn", "nome": "Pixel Dissolve In", "categoria": "Transitions", "direcao": "in", "descricao": "Small hard-edged blocks pop in at random until the layer is whole.", "comando": "anim.applyBuiltinPreset"}
+{"id": "mosaicFadeIn", "nome": "Mosaic Fade In", "categoria": "Transitions", "direcao": "in", "descricao": "Large soft tiles fade in at random.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pixelDissolveOut", "nome": "Pixel Dissolve Out", "categoria": "Transitions", "direcao": "out", "descricao": "Small hard-edged blocks drop out at random until the layer is gone.", "comando": "anim.applyBuiltinPreset"}
+{"id": "cardFlipIn", "nome": "Card Flip In", "categoria": "Transitions", "direcao": "in", "descricao": "A grid of cards turns over, left to right, to show the layer.", "comando": "anim.applyBuiltinPreset"}
+{"id": "cardFlipOut", "nome": "Card Flip Out", "categoria": "Transitions", "direcao": "out", "descricao": "A grid of cards turns over, left to right, and the layer is gone.", "comando": "anim.applyBuiltinPreset"}
+{"id": "gridDoorsIn", "nome": "Grid Doors In", "categoria": "Transitions", "direcao": "in", "descricao": "Tiles open like small doors from the centre outwards.", "comando": "anim.applyBuiltinPreset"}
+{"id": "lensPopIn", "nome": "Lens Pop In", "categoria": "Transitions", "direcao": "in", "descricao": "The layer grows out of a circle that stretches the picture outwards.", "comando": "anim.applyBuiltinPreset"}
+{"id": "lineSweepIn", "nome": "Line Sweep In", "categoria": "Transitions", "direcao": "in", "descricao": "A stepped, slanted edge sweeps in from the lower left.", "comando": "anim.applyBuiltinPreset"}
+{"id": "jawsCloseIn", "nome": "Jaws Close In", "categoria": "Transitions", "direcao": "in", "descricao": "Toothed edges close in from the top and bottom until the layer is whole.", "comando": "anim.applyBuiltinPreset"}
+{"id": "softGradientDrift", "nome": "Soft Gradient Drift", "categoria": "Backgrounds", "direcao": null, "descricao": "Four soft colour corners slowly drift around the frame.", "comando": "anim.applyBuiltinPreset"}
+{"id": "auroraVeil", "nome": "Aurora Veil", "categoria": "Backgrounds", "direcao": null, "descricao": "Tall green curtains of light ripple slowly across a night sky.", "comando": "anim.applyBuiltinPreset"}
+{"id": "slowFog", "nome": "Slow Fog", "categoria": "Backgrounds", "direcao": null, "descricao": "Heavy grey-blue fog banks roll gently through the frame.", "comando": "anim.applyBuiltinPreset"}
+{"id": "cloudBank", "nome": "Cloud Bank", "categoria": "Backgrounds", "direcao": null, "descricao": "Soft cumulus clouds drift across a blue sky.", "comando": "anim.applyBuiltinPreset"}
+{"id": "darkSmoke", "nome": "Dark Smoke", "categoria": "Backgrounds", "direcao": null, "descricao": "Thick dark smoke rises slowly and curls as it goes.", "comando": "anim.applyBuiltinPreset"}
+{"id": "emberHaze", "nome": "Ember Haze", "categoria": "Backgrounds", "direcao": null, "descricao": "A warm glowing haze of embers, black to deep red to amber.", "comando": "anim.applyBuiltinPreset"}
+{"id": "magmaFlow", "nome": "Magma Flow", "categoria": "Backgrounds", "direcao": null, "descricao": "Fire-coloured plasma that slowly cycles through its palette.", "comando": "anim.applyBuiltinPreset"}
+{"id": "iceFlow", "nome": "Ice Flow", "categoria": "Backgrounds", "direcao": null, "descricao": "Cold blue and white veins drift through a frozen field.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pastelPlasma", "nome": "Pastel Plasma", "categoria": "Backgrounds", "direcao": null, "descricao": "Soft pastel plasma with colours that endlessly cycle.", "comando": "anim.applyBuiltinPreset"}
+{"id": "cellDrift", "nome": "Cell Drift", "categoria": "Backgrounds", "direcao": null, "descricao": "Bubble-like cells slowly swell and merge in teal tones.", "comando": "anim.applyBuiltinPreset"}
+{"id": "crystalFacets", "nome": "Crystal Facets", "categoria": "Backgrounds", "direcao": null, "descricao": "Sharp crystal facets shimmer in warm violet light.", "comando": "anim.applyBuiltinPreset"}
+{"id": "hexMosaic", "nome": "Hex Mosaic", "categoria": "Backgrounds", "direcao": null, "descricao": "A hexagon mosaic that glows as fog passes beneath it.", "comando": "anim.applyBuiltinPreset"}
+{"id": "mirroredSilk", "nome": "Mirrored Silk", "categoria": "Backgrounds", "direcao": null, "descricao": "Flowing silk ribbons mirrored down the centre.", "comando": "anim.applyBuiltinPreset"}
+{"id": "waterCaustics", "nome": "Water Caustics", "categoria": "Backgrounds", "direcao": null, "descricao": "Bright caustic filaments shimmer across a turquoise pool floor.", "comando": "anim.applyBuiltinPreset"}
+{"id": "blueprintGrid", "nome": "Blueprint Grid", "categoria": "Backgrounds", "direcao": null, "descricao": "A technical grid slides across a deep blue plate.", "comando": "anim.applyBuiltinPreset"}
+{"id": "checkerScroll", "nome": "Checker Scroll", "categoria": "Backgrounds", "direcao": null, "descricao": "A two-tone checkerboard scrolls diagonally.", "comando": "anim.applyBuiltinPreset"}
+{"id": "scrollingStripes", "nome": "Scrolling Stripes", "categoria": "Backgrounds", "direcao": null, "descricao": "Wide vertical stripes slide steadily sideways.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pulseRings", "nome": "Pulse Rings", "categoria": "Backgrounds", "direcao": null, "descricao": "Soft rings expand from the centre in a steady rhythm.", "comando": "anim.applyBuiltinPreset"}
+{"id": "bokehDrift", "nome": "Bokeh Drift", "categoria": "Backgrounds", "direcao": null, "descricao": "Out-of-focus lights float lazily over a dark violet backdrop.", "comando": "anim.applyBuiltinPreset"}
+{"id": "spotlightFloor", "nome": "Spotlight Floor", "categoria": "Backgrounds", "direcao": null, "descricao": "A soft pool of light on a dark floor that gently breathes.", "comando": "anim.applyBuiltinPreset"}
+{"id": "dawnSky", "nome": "Dawn Sky", "categoria": "Backgrounds", "direcao": null, "descricao": "A night sky warms into sunrise over six seconds.", "comando": "anim.applyBuiltinPreset"}
+{"id": "sweepingLight", "nome": "Sweeping Light", "categoria": "Backgrounds", "direcao": null, "descricao": "A band of light sweeps repeatedly across a dark slate backdrop.", "comando": "anim.applyBuiltinPreset"}
+{"id": "grainyWash", "nome": "Grainy Wash", "categoria": "Backgrounds", "direcao": null, "descricao": "A muted diagonal wash with live film grain.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wiggleSoft", "nome": "Soft Wiggle", "categoria": "Behaviors", "direcao": null, "descricao": "The layer wanders gently around its position.", "comando": "anim.applyBuiltinPreset"}
+{"id": "shake", "nome": "Shake", "categoria": "Behaviors", "direcao": null, "descricao": "A fast, tight shake of the layer's position.", "comando": "anim.applyBuiltinPreset"}
+{"id": "floatUpDown", "nome": "Float", "categoria": "Behaviors", "direcao": null, "descricao": "The layer bobs up and down like it floats on water.", "comando": "anim.applyBuiltinPreset"}
+{"id": "sway", "nome": "Sway", "categoria": "Behaviors", "direcao": null, "descricao": "The layer sways left and right.", "comando": "anim.applyBuiltinPreset"}
+{"id": "orbit", "nome": "Orbit", "categoria": "Behaviors", "direcao": null, "descricao": "The layer travels round a circle around its position.", "comando": "anim.applyBuiltinPreset"}
+{"id": "figureEight", "nome": "Figure Eight", "categoria": "Behaviors", "direcao": null, "descricao": "The layer traces a figure eight around its position.", "comando": "anim.applyBuiltinPreset"}
+{"id": "bouncingBall", "nome": "Bouncing Ball", "categoria": "Behaviors", "direcao": null, "descricao": "The layer bounces up from its position again and again.", "comando": "anim.applyBuiltinPreset"}
+{"id": "driftRight", "nome": "Drift Right", "categoria": "Behaviors", "direcao": null, "descricao": "The layer drifts steadily to the right.", "comando": "anim.applyBuiltinPreset"}
+{"id": "driftDiagonal", "nome": "Drift Diagonal", "categoria": "Behaviors", "direcao": null, "descricao": "The layer drifts slowly down and to the right.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pendulum", "nome": "Pendulum", "categoria": "Behaviors", "direcao": null, "descricao": "The layer swings like a pendulum.", "comando": "anim.applyBuiltinPreset"}
+{"id": "wobble", "nome": "Wobble", "categoria": "Behaviors", "direcao": null, "descricao": "The layer rotates with an irregular wobble.", "comando": "anim.applyBuiltinPreset"}
+{"id": "spinSlow", "nome": "Spin Slow", "categoria": "Behaviors", "direcao": null, "descricao": "The layer rotates once every ten seconds.", "comando": "anim.applyBuiltinPreset"}
+{"id": "spinFast", "nome": "Spin Fast", "categoria": "Behaviors", "direcao": null, "descricao": "The layer rotates twice a second.", "comando": "anim.applyBuiltinPreset"}
+{"id": "pulse", "nome": "Pulse", "categoria": "Behaviors", "direcao": null, "descricao": "The layer swells and shrinks smoothly.", "comando": "anim.applyBuiltinPreset"}
+{"id": "heartbeat", "nome": "Heartbeat", "categoria": "Behaviors", "direcao": null, "descricao": "Two quick beats, then a rest, repeating every second.", "comando": "anim.applyBuiltinPreset"}
+{"id": "breathe", "nome": "Breathe", "categoria": "Behaviors", "direcao": null, "descricao": "The layer slowly grows and settles back.", "comando": "anim.applyBuiltinPreset"}
+{"id": "rubberBand", "nome": "Rubber Band", "categoria": "Behaviors", "direcao": null, "descricao": "Width and height stretch against each other.", "comando": "anim.applyBuiltinPreset"}
+{"id": "jitterScale", "nome": "Jitter Scale", "categoria": "Behaviors", "direcao": null, "descricao": "The layer's size jitters randomly.", "comando": "anim.applyBuiltinPreset"}
+{"id": "blink", "nome": "Blink", "categoria": "Behaviors", "direcao": null, "descricao": "The layer switches on and off twice a second.", "comando": "anim.applyBuiltinPreset"}
+{"id": "strobe", "nome": "Strobe", "categoria": "Behaviors", "direcao": null, "descricao": "The layer flashes on for a few frames each beat.", "comando": "anim.applyBuiltinPreset"}
+{"id": "flicker", "nome": "Flicker", "categoria": "Behaviors", "direcao": null, "descricao": "The layer's opacity flickers like a failing lamp.", "comando": "anim.applyBuiltinPreset"}
+{"id": "fadePulse", "nome": "Fade Pulse", "categoria": "Behaviors", "direcao": null, "descricao": "Opacity breathes between full and a third.", "comando": "anim.applyBuiltinPreset"}
+{"id": "typewriter", "nome": "Typewriter", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Characters appear one at a time, hard-edged.", "comando": "layer.applyTextPreset"}
+{"id": "fadeUpCharacters", "nome": "Fade Up Characters", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Characters fade in while rising into place, left to right.", "comando": "layer.applyTextPreset"}
+{"id": "bounceInWords", "nome": "Bounce In Words", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Words scale up from nothing with an overshoot, one after another.", "comando": "layer.applyTextPreset"}
+{"id": "trackingIn", "nome": "Tracking In", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Widely spaced text tightens up while fading in.", "comando": "layer.applyTextPreset"}
+{"id": "scramble", "nome": "Scramble", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Letters cycle through random characters before settling, left to right.", "comando": "layer.applyTextPreset"}
+{"id": "blurIn", "nome": "Blur In", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Characters come into focus and fade in, left to right.", "comando": "layer.applyTextPreset"}
+{"id": "jitter", "nome": "Jitter", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Characters wobble randomly in position and rotation, continuously.", "comando": "layer.applyTextPreset"}
+{"id": "dropInLines", "nome": "Drop In Lines", "categoria": "Text (layer.applyTextPreset)", "direcao": null, "descricao": "Lines drop from above with a slight rotation, one after another.", "comando": "layer.applyTextPreset"}

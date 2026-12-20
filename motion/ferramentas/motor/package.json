@@ -1,0 +1,8 @@
+{
+  "name": "orbita-motor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ÓRBITA · OpenMind: motor de motion em código (Node + @napi-rs/canvas/Skia), porta do kit de engenharia reversa do dono (FONTE-008). Camadas, keyframes, motion blur, estilos de camada do After Effects (aefx), luz e grão.",
+  "scripts": { "render": "node render.js" },
+  "dependencies": { "@napi-rs/canvas": "^1.2.1" }
+}

@@ -1,0 +1,944 @@
+{
+  "versao": "1.0",
+  "atualizado_em": "2026-12-20",
+  "documento_legivel": "06-livro-de-regras-virais.md",
+  "como_ler": "Cada regra é uma lei de produção. Aplique na ordem das etapas (E0 → E7). Regras com eliminatoria=true reprovam o vídeo no Gate 3 se falharem. 'forca' diz de onde vem a certeza: plataforma (Instagram/Meta confirmou), referencia (observado nos 16 vídeos virais da FONTE-004, que venderam de verdade), mercado (estudos e blogs de terceiros) e hipotese (proposta da ÓRBITA, a validar com dados). Nunca invente número, caso ou depoimento: sem dado real, a regra manda demonstrar em vez de afirmar.",
+  "niveis_de_forca": {
+    "plataforma": "Dito ou documentado pelo Instagram/Meta (Mosseri, central de ajuda, blog oficial). Vale até a plataforma mudar: revisar todo mês.",
+    "referencia": "Observado e medido nos 16 vídeos de referência (FONTE-004), que viralizaram e converteram. Técnica comprovada na prática.",
+    "mercado": "Estudos e blogs de terceiros. Útil, mas tratar números como aproximados.",
+    "hipotese": "Proposta da ÓRBITA. [VALIDAR] com os dados da conta (11-laboratorio)."
+  },
+  "etapas": [
+    {"id": "E0", "nome": "Ideia e tema", "quando": "Antes de escrever o roteiro: no brief."},
+    {"id": "E1", "nome": "Gancho (0–3 s)", "quando": "Primeira coisa do roteiro e do storyboard."},
+    {"id": "E2", "nome": "Retenção (o corpo)", "quando": "Roteiro em beats, edição e animação."},
+    {"id": "E3", "nome": "Beleza e acabamento", "quando": "Style frames (Gate 2) e animação."},
+    {"id": "E4", "nome": "Envio, salvamento e seguir", "quando": "Roteiro e revisão final."},
+    {"id": "E5", "nome": "CTA e conversão", "quando": "Último beat do roteiro e legenda."},
+    {"id": "E6", "nome": "Publicação", "quando": "Exportação, capa, legenda e postagem."},
+    {"id": "E7", "nome": "Medição e iteração", "quando": "24 h, 72 h e 7 dias depois de publicar."}
+  ],
+  "regras": [
+    {
+      "id": "RV-01", "etapa": "E0", "titulo": "Uma tese por vídeo",
+      "regra": "Cada vídeo defende UMA tese que cabe numa frase de até 12 palavras. Cada cena serve a essa tese, e cada cena carrega uma ideia só.",
+      "por_que": "O espectador decide em segundos se a mensagem é para ele. Mensagem difusa vira deslize. O Instagram também classifica a conta por tópicos, e vídeo sem tese confunde essa classificação.",
+      "como_aplicar": [
+        "Escreva a tese no campo 'Tese' da ficha de produção ANTES do roteiro.",
+        "Corte toda frase que não prova, não ilustra ou não vende a tese.",
+        "Uma ideia por cena: se a cena tem duas ideias, vira duas cenas."
+      ],
+      "como_checar": "Uma pessoa que viu o vídeo uma vez consegue repetir a tese com as próprias palavras.",
+      "exemplo_openmind": "Tese no molde do V11: 'Responder em 10 minutos já é perder o cliente.' O dado da OpenMind que sustenta a tese entra como [PREENCHER: dado real].",
+      "erro_comum": "A IA enfia cinco ideias soltas num vídeo de 20 s, e nenhuma fica na memória.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V14", "tempo": "00:21–00:37", "nota": "1º C: clareza, a marca tem que ser entendida em segundos."},
+        {"tipo": "prompt", "ref": "P5", "nota": "'Keep it to one idea per shot.'"}
+      ],
+      "liga_com": ["../05-roteiro-e-copy/01-template-de-roteiro.md"]
+    },
+    {
+      "id": "RV-02", "etapa": "E0", "titulo": "O cliente é o herói; a OpenMind é o guia",
+      "regra": "O protagonista do vídeo é o cliente e a vida dele depois do problema resolvido. A OpenMind aparece como o guia ou a ferramenta que leva até lá.",
+      "por_que": "As pessoas se interessam pela própria história. Vídeo que fala da empresa vira catálogo e é deslizado.",
+      "como_aplicar": [
+        "O sujeito das frases é 'você' (o cliente), não 'nós'.",
+        "Mostre o resultado na rotina do cliente: agenda cheia, menos horas perdidas, venda fechada.",
+        "A OpenMind entra no meio ou no fim como o 'como'."
+      ],
+      "como_checar": "No roteiro, 'você/seu/sua' aparece pelo menos 2× mais que 'nós/a OpenMind/eu'.",
+      "exemplo_openmind": "'Você cuida do seu negócio. A gente cuida de [PREENCHER: o que a OpenMind faz].' Mesma estrutura do fechamento do V09.",
+      "erro_comum": "A IA começa com 'A OpenMind é uma empresa inovadora que…'.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:25–00:36", "nota": "Donald Miller: o cliente é o protagonista; você é o guia."},
+        {"tipo": "video", "ref": "V09", "tempo": "00:24–00:29", "nota": "'Você cuida do sorriso dos pacientes. A gente cuida de lotar a sua agenda.'"}
+      ],
+      "liga_com": ["../01-fundacao/03-posicionamento-e-voz.md"]
+    },
+    {
+      "id": "RV-03", "etapa": "E0", "titulo": "Venda a ideia por trás do produto",
+      "regra": "Abra pela transformação, pela identidade ou pela história. Funcionalidade só entra como prova, nunca como abertura.",
+      "por_que": "As marcas que dominam vendem a ideia por trás do produto. Lista de funções não gera envio nem desejo.",
+      "como_aplicar": [
+        "Pergunte: que identidade o cliente ganha ('a empresa que responde na hora', 'o dono que tirou férias')?",
+        "Use a funcionalidade como cena de prova no meio do vídeo."
+      ],
+      "como_checar": "Nenhuma cena da primeira metade do vídeo é uma lista de funcionalidades.",
+      "exemplo_openmind": "Em vez de 'nossa IA tem 12 integrações', mostre 'o dono que dormiu e acordou com [PREENCHER: resultado real]'.",
+      "erro_comum": "A IA abre com 'Conheça os 5 recursos incríveis…'.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V14", "tempo": "00:37–00:51", "nota": "A Nike não posta catálogo: posta história de atleta, superação e identidade."}],
+      "liga_com": ["01-pilares-e-mix.md"]
+    },
+    {
+      "id": "RV-04", "etapa": "E0", "titulo": "Regra dos 3 C em todo vídeo",
+      "regra": "Todo vídeo tem Clareza (tese entendida em até 3 s), Conteúdo (valor ou história que prende) e Conversão (um próximo passo).",
+      "por_que": "Sem clareza a pessoa desliza. Sem conteúdo não há motivo para ficar. Sem conversão a marca 'só diverte e não vende nada'.",
+      "como_aplicar": [
+        "No roteiro, marque [C1] na linha da tese, [C2] no bloco de valor ou história e [C3] no CTA.",
+        "Se faltar uma marca, o roteiro volta."
+      ],
+      "como_checar": "As 3 marcas estão presentes no roteiro aprovado no Gate 1.",
+      "exemplo_openmind": "[C1] 'Responder rápido vende mais.' [C2] demonstração da resposta automática em 3 s. [C3] 'Fale com a OpenMind: [PREENCHER: canal]'.",
+      "erro_comum": "Vídeo bonito sem CTA, ou CTA sem conteúdo antes.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [{"tipo": "video", "ref": "V14", "tempo": "00:14–01:13", "nota": "Regra dos 3 C: clareza, conteúdo, conversão; as marcas que dominam usam os três."}],
+      "liga_com": ["../05-roteiro-e-copy/01-template-de-roteiro.md"]
+    },
+    {
+      "id": "RV-05", "etapa": "E0", "titulo": "Comece pelo porquê (pilar Manifesto)",
+      "regra": "De tempos em tempos, o vídeo é sobre POR QUE a OpenMind existe, não sobre o que ela faz.",
+      "por_que": "'As pessoas não compram o que você faz, compram por que você faz.' O porquê cria identificação e envio.",
+      "como_aplicar": [
+        "Pelo menos 1 a cada 6–8 vídeos no pilar Manifesto.",
+        "O porquê vem do dono, nunca inventado pela IA."
+      ],
+      "como_checar": "O calendário do mês tem pelo menos 1 vídeo de porquê.",
+      "exemplo_openmind": "[PREENCHER: por que a OpenMind foi criada, nas palavras do fundador]",
+      "erro_comum": "A IA inventa uma história de origem emocionante que nunca aconteceu.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V16", "tempo": "00:35–00:43", "nota": "Simon Sinek: comece pelo porquê; 'Por que você abriu o seu negócio? Isso também é conteúdo.'"}],
+      "liga_com": ["01-pilares-e-mix.md"]
+    },
+    {
+      "id": "RV-06", "etapa": "E0", "titulo": "Fale de pessoas, com um personagem concreto",
+      "regra": "Todo roteiro tem uma pessoa ou situação concreta do público (profissão, cidade, momento do dia), não uma abstração.",
+      "por_que": "Os vídeos que viralizam 'não falam de algoritmo nem de horário de postar: falam de pessoas'. Personagem concreto gera o 'isso sou eu'.",
+      "como_aplicar": [
+        "Nos primeiros 10 s, nomeie quem sofre o problema: 'você, que é dentista…', 'empresário de [cidade] e região…'.",
+        "Varie o personagem entre vídeos (nicho, porte, momento)."
+      ],
+      "como_checar": "Há um personagem ou situação concreta nos primeiros 10 s.",
+      "exemplo_openmind": "'Você, que tem uma clínica e recebe 80 mensagens por dia…' (só se o público-alvo da OpenMind incluir esse nicho: [PREENCHER: nichos reais]).",
+      "erro_comum": "'Empresas de todos os tamanhos podem se beneficiar…'.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:43–00:51", "nota": "'Nenhum deles fala de algoritmo… Todos falam de pessoas.'"},
+        {"tipo": "video", "ref": "V09", "tempo": "00:00–00:11", "nota": "O dentista que recebe mensagens e perde pacientes."},
+        {"tipo": "video", "ref": "V10", "tempo": "00:00–00:06", "nota": "'Você, empresário de Pitanga e região…'"}
+      ],
+      "liga_com": ["../01-fundacao/02-avatar-e-publico.md"]
+    },
+    {
+      "id": "RV-07", "etapa": "E0", "titulo": "Pense no ENVIO antes de escrever",
+      "regra": "Antes do roteiro, responda: quem manda este vídeo para quem, e por quê?",
+      "por_que": "Envios por alcance estão entre os 3 sinais que mais pesam nos Reels e pesam mais para alcançar quem não segue a conta.",
+      "como_aplicar": [
+        "Campo 'Motivo de envio' no brief: utilidade ('manda pro sócio'), identificação ('isso é você'), humor ou tese polêmica.",
+        "Se a resposta for 'ninguém mandaria', reescreva a ideia."
+      ],
+      "como_checar": "O campo 'Motivo de envio' está preenchido com um destinatário concreto.",
+      "exemplo_openmind": "'O dono manda para a secretária: \"é isso que acontece com a gente\".'",
+      "erro_comum": "Vídeo genérico que ninguém tem motivo para repassar.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://buffer.com/resources//instagram-algorithms/", "nota": "Watch time, likes/reach e sends/reach são os sinais de maior peso; envios pesam mais para não seguidores."},
+        {"tipo": "web", "url": "https://t3n.de/news/instagram-chef-mosseri-warum-viele-reels-views-kein-zeichen-fuer-erfolg-sind-1744320/", "nota": "Mosseri, fev/2025."}
+      ],
+      "liga_com": ["05-algoritmo-instagram.md", "../09-distribuicao/02-playbook-de-publicacao.md"]
+    },
+    {
+      "id": "RV-08", "etapa": "E0", "titulo": "Poucos temas, sempre os mesmos",
+      "regra": "Todo vídeo pertence a um dos pilares da conta. Nada de tema solto fora dos pilares.",
+      "por_que": "O usuário agora vê e edita os tópicos do próprio algoritmo ('Your Algorithm'). Conta coerente é recomendada para quem pediu aquele tema.",
+      "como_aplicar": ["Marque o pilar na ficha.", "Se o tema não cabe em nenhum pilar, ele não entra no calendário."],
+      "como_checar": "O pilar está marcado na ficha de produção.",
+      "exemplo_openmind": "Pilares em [Pilares & Mix](01-pilares-e-mix.md).",
+      "erro_comum": "Seguir uma trend que não tem nada a ver com a OpenMind.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://about.instagram.com/blog/announcements/reels-algorithm-control", "nota": "'Your Algorithm': lançado em 10/12/2025 e global em inglês (Feed, Reels, Explore) desde 10/06/2026."}],
+      "liga_com": ["01-pilares-e-mix.md"]
+    },
+    {
+      "id": "RV-09", "etapa": "E0", "titulo": "Originalidade de verdade",
+      "regra": "Só conteúdo próprio. Referência entra como TÉCNICA, nunca como recorte. Nada de repost, marca d'água ou trecho de vídeo alheio.",
+      "por_que": "O Instagram tira das recomendações quem reposta ou faz edição de baixo esforço. Borda, marca d'água, legenda ou crédito não tornam algo original, nem mudar a velocidade ou postar print. A conta volta a ser elegível quando a maioria dos posts dos últimos 30 dias é original.",
+      "como_aplicar": [
+        "Liste todos os assets na ficha com a origem de cada um (próprio, licenciado, gerado).",
+        "Nada de clipes dos vídeos de referência, nem como 'exemplo'."
+      ],
+      "como_checar": "Todos os assets da ficha têm origem própria ou licença.",
+      "exemplo_openmind": "Recriar a mecânica de cor do V02 com tela, cartões e cores próprios da OpenMind.",
+      "erro_comum": "Usar o meme ou o trecho viral original 'porque todo mundo usa'.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"},
+        {"tipo": "web", "url": "https://techcrunch.com/2026/04/30/instagram-restricts-reach-of-content-aggregators-in-new-crackdown/", "nota": "Abr/2026: a regra foi estendida a fotos e carrosséis."},
+        {"tipo": "web", "url": "https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/"}
+      ],
+      "liga_com": ["05-algoritmo-instagram.md"]
+    },
+    {
+      "id": "RV-10", "etapa": "E1", "titulo": "Comece pelo mais impactante, nunca por 'oi, eu sou…'",
+      "regra": "A primeira frase e o primeiro frame entregam o mais forte do vídeo: tese, consequência, número ou imagem. Zero saudação, zero apresentação, zero logo no começo.",
+      "por_que": "'O seu cliente decide em um segundo se fica ou não.' O Instagram mede o deslize nos primeiros segundos (skip rate).",
+      "como_aplicar": [
+        "Frase 1 = a frase mais forte do roteiro. Se ela está no meio, traga para o começo.",
+        "Frame 0,0 s já mostra a palavra, o objeto ou o rosto com gesto.",
+        "A logo só aparece no end card."
+      ],
+      "como_checar": "O frame de 0,0 s não é vazio nem logo, e não há saudação ou apresentação nos primeiros 3 s.",
+      "exemplo_openmind": "Abrir com 'Seu cliente já foi para o concorrente.' em vez de 'Olá, aqui é a OpenMind'.",
+      "erro_comum": "Fade-in de 1 s do preto, logo animada e depois o assunto.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:03–00:15", "nota": "MrBeast: 'os primeiros segundos decidem tudo… comece pelo mais impactante. Não com um oi, eu sou a Maria.'"},
+        {"tipo": "web", "url": "https://metricool.com/instagram-reel-analytics/", "nota": "Skip rate e gráfico de retenção."}
+      ],
+      "liga_com": ["03-banco-de-ganchos.md", "04-arquitetura-de-retencao.md"]
+    },
+    {
+      "id": "RV-11", "etapa": "E1", "titulo": "Entendido em 3 s, aterrissado em 1 s",
+      "regra": "A palavra-chave do gancho está legível até 0,6 s. A fala do gancho termina em até 3 s, ou seja, no máximo ~12 palavras.",
+      "por_que": "'Se a tua mensagem não é entendida nos primeiros 3 segundos, a pessoa vai continuar rolando a tela.'",
+      "como_aplicar": [
+        "Gancho falado com ≤ 12 palavras (a 4 palavras/s).",
+        "A palavra-chave entra animada e assenta até 0,6 s, em tamanho legível no celular (altura de letra ≥ 6% da altura do quadro).",
+        "Se não cabe em 3 s, corte palavras, não acelere a fala."
+      ],
+      "como_checar": "No contact sheet de 0–3 s a palavra-chave já se lê no frame de 0,5 s; a fala do gancho, cronometrada, dura ≤ 3 s.",
+      "exemplo_openmind": "'10 minutos sem resposta = cliente perdido.' (7 palavras)",
+      "erro_comum": "Gancho de 25 palavras com a ideia no fim.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V14", "tempo": "00:32–00:37", "nota": "Mensagem entendida nos 3 primeiros segundos."},
+        {"tipo": "web", "url": "https://metricool.com/instagram-reel-analytics/", "nota": "O skip rate mede quem desliza nos primeiros 3 segundos."}
+      ],
+      "liga_com": ["03-banco-de-ganchos.md", "../03-motion-system/02-texto-cinetico-e-legendas.md"]
+    },
+    {
+      "id": "RV-12", "etapa": "E1", "titulo": "Empilhe camadas no gancho (método V15)",
+      "regra": "Construa o gancho em camadas: (1) tema ou pergunta, (2) superlativo, (3) resultado ou negação, (4) número, (5) prova, (6) urgência. O gancho final usa pelo menos 3 camadas e cabe em 3 s.",
+      "por_que": "O V15 mostra a mesma frase ganhando força a cada camada, e o contador de views sobe de 100 para 10,2 mi à medida que as camadas entram. Cada camada responde a um 'e daí?' do espectador.",
+      "como_aplicar": [
+        "Escreva as 6 versões, uma por camada: 'Como responder clientes?' → 'A melhor forma de responder clientes' → '…sem perder nenhum' → 'As 3 formas…' → 'Testei [PREENCHER] formas…' → '…e você aplica hoje'.",
+        "Escolha a versão com ≥ 3 camadas que caiba em 3 s.",
+        "Prova (camada 5) só com dado real; sem dado, use outra camada."
+      ],
+      "como_checar": "O gancho final tem ≥ 3 camadas e nenhuma prova inventada.",
+      "exemplo_openmind": "'As 3 respostas automáticas que nenhum cliente percebe que são de IA.' (número + resultado + curiosidade)",
+      "erro_comum": "Gancho de uma camada só ('Dicas de atendimento').",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V15", "tempo": "00:00–00:20", "nota": "'Como criar um bom gancho?' → 'a melhor forma' → 'que ninguém pula' → 'as 3 melhores formas' → 'eu testei 30 ganchos… impossível de pular'; o contador vai de 100 a 10,2 mi."}],
+      "liga_com": ["03-banco-de-ganchos.md", "../14-estilo-mestre/06-dicas-de-viralizacao.md"]
+    },
+    {
+      "id": "RV-13", "etapa": "E1", "titulo": "As 10 aberturas que sempre funcionam (V01)",
+      "regra": "Use uma das 10 aberturas do V01 como primeira frase e complete com o tema em até 3 s. A mesma abertura não pode repetir em 2 vídeos seguidos.",
+      "por_que": "São interruptores de padrão testados: criam curiosidade, urgência ou identificação antes do assunto.",
+      "como_aplicar": [
+        "As 10 aberturas: 1 'Ninguém comenta isso' · 2 'Eu queria ter sabido disso antes' · 3 'Pare por um segundo' · 4 'Já reparou nesse padrão?' · 5 'Eis a verdade' · 6 'Deixa eu te poupar horas' · 7 'Isso pode te surpreender' · 8 'Você precisa disso agora' · 9 'Você pode não concordar com isso' · 10 'Acabei de descobrir isso'.",
+        "Abertura + tema: 'Ninguém comenta isso sobre atender no WhatsApp: …'.",
+        "Registre a abertura usada no registro de variação."
+      ],
+      "como_checar": "A abertura é diferente das usadas nos 2 últimos vídeos (registro de variação).",
+      "exemplo_openmind": "'Deixa eu te poupar horas: estas 3 mensagens o seu time não precisa mais digitar.'",
+      "erro_comum": "Usar sempre a mesma abertura até ela virar ruído.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V01", "tempo": "00:00–00:19", "nota": "Lista na tela sob o título fixo '10 ganchos que sempre funcionam'; termina em 'ME SEGUIR'."}],
+      "liga_com": ["03-banco-de-ganchos.md"]
+    },
+    {
+      "id": "RV-14", "etapa": "E1", "titulo": "Gancho condicional espelhado (V13)",
+      "regra": "'Se você fizer A → resultado ruim. Se fizer B → resultado bom.' As duas condições em até 10 s; a explicação vem logo depois.",
+      "por_que": "O espelho cria contraste imediato e uma pergunta ('por quê?') que só o vídeo responde.",
+      "como_aplicar": [
+        "Escreva A e B com as mesmas palavras, trocando só o ponto-chave (depois/antes, demora/rapidez).",
+        "Na tela: duas linhas espelhadas, a ruim e a boa, com cores de contraste e a palavra que muda destacada."
+      ],
+      "como_checar": "As duas condições aparecem em ≤ 10 s, com a palavra que muda destacada.",
+      "exemplo_openmind": "'Se você responde em 10 minutos, o cliente esfria. Se responde em 10 segundos, ele compra.' (números só se forem reais ou ilustrativos e marcados como exemplo)",
+      "erro_comum": "Explicar o conceito antes de mostrar o contraste.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V13", "tempo": "00:00–00:09", "nota": "'Se você falar o preço depois… vai pedir desconto. Se falar antes… não vai pedir.'"}],
+      "liga_com": ["03-banco-de-ganchos.md"]
+    },
+    {
+      "id": "RV-15", "etapa": "E1", "titulo": "Dor concreta + consequência imediata + nicho nomeado",
+      "regra": "Pergunta sobre um erro cotidiano e específico do público (tempo, canal, situação) + a consequência concreta, em até 6 s. Quando possível, nomeie o nicho.",
+      "por_que": "A pessoa se reconhece no erro ('isso acontece comigo') e a consequência cria urgência.",
+      "como_aplicar": [
+        "Erro com número ou detalhe: '10 minutos para responder no WhatsApp'.",
+        "Consequência na frase seguinte: 'o cliente já foi falar com o concorrente'.",
+        "O visual mostra a cena: UI de chat, relógio correndo, notificação sem resposta."
+      ],
+      "como_checar": "O erro é específico (tem número, canal ou situação) e a consequência é concreta.",
+      "exemplo_openmind": "'Sabe quantos clientes desistem enquanto esperam sua resposta?' + a UI mostra a conversa 'visualizada' sem resposta. Número real = [PREENCHER].",
+      "erro_comum": "'Você quer melhorar seu atendimento?' (genérico, sem dor).",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V11", "tempo": "00:00–00:07", "nota": "'Sabe o que acontece quando você demora 10 minutos para responder no WhatsApp? O cliente já foi falar com o concorrente.'"},
+        {"tipo": "video", "ref": "V09", "tempo": "00:00–00:11", "nota": "Dentista: mensagens que só pedem preço e somem, secretária perdendo horas, agenda vazia."}
+      ],
+      "liga_com": ["03-banco-de-ganchos.md"]
+    },
+    {
+      "id": "RV-16", "etapa": "E1", "titulo": "Número + promessa + recorte de tempo",
+      "regra": "Quando o vídeo é lista ou aula, o título traz número + promessa e, se couber, um recorte de tempo ('em 30 segundos'). O número prometido é entregue inteiro.",
+      "por_que": "Número dá tamanho à promessa e cria contagem mental; o tempo curto reduz o custo de ficar.",
+      "como_aplicar": ["'3 erros que…', '4 ideias que…', 'Regra de… em 30 segundos'.", "Mostre o contador ou a numeração (1/3, 2/3, 3/3)."],
+      "como_checar": "Contar os itens entregues = o número prometido; duração ≤ o tempo prometido.",
+      "exemplo_openmind": "'3 automações que pagam a conta em 30 dias' (só se for verdade: [PREENCHER])",
+      "erro_comum": "Prometer 5 e entregar 3, ou prometer 30 s e durar 50.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V12", "tempo": "00:00–00:03", "nota": "'Regrinha… de design em 30 segundos, bora?' com contagem regressiva."},
+        {"tipo": "video", "ref": "V01", "tempo": "00:00", "nota": "'10 ganchos que sempre funcionam'."},
+        {"tipo": "video", "ref": "V16", "tempo": "00:00–00:03", "nota": "'Quatro ideias que eu trouxe dos Estados Unidos… Parte 2'."}
+      ],
+      "liga_com": ["02-biblioteca-de-formatos.md"]
+    },
+    {
+      "id": "RV-17", "etapa": "E1", "titulo": "Gancho visual: nunca um quadro vazio",
+      "regra": "No frame 0, uma palavra ou número grande, o objeto herói ou o rosto com gesto. Tudo fora das zonas da interface do Instagram.",
+      "por_que": "No feed, o primeiro frame é a 'capa em movimento': quadro vazio ou escuro = deslize.",
+      "como_aplicar": [
+        "Palavra ou número ocupando ≥ 25% da largura útil, ou objeto herói ≥ 30% da área.",
+        "Nada essencial no topo (~250–270 px), na base (~420 px) nem na direita (~140 px) em 1080×1920."
+      ],
+      "como_checar": "Exporte o frame 0 e veja em tamanho de celular, com o overlay de zonas seguras.",
+      "exemplo_openmind": "'10 MIN' gigante com o ponteiro de um relógio correndo atrás das letras.",
+      "erro_comum": "Começar com fundo gradiente vazio e o texto entrando aos 0,8 s.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "prompt", "ref": "P5", "nota": "Palavra/número gigante atrás da cabeça; 'nothing waits on an empty frame'."},
+        {"tipo": "web", "url": "https://www.hopperhq.com/blog/instagram-reel-size/", "nota": "Zonas seguras derivadas da Meta."}
+      ],
+      "liga_com": ["../07-producao/02-specs-instagram-e-render.md"]
+    },
+    {
+      "id": "RV-18", "etapa": "E1", "titulo": "Título-âncora fixo enquanto o corpo muda",
+      "regra": "Em listas e aulas, um título curto fica fixo no alto (dentro da zona segura) o vídeo todo, enquanto o item atual muda embaixo.",
+      "por_que": "Quem entra no meio do loop entende o assunto na hora, e a lista vira uma 'barra de progresso' mental.",
+      "como_aplicar": ["Título-âncora de 3–6 palavras.", "Item atual numerado e em destaque, sincronizado com a fala."],
+      "como_checar": "Quem começa a ver no segundo 10 entende o assunto sem voltar.",
+      "exemplo_openmind": "Âncora: '3 sinais de que você perde vendas no WhatsApp' + item '2. Cliente sem resposta à noite'.",
+      "erro_comum": "Título que aparece e some no primeiro segundo.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V01", "tempo": "00:00–00:19", "nota": "Título fixo no topo; itens numerados no centro-baixo."}],
+      "liga_com": ["../03-motion-system/02-texto-cinetico-e-legendas.md"]
+    },
+    {
+      "id": "RV-19", "etapa": "E1", "titulo": "Teste ganchos com Trial Reels",
+      "regra": "Para ideias importantes, publique 2–3 versões com ganchos diferentes como Trial Reels e promova a vencedora. Compare trial com trial.",
+      "por_que": "Trial Reels vão só para não seguidores. Como alcançam menos, quase sempre, Mosseri manda comparar trial com trial.",
+      "como_aplicar": [
+        "Mesmo corpo, só o gancho muda (texto e primeiro frame).",
+        "Esperar ~24 h pelos insights e comparar o skip rate e o % assistido.",
+        "Registrar em Testes & Hall da Fama."
+      ],
+      "como_checar": "O teste está registrado com o vencedor e o motivo.",
+      "exemplo_openmind": "A: 'Seu cliente já foi para o concorrente.' × B: 'Pare de perder venda à noite.'",
+      "erro_comum": "Comparar o trial com Reels normais e concluir que 'trial não funciona'.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "web", "url": "https://creators.instagram.com/blog/instagram-trial-reels"},
+        {"tipo": "web", "url": "https://buffer.com/resources/instagram-trial-reels/", "nota": "Mosseri: compare trials com outros trials."}
+      ],
+      "liga_com": ["../11-laboratorio/03-testes-e-hall-da-fama.md"]
+    },
+    {
+      "id": "RV-20", "etapa": "E2", "titulo": "Anuncie a estrutura e pague a promessa",
+      "regra": "Diga quantas partes o vídeo tem ('duas regras importantíssimas', 'em primeiro lugar…'), numere na tela e entregue na ordem. Promessa feita é promessa paga.",
+      "por_que": "Loop aberto: o cérebro quer fechar a lista. Promessa não paga destrói a confiança e o % assistido.",
+      "como_aplicar": [
+        "Anuncie a estrutura até 30% da duração.",
+        "Numeração grande na tela a cada item ('Regra nº 1').",
+        "Cada promessa do gancho tem uma cena de pagamento."
+      ],
+      "como_checar": "Para cada promessa do gancho existe uma cena de pagamento identificável no roteiro.",
+      "exemplo_openmind": "'Existem 2 regras para a IA responder como gente. Regra nº 1: …'",
+      "erro_comum": "Prometer 'o segredo' e nunca dizer qual é.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V13", "tempo": "00:22–00:55", "nota": "'Existem duas regras importantíssimas…', 'Regra número 1', 'regra número 2'."},
+        {"tipo": "video", "ref": "V16", "tempo": "00:03–00:43", "nota": "'Em primeiro lugar… em quarto lugar'."}
+      ],
+      "liga_com": ["04-arquitetura-de-retencao.md"]
+    },
+    {
+      "id": "RV-21", "etapa": "E2", "titulo": "Ritmo: um evento visual novo a cada 1–3 s",
+      "regra": "Sempre há algo mudando: corte, zoom, palavra, elemento entrando, troca de cor. Em vídeo falado, no máximo 2–3 s sem novidade visual; em motion puro, no máximo 1,5 s. Nenhum trecho totalmente parado acima de 0,6 s, salvo demonstração com fala.",
+      "por_que": "As referências virais medem de 9 a 38 cortes/min, com plano médio de 1,4 a 5,8 s e trecho parado máximo de 0,35–0,6 s nas peças dinâmicas.",
+      "como_aplicar": [
+        "Planeje os eventos no beat sheet com o tempo de cada um.",
+        "Talking-head didático: 13–22 cortes ou punch-ins por minuto. Motion/anúncio: 20–38.",
+        "Demonstração longa (ex.: seletor de cor) só com fala contínua e algo se mexendo."
+      ],
+      "como_checar": "Rodar `ferramentas/estudo-de-video/analisar.py` no render e comparar cortes/min, % de quadro em movimento e maior trecho parado com a faixa do template.",
+      "exemplo_openmind": "Reel de 20 s com 8 cortes + 6 punch-ins + texto a cada frase.",
+      "erro_comum": "A IA faz cenas de 4–5 s com um único texto aparecendo e nada mais.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [{"tipo": "dado", "ref": "FONTE-004", "nota": "Métricas medidas: V04 38,2 cortes/min (plano 1,38 s); V16 9,2 (5,82 s); V01 maior trecho parado 0,6 s; V16 0,35 s; V12 parado 10,85 s com fala e seletor."}],
+      "liga_com": ["04-arquitetura-de-retencao.md", "../14-estilo-mestre/02-dna-de-movimento.md"]
+    },
+    {
+      "id": "RV-22", "etapa": "E2", "titulo": "Fala densa, sem respiro morto",
+      "regra": "Na fala de dica, ritmo de 3,5–4,5 palavras por segundo, cortando silêncios acima de 0,3–0,4 s. Mantenha as respirações curtas naturais.",
+      "por_que": "O V02 fala a 4,45 palavras/s: densidade prende. Silêncio longo é ponto de saída. Corte total de respiração soa robótico.",
+      "como_aplicar": ["Jump cut nos silêncios > 0,4 s.", "Não acelere o áudio: corte palavras do roteiro."],
+      "como_checar": "Número de palavras ÷ duração da fala entre 3,5 e 4,5; nenhum silêncio > 0,4 s.",
+      "exemplo_openmind": "Roteiro de 20 s com 70–85 palavras.",
+      "erro_comum": "Locução lenta e 'de comercial', com pausas dramáticas sem imagem nova.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "dado", "ref": "V02", "nota": "4,45 palavras/s medido na transcrição com timestamps."}],
+      "liga_com": ["../05-roteiro-e-copy/01-template-de-roteiro.md"]
+    },
+    {
+      "id": "RV-23", "etapa": "E2", "titulo": "Texto dinâmico na ordem da fala, com zoom",
+      "regra": "A palavra-chave entra na tela no frame em que é dita (±2 frames) e, no mesmo instante, a câmera dá um punch-in de 6–12%.",
+      "por_que": "'Você consegue chamar a atenção muito facilmente com a ordem que as palavras estão em tela'; o zoom com texto dinâmico é o modelo preferido do editor do V05.",
+      "como_aplicar": [
+        "Use os timestamps por palavra da transcrição para cravar a entrada.",
+        "Punch-in com ease-out-expo de 200–300 ms e depois um 'creep' lento de +1–2%."
+      ],
+      "como_checar": "Na timeline, cada palavra-chave começa a entrar até 2 frames antes de ser dita.",
+      "exemplo_openmind": "Na fala '…responde em 3 segundos', o '3 SEGUNDOS' bate junto com o zoom.",
+      "erro_comum": "Legenda atrasada 0,5 s ou texto entrando todo de uma vez.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V05", "tempo": "00:02–00:25", "nota": "Texto dinâmico e 'zoom com o texto dinâmico' (o preferido)."}],
+      "liga_com": ["../03-motion-system/02-texto-cinetico-e-legendas.md"]
+    },
+    {
+      "id": "RV-24", "etapa": "E2", "titulo": "Alterne modelos de edição",
+      "regra": "Em vídeo falado acima de 20 s, use pelo menos 2 modelos de edição, e nenhum modelo dura mais que 8 s seguidos.",
+      "por_que": "A troca de modelo funciona como um mini-gancho dentro do vídeo.",
+      "como_aplicar": [
+        "Modelos do V05: zoom com texto dinâmico, texto dinâmico, tela dividida, B-roll e 'embrulho' (nomes exatos: [VERIFICAR com o dossiê V05]).",
+        "Planeje o modelo de cada trecho no beat sheet."
+      ],
+      "como_checar": "A ficha lista o modelo de cada trecho; ≥ 2 modelos; nenhum trecho > 8 s.",
+      "exemplo_openmind": "0–5 s zoom + texto; 5–9 s tela dividida (cliente esperando × IA respondendo); 9–14 s B-roll de UI; 14–20 s texto dinâmico + CTA.",
+      "erro_comum": "Os 30 s inteiros no mesmo enquadramento com legenda.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V05", "tempo": "00:00–00:25", "nota": "Apresentação de modelos de edição com um meme de gato."}],
+      "liga_com": ["02-biblioteca-de-formatos.md"]
+    },
+    {
+      "id": "RV-25", "etapa": "E2", "titulo": "Antes × depois (cru × finalizado)",
+      "regra": "Mostre primeiro o estado ruim (1–2 s) e depois a transformação, com um efeito de virada (wipe, flash, slider).",
+      "por_que": "'Se vê assim ninguém dá nada, agora bote assim pra ver se não fica…' O contraste prova o valor sem explicação.",
+      "como_aplicar": ["Antes e depois no mesmo enquadramento.", "A virada acontece num beat da música ou numa palavra da fala."],
+      "como_checar": "A diferença se vê no celular sem som e sem explicação.",
+      "exemplo_openmind": "Caixa de entrada lotada e sem resposta → a mesma caixa organizada e respondida pela IA [PREENCHER: produto real].",
+      "erro_comum": "Mostrar só o 'depois', bonito mas sem referência.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V08", "tempo": "00:00–00:16", "nota": "'Cru desse jeito fica peba' → finalizado → 'consegue cobrar uns 10 mil'."}],
+      "liga_com": ["02-biblioteca-de-formatos.md"]
+    },
+    {
+      "id": "RV-26", "etapa": "E2", "titulo": "Todo conceito abstrato vira imagem concreta",
+      "regra": "Para cada conceito do roteiro, escolha um objeto, diagrama, UI ou adereço que o mostre. Nunca só texto sobre fundo.",
+      "por_que": "As referências explicam com coisas: o bastão amarelo e as caixas de rótulo ('70 MIL', '30 MIL') no V13, o seletor de cor real no V12, o diagrama de Venn dos 3 C no V14.",
+      "como_aplicar": ["Faça a tabela 'conceito → imagem' na ficha.", "Prefira o objeto físico ou a UI real ao ícone genérico."],
+      "como_checar": "A tabela 'conceito → imagem' está completa e nenhum conceito ficou só em texto.",
+      "exemplo_openmind": "'Tempo de resposta' vira um cronômetro físico na mesa; 'lead frio' vira uma xícara de café esfriando (vapor some).",
+      "erro_comum": "Ícone de lâmpada para 'ideia' e cérebro brilhante para 'IA'.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V13", "tempo": "00:00–01:25", "nota": "Bastão amarelo e caixas de rótulo com números."},
+        {"tipo": "video", "ref": "V12", "tempo": "00:07–00:46", "nota": "Seletor de cor HSB na tela."},
+        {"tipo": "video", "ref": "V14", "tempo": "00:14–01:13", "nota": "Venn dos 3 C em colagem branca."}
+      ],
+      "liga_com": ["../02-marca-visual/02-universo-3d.md", "../14-estilo-mestre/09-biblioteca-de-elementos.md"]
+    },
+    {
+      "id": "RV-27", "etapa": "E2", "titulo": "Prova com caso concreto e número REAL",
+      "regra": "A prova é um caso concreto (quem, antes, o que fez, depois) com números reais e autorizados. Sem dado real, sem número: demonstre em vez de afirmar.",
+      "por_que": "O caso 'Fernando' do V13 (investiu ~70 mil, passou de 100 a 300 mil/mês) torna a tese crível. Número falso destrói a marca e pode violar a lei.",
+      "como_aplicar": ["Todo número na tela tem fonte na ficha.", "Caso de cliente só com autorização (LGPD).", "Sem caso real: demonstração ao vivo da ferramenta."],
+      "como_checar": "Cada número da tela tem fonte registrada; nenhum caso sem autorização.",
+      "exemplo_openmind": "[PREENCHER: caso real autorizado] ou uma demonstração gravada da ferramenta.",
+      "erro_comum": "A IA inventa '+347% de vendas' para 'ficar mais forte'.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [{"tipo": "video", "ref": "V13", "tempo": "00:36–00:54", "nota": "Caso Fernando: ~70 mil investidos; de 100 a 300 mil reais/mês."}],
+      "liga_com": ["../00-comando/01-norte-e-metas.md"]
+    },
+    {
+      "id": "RV-28", "etapa": "E2", "titulo": "Time box visível quando a promessa é rapidez",
+      "regra": "Se o gancho promete 'em X segundos', mostre um contador ou barra correndo e termine antes do tempo prometido.",
+      "por_que": "O contador transforma a promessa em tensão visível e segura até o fim.",
+      "como_aplicar": ["Contador discreto num canto dentro da zona segura.", "Duração real ≤ prometida."],
+      "como_checar": "Duração real ≤ tempo prometido; o contador está visível o tempo todo.",
+      "exemplo_openmind": "'Configuro uma resposta automática em 30 segundos' + cronômetro real [PREENCHER: se for verdade].",
+      "erro_comum": "Prometer 30 s e o vídeo durar 55.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V12", "tempo": "00:00–00:50", "nota": "'Regrinha… em 30 segundos' com contagem regressiva."}],
+      "liga_com": ["02-biblioteca-de-formatos.md"]
+    },
+    {
+      "id": "RV-29", "etapa": "E2", "titulo": "Storytelling: ruptura → jornada → aprendizado → mudança",
+      "regra": "Vídeos de história abrem com uma confissão ou ruptura real, mostram a jornada em imagens rápidas, entregam UM aprendizado e terminam com a mudança e o próximo passo.",
+      "por_que": "Vulnerabilidade real + transformação criam conexão e expectativa ('esta página está diferente agora').",
+      "como_aplicar": [
+        "Abertura: 'Vamos tentar de novo.' / 'Eu sumi por um ano.' (só se for verdade).",
+        "Jornada: 3–5 imagens em menos de 1 s cada, com tipografia editorial e texturas.",
+        "Aprendizado em uma frase; mudança e CTA."
+      ],
+      "como_checar": "Há um antes e um depois claros, e nada da história é inventado.",
+      "exemplo_openmind": "[PREENCHER: história real do fundador ou do time da OpenMind]",
+      "erro_comum": "A IA cria uma 'jornada do herói' fictícia e genérica.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V07", "tempo": "00:00–00:39", "nota": "'Vamos tentar de novo… desapareci por mais de um ano… fiquei sem profundidade… esta página está diferente agora… Comente intro.'"}],
+      "liga_com": ["02-biblioteca-de-formatos.md"]
+    },
+    {
+      "id": "RV-30", "etapa": "E2", "titulo": "Gancho → história → oferta",
+      "regra": "Em vídeo de venda, a ordem é: algo que chama a atenção, uma história que conecta e só então a oferta. Em vídeos acima de 15 s, a oferta não aparece antes de 60% da duração.",
+      "por_que": "'Se você começar pela oferta, ninguém chega a ouvi-la.'",
+      "como_aplicar": ["Marque no roteiro o segundo da 1ª menção à oferta.", "Anúncio curto (≤ 15 s): dor → mecanismo → oferta, em 3 blocos."],
+      "como_checar": "1ª menção à oferta ≥ 60% da duração (exceto anúncios ≤ 15 s).",
+      "exemplo_openmind": "Dor (cliente esperando) → história (o dono que vivia isso) → oferta OpenMind [PREENCHER].",
+      "erro_comum": "Abrir com 'Conheça a OpenMind, a solução de IA…'.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:15–00:25", "nota": "Russell Brunson: gancho, história, oferta."},
+        {"tipo": "video", "ref": "V11", "tempo": "00:00–00:36", "nota": "Anúncio: dor (0–7 s) → contraste (7–14 s) → mecanismo (14–30 s) → CTA (30–36 s)."}
+      ],
+      "liga_com": ["../10-vendas/01-funil-reel-para-venda.md"]
+    },
+    {
+      "id": "RV-31", "etapa": "E2", "titulo": "Legenda sempre (o vídeo se entende sem som)",
+      "regra": "Toda fala vira legenda queimada no vídeo: 1 linha, curta, com uma palavra destacada, fora do rosto e das zonas da interface.",
+      "por_que": "Grande parte do público assiste sem som; estudos do Facebook relatam +12% de tempo de visualização com legendas.",
+      "como_aplicar": ["1 linha, até ~5 palavras por vez, palavra a palavra.", "Estilo da legenda definido pelo template (cor, peso, sombra)."],
+      "como_checar": "Assistir mudo: dá para entender tudo?",
+      "exemplo_openmind": "Legenda branca, Inter Tight 700, palavra-chave na cor de acento da paleta do vídeo.",
+      "erro_comum": "Legenda em bloco de 3 linhas cobrindo o rosto.",
+      "forca": "mercado", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://vimeo.com/blog/post/video-caption-benefits", "nota": "Facebook: +12% de tempo de visualização com legendas."},
+        {"tipo": "web", "url": "https://kapwing.com/resources/subtitle-statistics", "nota": "85% dos vídeos do Facebook assistidos sem som (dado antigo)."}
+      ],
+      "liga_com": ["../03-motion-system/02-texto-cinetico-e-legendas.md"]
+    },
+    {
+      "id": "RV-32", "etapa": "E2", "titulo": "Feche em loop",
+      "regra": "O último frame emenda no primeiro: mesma composição, cor ou movimento contínuo, e a frase final completa a primeira.",
+      "por_que": "As views contam repetições. Uma emenda invisível faz a pessoa ver duas vezes sem perceber.",
+      "como_aplicar": ["Planeje o fim olhando para o frame 0.", "Evite fade para preto no fim."],
+      "como_checar": "Assistir 3× seguidas: a emenda não tem 'salto' de cor, posição ou som.",
+      "exemplo_openmind": "Termina com o cliente mandando mensagem; o vídeo recomeça na notificação dessa mensagem.",
+      "erro_comum": "Fade para preto de 1 s e logo parada por 2 s.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://creators.facebook.com/blog/introducing-views-to-simplify-content", "nota": "Plays viraram Views; repetições contam."}],
+      "liga_com": ["../03-motion-system/03-transicoes.md"]
+    },
+    {
+      "id": "RV-40", "etapa": "E3", "titulo": "Base que combina + uma cor inesperada",
+      "regra": "Duas cores que combinam fazem a base (≈ 60% + 30%). Uma terceira cor, de contraste forte e inesperada, faz o acento (≈ 10%) e marca só o que importa.",
+      "por_que": "'Rosa com bege fica bom… agora se tu joga um azul… todo mundo vai parar pra ver.' O acento inesperado para o polegar; o óbvio ('azul com branco') é 'normal demais'.",
+      "como_aplicar": [
+        "Escolha a paleta na Biblioteca de Paletas ou gere pelo método do V12.",
+        "O acento vai na palavra-chave, no objeto herói ou no CTA, nunca no fundo inteiro."
+      ],
+      "como_checar": "O acento ocupa ≤ 10–15% do quadro e marca a palavra ou o objeto principal.",
+      "exemplo_openmind": "Base areia + grafite, acento azul-elétrico da logo, só na palavra 'AGORA'.",
+      "erro_comum": "Azul e roxo neon em tudo (a 'cara de IA') ou cinco acentos competindo.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V02", "tempo": "00:00–00:20", "nota": "Rosa + bege + azul; verde + bege + vermelho; azul + branco (normal demais) + verde."}],
+      "liga_com": ["../14-estilo-mestre/10-sistema-de-cores.md"]
+    },
+    {
+      "id": "RV-41", "etapa": "E3", "titulo": "Paleta pela matemática (método V12)",
+      "regra": "Na dúvida, gere a paleta pela regra do V12: cor principal; destaque = matiz −137,5° com brilho 95; tom claro = saturação −61,8 com brilho 81%; tom escuro = brilho × 0,382.",
+      "por_que": "Proporções áureas (137,5° é o ângulo áureo; 61,8% e 38,2% vêm da razão áurea) dão harmonia previsível e repetível.",
+      "como_aplicar": ["`python3 motion/ferramentas/cores/paleta.py --base \"#HEX\"`", "Confira o contraste do texto antes de usar."],
+      "como_checar": "Texto sobre fundo com contraste ≥ 4,5:1 (≥ 3:1 em títulos grandes).",
+      "exemplo_openmind": "Base = azul da logo #3178E6 → o script devolve destaque, claro e escuro.",
+      "erro_comum": "Escolher cores 'no olho' e acabar sempre na mesma paleta.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [{"tipo": "video", "ref": "V12", "tempo": "00:07–00:46", "nota": "Principal; 'subtrai 137,5 do matiz', 'brilho em 95'; 'reduz a saturação em 61,8', 'brilho em 81%'; 'brilho × 0,382' (70 → ~27%)."}],
+      "liga_com": ["../14-estilo-mestre/10-sistema-de-cores.md"]
+    },
+    {
+      "id": "RV-42", "etapa": "E3", "titulo": "Acabamento de quem cobra caro",
+      "regra": "O mesmo conteúdo vale muito mais com hierarquia (um elemento dominante), alinhamento, respiro, luz, sombra e textura. Todo vídeo passa no Padrão 'nada simples'.",
+      "por_que": "'Cru desse jeito fica peba… desse jeito aí tu consegue cobrar uns 10 mil.' O craft vira curtida e confiança.",
+      "como_aplicar": ["Um elemento dominante por quadro.", "Profundidade em pelo menos 3 camadas (fundo, meio, frente).", "Textura ou grão sutil."],
+      "como_checar": "Scorecard ≥ 85 e Padrão 'nada simples' aprovado.",
+      "exemplo_openmind": "Ver Bonito × Feio no Estilo Mestre.",
+      "erro_comum": "Texto branco centralizado num gradiente liso.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [{"tipo": "video", "ref": "V08", "tempo": "00:03–00:15", "nota": "Cru × finalizado; 'cobrar uns 10 mil'."}],
+      "liga_com": ["../08-qualidade/01-scorecard.md", "../14-estilo-mestre/08-padrao-nada-simples.md", "../14-estilo-mestre/13-bonito-x-feio.md"]
+    },
+    {
+      "id": "RV-43", "etapa": "E3", "titulo": "Cada vídeo com cara própria, dentro da caixinha OpenMind",
+      "regra": "Cada vídeo sorteia template, paleta, tipografia, mundo de fundo, objeto herói e família de transição diferentes dos últimos. Só as constantes de marca se repetem.",
+      "por_que": "O gargalo nº 1 do Instagram antigo do dono: os vídeos pareciam todos iguais (mesmas cores, símbolos e componentes).",
+      "como_aplicar": ["Rodar a roleta criativa antes do roteiro.", "Registrar a combinação no registro de variação."],
+      "como_checar": "O motor anti-repetição não aponta conflito com os últimos 6 posts.",
+      "exemplo_openmind": "Post 1: T07 Lousa Viva em papel e grafite; post 2: T05 Estúdio Noturno em preto e lima; post 3: T04 Paleta na Mesa em areia e azul.",
+      "erro_comum": "Fundo azul-escuro com Orbe em todo vídeo.",
+      "forca": "hipotese", "eliminatoria": true,
+      "fontes": [{"tipo": "dono", "nota": "Mensagens do dono em 2026-12-19: 'o gargalo principal é todos os vídeos não ficarem iguais'."}],
+      "liga_com": ["../14-estilo-mestre/11-motor-anti-repeticao.md", "../14-estilo-mestre/templates/README.md"]
+    },
+    {
+      "id": "RV-44", "etapa": "E3", "titulo": "Zero cara de IA",
+      "regra": "Nenhum dos sinais de 'feito por IA' do checklist anti-IA. Mão humana visível: imperfeição intencional, textura, tipografia com personalidade, fala natural, foto e UI reais.",
+      "por_que": "Com cara de IA, o cliente perde a confiança na hora. Além disso, IA fotorrealista sem rótulo perde as recomendações.",
+      "como_aplicar": ["Passar o checklist de Anti-cara-de-IA no Gate 2 e no Gate 3."],
+      "como_checar": "Checklist anti-IA 100% aprovado.",
+      "exemplo_openmind": "Rabisco feito à mão sobre o print real da UI, em vez de holograma azul genérico.",
+      "erro_comum": "Cérebro brilhante, robô, partículas azuis e texto 'Desbloqueie o poder da IA'.",
+      "forca": "hipotese", "eliminatoria": true,
+      "fontes": [{"tipo": "dono", "nota": "'Não ter aquela cara forte de IA… ser o mais humano possível.'"}],
+      "liga_com": ["../14-estilo-mestre/12-anti-cara-de-ia.md"]
+    },
+    {
+      "id": "RV-45", "etapa": "E3", "titulo": "Qualidade técnica que a plataforma exige",
+      "regra": "Master 2160×3840, entrega 1080×1920, 30 fps, com áudio, sem bordas, sem borrão, sem baixa resolução.",
+      "por_que": "O Instagram recomenda menos Reels mudos, borrados, em baixa resolução ou com bordas, logos e marcas d'água.",
+      "como_aplicar": ["Seguir as Specs de render.", "Conferir com ffprobe e ver crops em resolução cheia."],
+      "como_checar": "ffprobe confere resolução, fps e áudio; revisão visual de 4 crops.",
+      "exemplo_openmind": "Ver Specs Instagram & Render.",
+      "erro_comum": "Exportar em 720p ou com barra preta.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://help.instagram.com/313829416281232"},
+        {"tipo": "web", "url": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators"}
+      ],
+      "liga_com": ["../07-producao/02-specs-instagram-e-render.md"]
+    },
+    {
+      "id": "RV-50", "etapa": "E4", "titulo": "Utilidade que se aplica hoje",
+      "regra": "Todo vídeo educativo entrega pelo menos uma ação que a pessoa faz hoje: uma regra, um número, uma frase pronta ou um checklist.",
+      "por_que": "Utilidade imediata gera salvamento e envio ('manda pro time').",
+      "como_aplicar": ["Escreva no brief: 'Depois de ver, a pessoa vai ___'.", "Mostre a ação na tela, não só na fala."],
+      "como_checar": "O brief tem a ação do espectador preenchida e ela aparece na tela.",
+      "exemplo_openmind": "'Copie esta mensagem de boas-vindas automática' + a mensagem na tela.",
+      "erro_comum": "Conteúdo motivacional vago, sem ação.",
+      "forca": "mercado", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V12", "nota": "Regra aplicável na hora (paleta em 30 s)."},
+        {"tipo": "video", "ref": "V13", "nota": "Duas regras aplicáveis na próxima venda."}
+      ],
+      "liga_com": ["01-pilares-e-mix.md"]
+    },
+    {
+      "id": "RV-51", "etapa": "E4", "titulo": "Framework com nome",
+      "regra": "Dê um nome curto e memorável ao método ensinado e mostre esse nome na tela e na fala.",
+      "por_que": "Nome é fácil de repetir e repassar ('regra dos 3 C', 'viés de ancoragem').",
+      "como_aplicar": ["Nome de 2–4 palavras.", "O nome vira o título-âncora ou a capa."],
+      "como_checar": "O nome aparece na fala e na tela.",
+      "exemplo_openmind": "'Regra dos 10 segundos' para tempo de resposta [VALIDAR].",
+      "erro_comum": "Explicar um método sem nome que ninguém consegue citar depois.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V14", "tempo": "00:08–00:16", "nota": "'Regra dos 3C'."},
+        {"tipo": "video", "ref": "V13", "tempo": "01:10–01:14", "nota": "'Isso é psicologia, especificamente viés de ancoragem.'"}
+      ],
+      "liga_com": ["../05-roteiro-e-copy/01-template-de-roteiro.md"]
+    },
+    {
+      "id": "RV-52", "etapa": "E4", "titulo": "Autoridade emprestada, sem usar a marca alheia",
+      "regra": "Cite ideias públicas de nomes conhecidos (MrBeast, Brunson, Miller, Sinek; Apple, Nike, Coca-Cola) com atribuição correta. Nunca use logo, foto, voz ou trecho deles na arte.",
+      "por_que": "Nomes conhecidos emprestam credibilidade e curiosidade ('4 ideias dos EUA'). Usar a marca alheia é risco jurídico e de originalidade.",
+      "como_aplicar": ["Tipografia e ilustração próprias para representar o nome.", "Frase citada fiel à ideia pública."],
+      "como_checar": "Nenhuma marca, logo ou foto de terceiro na arte.",
+      "exemplo_openmind": "'O que o maior youtuber do mundo ensina sobre atendimento' com cartões tipográficos próprios.",
+      "erro_comum": "Colar a foto e o logo da empresa citada.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:00–00:52", "nota": "4 nomes, cada um com uma ideia."},
+        {"tipo": "video", "ref": "V14", "tempo": "00:24–01:02", "nota": "Apple, Nike e Coca-Cola como exemplos."}
+      ],
+      "liga_com": ["../00-comando/01-norte-e-metas.md"]
+    },
+    {
+      "id": "RV-53", "etapa": "E4", "titulo": "Séries com 'Parte 2' e retorno",
+      "regra": "Formatos em série mostram o número do episódio na tela. Só prometa 'parte 2' quando ela já estiver roteirizada.",
+      "por_que": "A série cria hábito e motivo para seguir.",
+      "como_aplicar": ["Selo 'PARTE 2' no gancho.", "Parte 1 linkada na legenda."],
+      "como_checar": "A série está registrada no calendário com todas as partes.",
+      "exemplo_openmind": "'IA no atendimento: erro nº 2' (série de 5).",
+      "erro_comum": "Prometer parte 2 e nunca publicar.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V16", "tempo": "00:02–00:03", "nota": "'Parte 2'."},
+        {"tipo": "video", "ref": "V07", "tempo": "00:01–00:06", "nota": "'A última vez que me apresentei aqui…'"}
+      ],
+      "liga_com": ["../09-distribuicao/01-calendario-editorial.md"]
+    },
+    {
+      "id": "RV-54", "etapa": "E4", "titulo": "Identificação: 'isso é você'",
+      "regra": "Descreva a cena do problema com detalhes que o público reconhece na própria rotina.",
+      "por_que": "Identificação gera envio ('olha a gente aqui') e comentário.",
+      "como_aplicar": ["3 detalhes concretos da rotina do público (hora, ferramenta, frase que ele ouve).", "Validar com 2 pessoas do público."],
+      "como_checar": "2 pessoas do público reconhecem a situação sem explicação.",
+      "exemplo_openmind": "'São 22h, você ainda está respondendo cliente no WhatsApp pessoal…'",
+      "erro_comum": "Dor genérica ('dificuldades no atendimento').",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V09", "tempo": "00:00–00:11"},
+        {"tipo": "video", "ref": "V10", "tempo": "00:00–00:12"}
+      ],
+      "liga_com": ["../01-fundacao/02-avatar-e-publico.md"]
+    },
+    {
+      "id": "RV-60", "etapa": "E5", "titulo": "Um CTA, no fim, com próximo passo concreto",
+      "regra": "Exatamente um CTA, no último beat, falado e escrito: verbo de ação + o que a pessoa ganha.",
+      "por_que": "'Toda campanha termina numa ação.' Dois CTAs dividem a atenção e nenhum acontece.",
+      "como_aplicar": ["Verbo + benefício: 'Fale com a gente no WhatsApp e [benefício]'.", "Botão ou selo visual do CTA na tela."],
+      "como_checar": "Contagem de CTAs = 1.",
+      "exemplo_openmind": "'Chama no WhatsApp e veja a IA respondendo em tempo real.' [PREENCHER: canal e oferta reais]",
+      "erro_comum": "'Curta, comente, compartilhe, salve e siga!'",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "video", "ref": "V14", "tempo": "00:52–01:09", "nota": "3º C: conversão; 'toda campanha termina numa ação'."},
+        {"tipo": "video", "ref": "V11", "tempo": "00:30–00:36", "nota": "'Clique em Saiba Mais e coloque a IA pra vender por você.'"},
+        {"tipo": "video", "ref": "V09", "tempo": "00:29–00:31", "nota": "'Fale agora com a gente no WhatsApp.'"}
+      ],
+      "liga_com": ["../10-vendas/02-ctas-dm-e-atribuicao.md"]
+    },
+    {
+      "id": "RV-61", "etapa": "E5", "titulo": "Palavra-chave nos comentários só em vídeo de conversão",
+      "regra": "O CTA 'Comente PALAVRA e eu te mando…' é usado só em vídeos do pilar de conversão, com entrega real por DM. Em vídeos de alcance, prefira CTA de seguir ou de enviar.",
+      "por_que": "Funcionou nas referências (V07, V16). Mas o próprio Instagram disse que pedir uma palavra, número ou emoji pode reduzir o alcance, e há relatos mistos sobre automação.",
+      "como_aplicar": ["Frase natural: 'Comenta GUIA que eu te mando o passo a passo'.", "A automação de DM está pronta ANTES de publicar."],
+      "como_checar": "O vídeo é do pilar de conversão e a entrega por DM foi testada.",
+      "exemplo_openmind": "'Comenta IA que eu te mando o checklist de atendimento' [PREENCHER: material real].",
+      "erro_comum": "Usar 'comente X' em todo vídeo e derrubar o alcance.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V07", "tempo": "00:37–00:39", "nota": "'Comente intro e eu te enviarei…'"},
+        {"tipo": "video", "ref": "V16", "tempo": "00:50–00:52", "nota": "'Comente a palavra ideia e eu te mando…'"},
+        {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-says-using-certain-ctas-can-impact-post-reach/717732/", "nota": "Pedir uma palavra pode reduzir o alcance."},
+        {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-clarifies-advice-on-single-word-ctas-and-longer-reels/718151/", "nota": "Esclarecimento posterior [VERIFICAR o texto]."},
+        {"tipo": "web", "url": "https://fastcompany.com/91646353/how-comment-commandeered-your-instagram-feed"}
+      ],
+      "liga_com": ["../10-vendas/02-ctas-dm-e-atribuicao.md"]
+    },
+    {
+      "id": "RV-62", "etapa": "E5", "titulo": "CTA de seguir disfarçado de dica",
+      "regra": "Quando o objetivo é seguidor, transforme o 'siga' num benefício imediato, com humor.",
+      "por_que": "'Tem uma coisa que você pode fazer nos próximos 2 segundos para criar ganchos melhores, e é seguir…' O CTA vira a última dica.",
+      "como_aplicar": ["'A dica nº 4 é…' + seguir.", "O botão 'Seguir' aparece animado."],
+      "como_checar": "O CTA de seguir tem um benefício explícito.",
+      "exemplo_openmind": "'Quer a parte 2 antes de todo mundo? Ela sai amanhã aqui.'",
+      "erro_comum": "'Me siga para mais conteúdos' seco.",
+      "forca": "referencia", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "video", "ref": "V15", "tempo": "00:13–00:20"},
+        {"tipo": "video", "ref": "V01", "tempo": "00:19", "nota": "'ME SEGUIR' no fim da lista."}
+      ],
+      "liga_com": ["../10-vendas/02-ctas-dm-e-atribuicao.md"]
+    },
+    {
+      "id": "RV-63", "etapa": "E5", "titulo": "Ancoragem honesta de preço",
+      "regra": "Em vídeos de oferta, o primeiro número aparece cedo e de forma despretensiosa, como uma âncora REAL (custo da alternativa, caso real). O preço real vem depois. Nunca invente um preço 'de' falso.",
+      "por_que": "O cérebro se apoia na primeira informação (viés de ancoragem). Sem âncora, o cliente compara com o concorrente. Âncora falsa é enganação e fere o Código de Defesa do Consumidor.",
+      "como_aplicar": ["Âncora real: 'contratar 2 atendentes custa [PREENCHER: valor real] por mês'.", "Preço real depois do valor demonstrado."],
+      "como_checar": "A âncora tem fonte na ficha e nenhum preço é inventado.",
+      "exemplo_openmind": "[PREENCHER: âncora real e preço real]",
+      "erro_comum": "A IA inventa 'de R$ 997 por R$ 97'.",
+      "forca": "referencia", "eliminatoria": true,
+      "fontes": [{"tipo": "video", "ref": "V13", "tempo": "00:28–01:25", "nota": "Regra 1: o preço surge como comentário despretensioso. Regra 2: o 1º valor é 2–3× maior. Viés de ancoragem."}],
+      "liga_com": ["../10-vendas/01-funil-reel-para-venda.md"]
+    },
+    {
+      "id": "RV-64", "etapa": "E5", "titulo": "'Link na bio' pode",
+      "regra": "Quando o destino é site, agenda ou WhatsApp, 'link na bio' é um CTA válido.",
+      "por_que": "Mosseri desmentiu que dizer 'link na bio' reduza o alcance.",
+      "como_aplicar": ["Link da bio atualizado ANTES de publicar."],
+      "como_checar": "O link da bio leva ao destino do CTA.",
+      "exemplo_openmind": "'O diagnóstico gratuito está no link da bio.' [PREENCHER: oferta real]",
+      "erro_comum": "Evitar o link por medo de perder alcance.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://petapixel.com/2025/07/25/link-in-bio-rumor-not-true-says-instagram-chief/"}],
+      "liga_com": ["../10-vendas/02-ctas-dm-e-atribuicao.md"]
+    },
+    {
+      "id": "RV-70", "etapa": "E6", "titulo": "Duração: ~40 s em média, nunca acima de 3 min",
+      "regra": "Padrão ÓRBITA: ~40 s em média (decisão do dono, D-026). O tempo serve para apresentar a OpenMind e mostrar ao empresário o resultado (D-027), nunca para encher. Nunca passe de 3 min, porque acima disso o vídeo não é recomendado.",
+      "por_que": "O dono definiu a média de ~40 s: cabem a dor, a virada, o resultado e a OpenMind. Reels de até 3 min são elegíveis a recomendação (jan/2025). Mosseri diz que não há duração ideal. Um estudo de terceiros (2026) viu mais alcance em 90 s–3 min: teste antes de mudar o padrão.",
+      "como_aplicar": ["Mire ~40 s; a faixa de trabalho é 30–50 s [VALIDAR].", "Cada trecho entrega algo novo (dor, virada, resultado, OpenMind, CTA). Corte tudo que não serve à tese.", "Teste 60–90 s via Trial Reels antes de adotar."],
+      "como_checar": "Duração ≤ 180 s (eliminatória). A média dos vídeos publicados no mês fica perto de 40 s.",
+      "exemplo_openmind": "Reel de apresentação para o empresário: ~40 s (dor que não escala → e se um agente cuidasse de tudo? → resultado → OpenMind → CTA). História do fundador: 45–75 s.",
+      "erro_comum": "Encher linguiça para 'aumentar o tempo assistido', ou cortar a OpenMind e o resultado para caber em 15 s.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "dono", "nota": "D-026 (2026-12-20): 'os vídeos devem ser de em média 40 segundos'."},
+        {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-reels-tips-3-minutes-unfiltered-nyc/741722/"},
+        {"tipo": "web", "url": "https://buffer.com/resources/instagram-reels-length", "nota": "2,7 mi de Reels (jan–ago/2026): 90 s–3 min com mais alcance."}
+      ],
+      "liga_com": ["05-algoritmo-instagram.md"]
+    },
+    {
+      "id": "RV-71", "etapa": "E6", "titulo": "No máximo 5 hashtags",
+      "regra": "De 3 a 5 hashtags específicas do tema, somando a legenda e os comentários.",
+      "por_que": "Desde dez/2025 o Instagram limita a 5 por post ou Reel, e hashtag não é o motor do alcance.",
+      "como_aplicar": ["Hashtags de tema e nicho, nada de genéricas (#viral, #fyp)."],
+      "como_checar": "Contagem ≤ 5.",
+      "exemplo_openmind": "#atendimentoaocliente #inteligenciaartificial #whatsappbusiness (exemplo; validar com a pesquisa de SEO).",
+      "erro_comum": "30 hashtags genéricas.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://www.businesstoday.in/technology/news/story/no-more-hashtag-stuffing-instagram-limits-hashtag-usage-to-just-5-per-reel-and-post-507444-2025-12-19"},
+        {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagrams-implementing-new-limits-on-hashtag-use/808309/"}
+      ],
+      "liga_com": ["../05-roteiro-e-copy/02-legenda-seo-e-hashtags.md"]
+    },
+    {
+      "id": "RV-72", "etapa": "E6", "titulo": "Palavra-chave em 3 lugares",
+      "regra": "A palavra-chave do tema aparece na fala, no texto da tela e na primeira linha da legenda.",
+      "por_que": "A busca do Instagram e o Google (desde 10/07/2025 para contas profissionais públicas) leem a legenda e o texto do post.",
+      "como_aplicar": ["Escolha 1 palavra-chave principal por vídeo, com base no que o público digita."],
+      "como_checar": "A palavra-chave está nos 3 lugares.",
+      "exemplo_openmind": "'atendimento automático no WhatsApp' na fala, na tela e na 1ª linha da legenda.",
+      "erro_comum": "Legenda poética sem nenhuma palavra buscável.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "web", "url": "https://metricool.com/instagram-indexing-on-google/"},
+        {"tipo": "web", "url": "https://buffer.com/library/instagram-search/"}
+      ],
+      "liga_com": ["../05-roteiro-e-copy/02-legenda-seo-e-hashtags.md"]
+    },
+    {
+      "id": "RV-73", "etapa": "E6", "titulo": "Capa legível no recorte 3:4",
+      "regra": "O título da capa fica no miolo 3:4 do quadro (1080×1440 central) e se lê em tamanho de grade.",
+      "por_que": "A grade do perfil mostra os Reels em 3:4 desde 2025.",
+      "como_aplicar": ["Exporte a capa e recorte em 3:4 para conferir.", "A capa segue a paleta do vídeo e varia no grid (ver o motor anti-repetição)."],
+      "como_checar": "O recorte 3:4, reduzido para 360 px de largura, continua legível.",
+      "exemplo_openmind": "Capa com 2–4 palavras grandes + objeto herói.",
+      "erro_comum": "Título no topo do quadro 9:16, cortado na grade.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [{"tipo": "web", "url": "https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/"}],
+      "liga_com": ["../07-producao/02-specs-instagram-e-render.md"]
+    },
+    {
+      "id": "RV-74", "etapa": "E6", "titulo": "Zonas seguras",
+      "regra": "Nada essencial no topo (~250–270 px), na base (~420 px; anúncio pago: ~670 px) nem na faixa direita (~140 px) de 1080×1920.",
+      "por_que": "A interface do Instagram (nome, legenda, áudio, botões) cobre essas áreas.",
+      "como_aplicar": ["Overlay de zonas seguras ligado em todo style frame.", "Legendas acima da faixa da base."],
+      "como_checar": "O style frame com overlay não tem texto essencial nas zonas.",
+      "exemplo_openmind": "Ver Specs.",
+      "erro_comum": "CTA escrito embaixo, coberto pela legenda do post.",
+      "forca": "mercado", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://www.hopperhq.com/blog/instagram-reel-size/", "nota": "Topo 14% (~270 px), base 35% (~670 px)."},
+        {"tipo": "web", "url": "https://www.lilachbullock.com/ideal-size-instagram-reels-avoid-cropping/", "nota": "Base de 340 px sem texto."}
+      ],
+      "liga_com": ["../07-producao/02-specs-instagram-e-render.md"]
+    },
+    {
+      "id": "RV-75", "etapa": "E6", "titulo": "Sem marca d'água, bordas ou logos de outros apps",
+      "regra": "Publique o master limpo exportado pela ÓRBITA. Nada de marca d'água de outros editores ou apps.",
+      "por_que": "O Instagram recomenda menos o que tem marca d'água ou logo de outro app.",
+      "como_aplicar": ["Não exporte por apps que carimbam marca d'água."],
+      "como_checar": "Revisão visual dos 4 cantos em 5 frames.",
+      "exemplo_openmind": "—",
+      "erro_comum": "Repostar o vídeo baixado de outra rede.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [{"tipo": "web", "url": "https://help.instagram.com/313829416281232"}],
+      "liga_com": ["05-algoritmo-instagram.md"]
+    },
+    {
+      "id": "RV-76", "etapa": "E6", "titulo": "IA fotorrealista exige rótulo",
+      "regra": "Prefira motion gráfico e estilizado. Se usar imagem, vídeo ou voz fotorrealista gerados por IA, ative o rótulo de IA.",
+      "por_que": "A Meta exige o rótulo para fotorrealismo e áudio realista, e o estilo cartoon fica isento. Desde dez/2026 o post realista sem rótulo perde as recomendações.",
+      "como_aplicar": ["Ficha: origem de cada asset (próprio, licenciado, gerado por IA).", "Voz clonada ou sintética realista = rótulo."],
+      "como_checar": "Asset de IA realista ⇒ rótulo ativado.",
+      "exemplo_openmind": "Objetos 3D estilizados em código: sem rótulo. Ator gerado por IA: com rótulo.",
+      "erro_comum": "Usar avatar de IA realista sem avisar.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [
+        {"tipo": "web", "url": "https://www.meta.com/help/artificial-intelligence/1783222608822690/"},
+        {"tipo": "web", "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"}
+      ],
+      "liga_com": ["../14-estilo-mestre/12-anti-cara-de-ia.md"]
+    },
+    {
+      "id": "RV-77", "etapa": "E6", "titulo": "Constância sem sumir",
+      "regra": "Siga a cadência do calendário e evite pausas longas. Não é preciso postar todo dia.",
+      "por_que": "Mosseri: não precisa postar diariamente, mas uma pausa longa pode reduzir um pouco o alcance.",
+      "como_aplicar": ["Banco de 2 semanas de vídeos prontos."],
+      "como_checar": "Nenhum intervalo maior que o definido no calendário.",
+      "exemplo_openmind": "Ver Calendário Editorial.",
+      "erro_comum": "Postar 10 vídeos numa semana e sumir por um mês.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://planoly.com/blog/debunking-common-instagram-myths"}],
+      "liga_com": ["../09-distribuicao/01-calendario-editorial.md"]
+    },
+    {
+      "id": "RV-78", "etapa": "E6", "titulo": "Editar depois não prejudica",
+      "regra": "Erro na legenda, local ou marcação se corrige editando. Não apague o post para repostar.",
+      "por_que": "Mosseri: editar depois de publicar não prejudica o alcance.",
+      "como_aplicar": ["Corrigir em até 1 h."],
+      "como_checar": "—",
+      "exemplo_openmind": "—",
+      "erro_comum": "Apagar e repostar, perdendo o histórico.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://planoly.com/blog/debunking-common-instagram-myths"}],
+      "liga_com": ["../09-distribuicao/02-playbook-de-publicacao.md"]
+    },
+    {
+      "id": "RV-79", "etapa": "E6", "titulo": "Sempre com som",
+      "regra": "Todo vídeo tem áudio: voz, trilha licenciada ou trilha própria, mais a assinatura sonora da OpenMind no fim.",
+      "por_que": "O Instagram recomenda menos Reels mudos. A música dá ritmo aos cortes (V03 e V04 são só música e funcionam).",
+      "como_aplicar": ["Cortes no beat da trilha.", "Níveis de mixagem e loudness conforme o OM-04."],
+      "como_checar": "ffprobe mostra uma faixa de áudio; escuta de conferência.",
+      "exemplo_openmind": "Ver OM-04 · Sound Design.",
+      "erro_comum": "Exportar sem a faixa de áudio.",
+      "forca": "plataforma", "eliminatoria": true,
+      "fontes": [{"tipo": "web", "url": "https://help.instagram.com/313829416281232"}],
+      "liga_com": ["../06-fabrica-de-prompts/openmind/OM-04-sound-design.md"]
+    },
+    {
+      "id": "RV-80", "etapa": "E7", "titulo": "Skip rate comparado com a sua média",
+      "regra": "Anote o skip rate de cada Reel e compare com a média dos últimos 10. Não existe benchmark oficial.",
+      "por_que": "O Instagram não publica um skip rate 'bom'; o termômetro é a sua própria tendência.",
+      "como_aplicar": ["Registrar em KPIs 24 h e 7 dias depois."],
+      "como_checar": "Registro preenchido.",
+      "exemplo_openmind": "—",
+      "erro_comum": "Comparar com números de anúncios de outras marcas.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [
+        {"tipo": "web", "url": "https://metricool.com/instagram-reel-analytics/"},
+        {"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-adds-retention-insights-reels/758464/"}
+      ],
+      "liga_com": ["../11-laboratorio/01-kpis-e-metas.md"]
+    },
+    {
+      "id": "RV-81", "etapa": "E7", "titulo": "Gráfico de retenção: ache o segundo da queda",
+      "regra": "Para cada Reel, anote o segundo da maior queda, o que acontecia no vídeo naquele instante e o padrão a evitar no próximo.",
+      "por_que": "A queda mostra exatamente qual cena, fala ou transição fez a pessoa sair.",
+      "como_aplicar": ["Post-mortem em 72 h."],
+      "como_checar": "Post-mortem registrado com o segundo e a causa provável.",
+      "exemplo_openmind": "—",
+      "erro_comum": "Olhar só as views.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://www.socialmediatoday.com/news/instagram-adds-retention-insights-reels/758464/"}],
+      "liga_com": ["../11-laboratorio/02-post-mortem.md"]
+    },
+    {
+      "id": "RV-82", "etapa": "E7", "titulo": "Envios e curtidas por alcance, vídeo a vídeo",
+      "regra": "Meça envios ÷ alcance e curtidas ÷ alcance de cada vídeo e compare por template e por paleta.",
+      "por_que": "São dois dos três sinais de maior peso. Comparar por template mostra quais estilos funcionam e evita repetir só o que 'parece' funcionar.",
+      "como_aplicar": ["Coluna de template e paleta no registro de KPIs."],
+      "como_checar": "Planilha atualizada por template.",
+      "exemplo_openmind": "—",
+      "erro_comum": "Repetir o template que fez sucesso até o perfil ficar igual de novo.",
+      "forca": "plataforma", "eliminatoria": false,
+      "fontes": [{"tipo": "web", "url": "https://buffer.com/resources//instagram-algorithms/"}],
+      "liga_com": ["../11-laboratorio/01-kpis-e-metas.md", "../14-estilo-mestre/11-motor-anti-repeticao.md"]
+    },
+    {
+      "id": "RV-83", "etapa": "E7", "titulo": "Aprendizado vira regra",
+      "regra": "Todo aprendizado confirmado em 2+ vídeos vira uma regra nova neste livro (RV-9x) ou ajusta uma existente, com data e evidência.",
+      "por_que": "O livro é vivo: a conta ensina mais que qualquer referência.",
+      "como_aplicar": ["Adicionar a regra no JSON e rodar o gerador do livro.", "Registrar em Decisões & Changelog."],
+      "como_checar": "A regra nova tem fonte 'dado' com o link do post-mortem.",
+      "exemplo_openmind": "—",
+      "erro_comum": "O aprendizado fica só na cabeça de quem viu.",
+      "forca": "hipotese", "eliminatoria": false,
+      "fontes": [{"tipo": "dono", "nota": "Processo ÓRBITA."}],
+      "liga_com": ["../11-laboratorio/03-testes-e-hall-da-fama.md", "../00-comando/05-decisoes-e-changelog.md"]
+    }
+  ]
+}
