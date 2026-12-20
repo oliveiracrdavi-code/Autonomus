@@ -3,7 +3,7 @@
 > **Módulo:** 00 · Comando · **Status:** 🔵 Base pronta
 > **Para que serve:** a memória oficial da ÓRBITA: o que foi decidido, por quê e quando. Decisão registrada só muda com nova aprovação.
 > **Depende de:** — · **Alimenta:** todos os documentos · [CLAUDE.md](../CLAUDE.md)
-> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-19
+> **Dono(a):** [PREENCHER: nome] · **Última revisão:** 2026-12-20
 
 ---
 
@@ -28,6 +28,12 @@
 | D-015 | 2026-12-19 | **Padrão "nada simples"** é eliminatório no Gate 3, antes do scorecard ([critérios](../14-estilo-mestre/08-padrao-nada-simples.md)) | Garantir na prática a D-014, com metas numéricas medidas nas referências | ✅ Ativa |
 | D-016 | 2026-12-19 | Prompt de toda produção = OM-00 + **OM-06** + formato + brief ([OM-06](../06-fabrica-de-prompts/openmind/OM-06-camada-estilo-mestre.md)) | Levar o estilo para dentro da IA de produção | ✅ Ativa |
 | D-017 | 2026-12-19 | Vídeos de referência passam pelo [Estudo de Vídeo](../ferramentas/estudo-de-video/README.md) (frames a cada 50 ms + transcrição + métricas) e ganham dossiê no molde | Padronizar o aprendizado contínuo com material novo | ✅ Ativa |
+| D-018 | 2026-12-20 | Peças no padrão das referências são renderizadas pelo **motor** ([`ferramentas/motor/`](../ferramentas/motor/README.md): Node + canvas, porta revisada do kit FONTE-008) com estilos de camada de After Effects em todo texto; o render HTML/Playwright fica para peças simples e carrosséis | Os quadros em HTML foram reprovados pelo dono ("horríveis"); o motor reproduz luz, volume, motion blur e 3D no nível do V11 | ✅ Ativa |
+| D-019 | 2026-12-20 | **Auditoria pesada** obrigatória antes do Padrão "nada simples": `auditar.py video` (regras G1–G9 contra o envelope medido em 60 quadros das referências), folha lado a lado, linha do tempo e checklist dedo a dedo ([Auditoria](../ferramentas/auditoria/README.md)) | Pedido explícito do dono: "coloque uma auditoria pesada… preciso que fique no mesmo nível de design das referências" | ✅ Ativa |
+| D-020 | 2026-12-20 | A logo vem **só** dos arquivos oficiais da FONTE-009 recortados com alpha (`assets/marca/logos/`); o Orbe da logo é o Orbe dos vídeos | Pedido do dono ("Use as logos"); acaba com logos redesenhadas ou deformadas | ✅ Ativa |
+| D-021 | 2026-12-20 | Objetos-herói são **3D reais** renderizados no Blender (bpy, Cycles, câmera ortográfica, luz do mundo); ícone chapado não substitui objeto | Lição do kit e do V11: o objeto físico é parte central do "nível" visual | ✅ Ativa |
+| D-022 | 2026-12-20 | A biblioteca de 28 paletas (`paletas.json` v1) e os combos v1/v2 foram **aposentados**. Cor = estilo medido das referências: tela clara neutra, 1 acento pelo assunto (0,3–4,5 % da tela), mundos que mudam com a história ([Sistema de Cores](../14-estilo-mestre/10-sistema-de-cores.md), `combos-de-cor.json` v3.0) | O dono reprovou os combos e pediu "fundo branco e cores conforme o que acontece", como nas referências | ✅ Ativa |
+| D-023 | 2026-12-20 | Referência **visual** = vídeos só de motion (V03, V09, V10, V11, V04B; V04A é híbrido). Vídeos com pessoas = referência de **conteúdo e técnica** (ganchos, roteiro, edição) | Instrução do dono | ✅ Ativa |
 
 ### Modelo para nova decisão
 
@@ -38,6 +44,14 @@
 ---
 
 ## 2. Changelog
+
+### v0.3 — 2026-12-20 · Motor, auditoria pesada, logos oficiais e método do vídeo viral
+- **Motor de render** portado do kit (FONTE-008), revisado e documentado: estilos de camada do AE, motion blur por amostragem, fila dinâmica de workers, retomada (`--pular`), zoom rápido (`fxPasso`), Blender para objetos 3D (teclas, clima de luz por mundo).
+- **Auditoria pesada** (`ferramentas/auditoria/`): envelope medido nas referências por mundo, regras G1–G9, folhas lado a lado e linha do tempo, checklist dedo a dedo, modo recriação.
+- **Logos oficiais** (FONTE-009) recortadas com alpha.
+- **OM-R000**: peça de calibração interna (13 s) feita do zero no motor, auditada e documentada como exemplo resolvido.
+- **Estilo Mestre:** [Método do Vídeo Viral](../14-estilo-mestre/15-metodo-do-video-viral.md) e documentos do DNA.
+- Decisões D-018 a D-023.
 
 ### v0.2 — 2026-12-19 · Estilo Mestre (FONTE-004)
 - **FONTE-004** integrada: 16 gravações de tela de Reels → **10.710 frames** (1 a cada 50 ms), 16 transcrições com tempo por palavra e métricas de ritmo e cor ([Registro](../12-referencias/00-registro-de-fontes.md)).

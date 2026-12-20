@@ -102,8 +102,9 @@
         "css": "#FFFFFF"
       },
       "tela_escura": {
-        "cor": "#000000",
-        "css": "radial-gradient(34% 20% at 50% 50%, ACENTO_50, transparent 72%), #010101"
+        "cor": "#0A0A0B",
+        "css": "radial-gradient(34% 20% at 50% 50%, ACENTO_50, transparent 72%), #0A0A0B",
+        "nota": "o V09 usa preto puro (#000000–#010101); a OpenMind levanta para #0A0A0B: no celular parece o mesmo preto, mas nunca é 0 (lição L02 do kit e regra G2 da auditoria: ≤ 0,5 % do quadro com RGB < 8)"
       },
       "tinta": "#08080A",
       "tinta_clara": "#F2FAF2",

@@ -64,8 +64,24 @@ function build(caixa, pinta, P, m, extraPad = 0) {
   let pad = 2 + extraPad + Math.hypot(ex, ey) + (P.bevel ? P.bevel.size : 0);
   for (const q of sh) pad = Math.max(pad, Math.hypot(q.dx, q.dy) + 3.2 * q.sigma + Math.hypot(ex, ey) + 2);
   const pts = [[l - pad, t - pad], [r + pad, t - pad], [l - pad, b + pad], [r + pad, b + pad]].map(([u, v]) => [m.a * u + m.c * v + m.e, m.b * u + m.d * v + m.f]);
-  const X0 = Math.floor(Math.min(...pts.map(p => p[0]))), Y0 = Math.floor(Math.min(...pts.map(p => p[1])));
-  const X1 = Math.ceil(Math.max(...pts.map(p => p[0]))), Y1 = Math.ceil(Math.max(...pts.map(p => p[1])));
+  let X0 = Math.floor(Math.min(...pts.map(p => p[0]))), Y0 = Math.floor(Math.min(...pts.map(p => p[1])));
+  let X1 = Math.ceil(Math.max(...pts.map(p => p[0]))), Y1 = Math.ceil(Math.max(...pts.map(p => p[1])));
+  // camada gigante (mergulho de câmera, zoom de 10×): constrói só a parte que pode aparecer na tela, com margem para
+  // sombra, extrusão, bisel e desfoque. Como o AE, que só calcula a região visível da composição. Sem isto, um único
+  // quadro do mergulho guardava ~4 GB de bitmaps no cache e o sistema matava o processo (OOM real na OM-R000).
+  const cheia = [X0, Y0, X1, Y1];
+  let recorte = false, M = 0;
+  if (m.clip) {
+    const vw = m.clip[2] - m.clip[0], vh = m.clip[3] - m.clip[1];
+    if ((X1 - X0) * (Y1 - Y0) > 2.5 * vw * vh) {
+      M = Math.ceil(pad * scl + scl * (2 * (P.bevel ? P.bevel.size : 0) + 3 + 3.2 * (P.blur || 0)) + 8);
+      const nx0 = Math.max(X0, Math.floor(m.clip[0] - M)), ny0 = Math.max(Y0, Math.floor(m.clip[1] - M));
+      const nx1 = Math.min(X1, Math.ceil(m.clip[2] + M)), ny1 = Math.min(Y1, Math.ceil(m.clip[3] + M));
+      recorte = true;
+      if (nx1 <= nx0 || ny1 <= ny0) return { x0: 0, y0: 0, w: 1, h: 1, shadow: null, face: null, cheia, got: [0, 0, 0, 0], M, recorte };
+      X0 = nx0; Y0 = ny0; X1 = nx1; Y1 = ny1;
+    }
+  }
   const DW = Math.max(1, X1 - X0), DH = Math.max(1, Y1 - Y0), Wd = DW * ss, Hd = DH * ss, N = Wd * Hd;
   if (N > 40e6) throw new Error('aefx: camada grande demais (escala/opacidade ~0 vindas de back/elastic? use limiar > 1e-3)');
   const mc = createCanvas(Wd, Hd), g = mc.getContext('2d');
@@ -101,7 +117,11 @@ function build(caixa, pinta, P, m, extraPad = 0) {
     }
     if (B.soften > 0.05) { hi = gauss(hi, Wd, Hd, B.soften * R); lo = gauss(lo, Wd, Hd, B.soften * R); }
   }
-  const fcan = createCanvas(Wd, Hd), fg = fcan.getContext('2d'), fim = fg.createImageData(Wd, Hd), fd = fim.data;
+  // a face vai direto para ImageData (sem canvas intermediário): na @napi-rs/canvas um canvas que recebeu drawImage de
+  // outro canvas SEGURA o bitmap de origem; a face supersamplada (3×3 = 9× maior) ficava presa em cada camada do cache
+  // (medido: 40 faces de 600×300 seguravam 260 MB em vez de 29 MB). Com putImageData não há referência presa.
+  const face = createCanvas(DW, DH), qf = face.getContext('2d');
+  const fimF = qf.createImageData(DW, DH), fd = ss === 1 ? fimF.data : new Uint8ClampedArray(N * 4);
   const Hc = P.bevel ? P.bevel.hi : null, Sc = P.bevel ? P.bevel.sh : null, Ce = P.ext ? P.ext.col : [0, 0, 0];
   for (let yy = 0; yy < Hd; yy++) {
     const tt = Math.max(0, Math.min(1, (yy - tY) / Math.max(1, bY - tY)));
@@ -120,8 +140,18 @@ function build(caixa, pinta, P, m, extraPad = 0) {
       fd[o4 + 3] = c255(al * 255);
     }
   }
-  fg.putImageData(fim, 0, 0);
-  const face = createCanvas(DW, DH); { const q = face.getContext('2d'); q.imageSmoothingQuality = 'high'; q.drawImage(fcan, 0, 0, DW, DH); }
+  if (ss > 1) {   // resolve do supersampling: média ss×ss com alfa pré-multiplicado (caixa exata, sem viés de cor na borda)
+    const od = fimF.data, s2 = ss * ss;
+    for (let y = 0; y < DH; y++) for (let x = 0; x < DW; x++) {
+      let A = 0, R = 0, G = 0, B = 0;
+      for (let v = 0; v < ss; v++) {
+        let i = ((y * ss + v) * Wd + x * ss) * 4;
+        for (let u = 0; u < ss; u++, i += 4) { const al = fd[i + 3]; if (al) { A += al; R += fd[i] * al; G += fd[i + 1] * al; B += fd[i + 2] * al; } }
+      }
+      if (A > 0) { const o = (y * DW + x) * 4; od[o] = R / A; od[o + 1] = G / A; od[o + 2] = B / A; od[o + 3] = A / s2; }
+    }
+  }
+  qf.putImageData(fimF, 0, 0);
   let shadow = null;
   if (sh.length) {
     const SIL = new Float32Array(N); for (let i = 0; i < N; i++) SIL[i] = Math.max(A[i], Ex ? Ex[i] : 0);
@@ -136,27 +166,76 @@ function build(caixa, pinta, P, m, extraPad = 0) {
       return [c, q.mode || 'source-over'];
     });
   }
-  return { x0: X0, y0: Y0, w: DW, h: DH, shadow, face };
+  return { x0: X0, y0: Y0, w: DW, h: DH, shadow, face, cheia, got: [X0, Y0, X1, Y1], M, recorte };
 }
+// cache LRU com orçamento em BYTES (não em número de camadas): uma camada do mergulho pesa 100× uma legenda
 const CACHE = new Map();
+let BYTES = 0;
+const ORCAMENTO = 600e6;   // por processo; com 4 workers ≈ 2,4 GB de cache no total
+function guardar(key, L) {
+  const p = L.face ? L.w * L.h * 4 * (1 + (L.shadow ? L.shadow.length : 0)) : 64;
+  L._p = p;
+  if (p > ORCAMENTO * 0.3) return;   // grande demais para guardar: usa neste quadro e descarta
+  const v = CACHE.get(key); if (v) { BYTES -= v._p; CACHE.delete(key); }
+  CACHE.set(key, L); BYTES += p;
+  while ((BYTES > ORCAMENTO || CACHE.size > 400) && CACHE.size > 1) {
+    const [k0, L0] = CACHE.entries().next().value; CACHE.delete(k0); BYTES -= L0._p;
+  }
+}
+// a camada guardada serve para esta vista? (camada inteira: sempre; recortada: só se cobre a parte visível + margem)
+function serve(L, vis) {
+  if (!L.recorte) return true;
+  const [X0, Y0, X1, Y1] = L.cheia, M = L.M;
+  const nx0 = Math.max(X0, vis[0] - M), ny0 = Math.max(Y0, vis[1] - M), nx1 = Math.min(X1, vis[2] + M), ny1 = Math.min(Y1, vis[3] + M);
+  if (nx1 <= nx0 || ny1 <= ny0) return true;   // nada da camada aparece
+  const g = L.got;
+  return nx0 >= g[0] && ny0 >= g[1] && nx1 <= g[2] && ny1 <= g[3];
+}
 function compor(ctx, L, o, F) {
-  const m = ctx.getTransform(), ox = Math.floor(m.e), oy = Math.floor(m.f);
-  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  if (!L.face) return;   // camada recortada fora da tela
+  const m = ctx.getTransform();
+  ctx.save();
+  if (L.k && Math.abs(L.k - 1) > 1e-6) {
+    // camada feita numa escala vizinha (zoom rápido): reaproveita o bitmap do estilo com escala k (como o AE faz com
+    // estilos de camada: calculados na resolução da camada e depois transformados)
+    ctx.setTransform(L.k, 0, 0, L.k, m.e - L.k * L.eb, m.f - L.k * L.fb);
+  } else {
+    ctx.setTransform(1, 0, 0, 1, Math.floor(m.e), Math.floor(m.f));
+  }
   ctx.globalAlpha *= (o.alpha ?? 1);
   const bl = o.blur || 0;
-  if (bl > 0.02) F.rawFilter(ctx, `blur(${(bl * Math.hypot(m.a, m.b)).toFixed(3)}px)`);
-  if (L.shadow && !o.noShadow) for (const [c, mode] of L.shadow) { ctx.globalCompositeOperation = mode; ctx.drawImage(c, L.x0 + ox, L.y0 + oy); }
+  if (bl > 0.02) F.rawFilter(ctx, `blur(${(bl * Math.hypot(m.a, m.b) / (L.k || 1)).toFixed(3)}px)`);
+  if (L.shadow && !o.noShadow) for (const [c, mode] of L.shadow) { ctx.globalCompositeOperation = mode; ctx.drawImage(c, L.x0, L.y0); }
   ctx.globalCompositeOperation = 'source-over';
-  if (!o.shadowOnly) ctx.drawImage(L.face, L.x0 + ox, L.y0 + oy);
+  if (!o.shadowOnly) ctx.drawImage(L.face, L.x0, L.y0);
   ctx.restore();
 }
+let PASSO = 0;   // 0 = exato (padrão). > 0 = zoom rápido: escala quantizada em passos log de (1 + PASSO) e bitmap reescalado
+function fxPasso(v) { PASSO = v || 0; }
 function obter(chave, ctx, fazer) {
   const m = ctx.getTransform();
   const fx = m.e - Math.floor(m.e), fy = m.f - Math.floor(m.f), q = v => Math.round(v * 4) / 4;
-  const key = JSON.stringify([chave, +m.a.toFixed(4), +m.b.toFixed(4), +m.c.toFixed(4), +m.d.toFixed(4), q(fx), q(fy)]);
+  let a = m.a, b = m.b, c = m.c, d = m.d, k = 1;
+  if (PASSO > 0) {
+    const s = Math.hypot(m.a, m.b), lp = Math.log(1 + PASSO), sq = Math.exp(Math.round(Math.log(s) / lp) * lp);
+    k = s / sq; a /= k; b /= k; c /= k; d /= k;
+  }
+  const qs = v => Math.round(v * 500) / 500;   // escala/rotação em passos de 0,002: zoom lento de câmera não reconstrói o estilo a cada amostra
+  const key = JSON.stringify([chave, qs(a), qs(b), qs(c), qs(d), PASSO > 0 ? 0 : q(fx), PASSO > 0 ? 0 : q(fy)]);
+  // janela visível no espaço em que a camada é construída (o compor desenha em floor(e,f), ou com escala k no modo passo)
+  const W = ctx.canvas ? ctx.canvas.width : 1080, H = ctx.canvas ? ctx.canvas.height : 1920;
+  const ox = PASSO > 0 ? m.e : Math.floor(m.e), oy = PASSO > 0 ? m.f : Math.floor(m.f), kk = PASSO > 0 ? k : 1;
+  const vis = [-ox / kk, -oy / kk, (W - ox) / kk, (H - oy) / kk];
   let L = CACHE.get(key);
-  if (!L) { L = fazer({ a: m.a, b: m.b, c: m.c, d: m.d, e: q(fx), f: q(fy) }); if (CACHE.size > 160) CACHE.delete(CACHE.keys().next().value); CACHE.set(key, L); }
-  return L;
+  if (L && !serve(L, vis)) L = null;
+  if (L) { CACHE.delete(key); CACHE.set(key, L); }   // LRU: usada agora vai para o fim da fila
+  else {
+    const eb = PASSO > 0 ? 0 : q(fx), fb = PASSO > 0 ? 0 : q(fy), folga = 160 / kk;
+    L = fazer({ a, b, c, d, e: eb, f: fb, clip: [vis[0] - folga, vis[1] - folga, vis[2] + folga, vis[3] + folga] });
+    L.eb = eb; L.fb = fb;
+    guardar(key, L);
+  }
+  return Object.assign({}, L, { k });
 }
 function drawText(ctx, s, x, y, o, P, F) {
   const L = obter(['t', s, x, y, o.size, o.weight, o.fam, o.ls, o.italic, o.stroke, o.align, o.base, P], ctx, m => {
@@ -171,4 +250,6 @@ function drawShape(ctx, chave, caixa, pathFn, P, o, F) {
   const L = obter(['s', chave, caixa, P], ctx, m => build(caixa, g => { g.beginPath(); pathFn(g); g.fill(o.regra || 'nonzero'); }, P, m));
   compor(ctx, L, o, F);
 }
-module.exports = { drawText, drawShape, build, gauss };
+function estado() { return { camadas: CACHE.size, mb: Math.round(BYTES / 1e6) }; }
+function limparCache() { CACHE.clear(); BYTES = 0; }
+module.exports = { drawText, drawShape, build, gauss, fxPasso, estado, limparCache };

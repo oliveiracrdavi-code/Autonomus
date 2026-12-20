@@ -88,6 +88,8 @@ def coletar(filtro):
     if not BASE.is_dir():
         return docs
     for caminho in sorted(BASE.rglob("*.md")):
+        if "node_modules" in caminho.parts:  # dependências de terceiros (motor, style-frames) não são documentos da ÓRBITA
+            continue
         rel = caminho.relative_to(BASE)
         if any(parte.startswith(".") for parte in rel.parts):
             continue

@@ -1,7 +1,8 @@
 // Motor ÓRBITA · render.js: renderiza um projeto de cenas em PNG (e MP4), com motion blur por amostragem do obturador.
 // Porta generalizada do render.js do kit do dono (FONTE-008).
 //
-// uso: node render.js --projeto DIR [--frames 0-89,120] [--out DIR] [--escala 1|2] [--workers 4] [--mp4 ARQ.mp4]
+// uso: node render.js --projeto DIR [--frames 0-89,120] [--out DIR] [--escala 1|2] [--workers 4] [--mp4 ARQ.mp4] [--pular 1]
+//   --pular 1 = retoma: não refaz quadros cujo PNG já existe
 //   DIR/projeto.json  { "nome", "fps": 30, "total": N, "grao": 0.03 }
 //   DIR/cenas/*.js    module.exports = { from, to, mb, shutter, z, preload(L, dir), draw(ctx, f, n, L) }
 //   espaço de desenho = 1080 x 1920 (quadro nativo). --escala 2 = master 2160 x 3840.
@@ -22,13 +23,16 @@ const NW = +(args.workers || 1);
 
 if (NW > 1 && args.worker === undefined) {          // coordenador: divide os quadros entre processos e junta o MP4
   fs.mkdirSync(OUT, { recursive: true });
+  var FILA = path.join(OUT, `.fila-${process.pid}`); fs.mkdirSync(FILA, { recursive: true });
   const t0 = Date.now(); let vivos = NW, falhou = false;
   for (let w = 0; w < NW; w++) {
-    const sub = frames.filter((_, i) => i % NW === w); if (!sub.length) { vivos--; continue; }
-    const p = spawn(process.execPath, [__filename, '--projeto', DIR, '--frames', sub.join(','), '--out', OUT, '--escala', String(ESC), '--worker', String(w)], { stdio: ['ignore', 'inherit', 'inherit'] });
+    // fila dinâmica: todos os workers recebem a lista inteira e reservam quadro a quadro (arquivo .trava criado com 'wx'),
+    // assim um trecho pesado (mergulho, chicote) não deixa os outros núcleos parados
+    const p = spawn(process.execPath, ['--expose-gc', __filename, '--projeto', DIR, '--frames', String(args.frames || `0-${TOTAL - 1}`), '--out', OUT, '--escala', String(ESC), '--worker', String(w), '--fila', FILA].concat(args.pular ? ['--pular', '1'] : []), { stdio: ['ignore', 'inherit', 'inherit'], env: Object.assign({}, process.env, { MALLOC_ARENA_MAX: '2', MALLOC_MMAP_THRESHOLD_: '131072', MALLOC_TRIM_THRESHOLD_: '131072' }) });   // blocos grandes via mmap: memória volta ao sistema ao liberar
     p.on('exit', code => { if (code) falhou = true; if (--vivos === 0) fim(); });
   }
   function fim() {
+    fs.rmSync(FILA, { recursive: true, force: true });
     console.log(`[render] ${frames.length} quadros em ${((Date.now() - t0) / 1000).toFixed(1)} s${falhou ? ' (COM FALHAS: confira os logs)' : ''}`);
     if (args.mp4 && !falhou) mp4();
   }
@@ -55,7 +59,13 @@ function drawAt(ctx, n) {
 const ativo = (s, n) => n >= s.from && n < s.to;
 function mbSamples(n) { let m = 1; for (const s of cenas) if (ativo(s, n)) m = Math.max(m, typeof s.mb === 'function' ? s.mb(n - s.from) : (s.mb || 1)); return m; }
 function shutterAt(n) { let v = 0.5; for (const s of cenas) if (ativo(s, n) && s.shutter) v = Math.max(v, typeof s.shutter === 'function' ? s.shutter(n - s.from) : s.shutter); return v; }
-function renderFrame(n) {
+// A @napi-rs/canvas só devolve a memória nativa (ImageData, bitmaps do Skia) quando o coletor do V8 roda E o loop de
+// eventos gira (finalizadores adiados). Um quadro com 22 amostras de motion blur é síncrono: sem "respirar", as
+// construções de estilo de camada empilhavam ~4 GB por worker e o sistema matava os processos (OOM real na OM-R000).
+// Medido: 120 getImageData de 1080×1920 sem respirar = +1 GB; com respira() a cada lote = estável.
+const gcNativo = global.gc || (() => { try { require('v8').setFlagsFromString('--expose_gc'); return require('vm').runInNewContext('gc'); } catch (e) { return null; } })();
+async function respira() { if (gcNativo) gcNativo(); await new Promise(r => setImmediate(r)); }
+async function renderFrame(n) {
   L.curFrame = n;
   const S = mbSamples(n);
   if (S <= 1) drawAt(mctx, n);
@@ -66,6 +76,7 @@ function renderFrame(n) {
       drawAt(tctx, Math.max(0, n + off));                        // sem amostras antes do quadro 0
       mctx.setTransform(1, 0, 0, 1, 0, 0); mctx.filter = 'none'; mctx.globalCompositeOperation = 'source-over';
       mctx.globalAlpha = 1 / (i + 1); mctx.drawImage(tmp, 0, 0);
+      await respira();
     }
     mctx.globalAlpha = 1;
   }
@@ -77,8 +88,13 @@ function renderFrame(n) {
   fs.mkdirSync(OUT, { recursive: true });
   const t0 = Date.now();
   for (const n of frames) {
-    const c = renderFrame(n);
-    fs.writeFileSync(path.join(OUT, `r_${String(n).padStart(4, '0')}.png`), await c.encode('png'));
+    const arq = path.join(OUT, `r_${String(n).padStart(4, '0')}.png`);
+    if (args.pular && fs.existsSync(arq)) continue;
+    if (args.fila) { try { fs.closeSync(fs.openSync(path.join(args.fila, `${n}.trava`), 'wx')); } catch (e) { continue; } }
+    const c = await renderFrame(n);
+    fs.writeFileSync(arq + '.tmp', await c.encode('png')); fs.renameSync(arq + '.tmp', arq);   // nunca deixa PNG pela metade
+    await respira();
+    if (process.env.ORBITA_MEMLOG) { const u = process.memoryUsage(); const fx = require('./aefx.js').estado(); console.log(`[mem] q${n} rss ${(u.rss / 1e6) | 0} MB · heap ${(u.heapUsed / 1e6) | 0} · ext ${(u.external / 1e6) | 0} · ab ${(u.arrayBuffers / 1e6) | 0} · cache aefx ${fx.camadas} camadas / ${fx.mb} MB`); }
   }
   if (args.worker === undefined) {
     console.log(`[render] ${frames.length} quadros em ${((Date.now() - t0) / 1000).toFixed(1)} s → ${OUT}`);

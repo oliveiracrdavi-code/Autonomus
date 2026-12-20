@@ -5,8 +5,25 @@
 // escala/opacidade vindas de back/elastic usam limiar > 1e-3; cortes secos com fronteira em n,5.
 const { createCanvas, GlobalFonts, loadImage, Path2D } = require('@napi-rs/canvas');
 const fs = require('fs'), path = require('path');
-for (const dir of ['/usr/share/fonts/opentype/inter', path.join(__dirname, 'fontes')]) {
-  if (fs.existsSync(dir) && !GlobalFonts.has('Inter Display')) GlobalFonts.loadFontsFromDir(dir);
+// fontes: Inter e Inter Display do sistema + as famílias OFL do repositório (fontes/<família>/*.woff2, ver fontes/README.md),
+// registradas com o nome da família para o CSS de fonte funcionar ("800 120px Montserrat")
+const SISTEMA = '/usr/share/fonts/opentype/inter';
+if (fs.existsSync(SISTEMA) && !GlobalFonts.has('Inter Display')) GlobalFonts.loadFontsFromDir(SISTEMA);
+// Cada arquivo vira um apelido único ("OM montserrat 800", "OM montserrat 700i"): a @napi-rs/canvas 1.2 NÃO casa o peso
+// quando várias variantes dividem o mesmo nome (medido: Montserrat 400 e 800 saíam idênticas). L.font() escolhe o
+// arquivo do peso mais próximo, como o CSS faria. Use sempre L.font() (nunca ctx.font escrito à mão) com essas famílias.
+const NOMES = { 'montserrat': 'Montserrat', 'inter-tight': 'Inter Tight', 'instrument-serif': 'Instrument Serif', 'archivo-black': 'Archivo Black', 'bricolage-grotesque': 'Bricolage Grotesque' };
+const PASTA_FONTES = path.join(__dirname, 'fontes'), VARIANTES = {};
+if (fs.existsSync(PASTA_FONTES)) for (const fam of fs.readdirSync(PASTA_FONTES)) {
+  const d = path.join(PASTA_FONTES, fam);
+  if (!fs.statSync(d).isDirectory()) continue;
+  for (const f of fs.readdirSync(d)) {
+    const m = f.match(/-(\d{3})-(normal|italic)\.(woff2?|ttf|otf)$/i);
+    if (!m) continue;
+    const alias = `OM ${fam} ${m[1]}${m[2] === 'italic' ? 'i' : ''}`;
+    if (!GlobalFonts.has(alias)) GlobalFonts.registerFromPath(path.join(d, f), alias);
+    (VARIANTES[NOMES[fam] || fam] = VARIANTES[NOMES[fam] || fam] || []).push({ w: +m[1], it: m[2] === 'italic', alias });
+  }
 }
 const W = 1080, H = 1920;
 
@@ -49,6 +66,12 @@ function mola(t, { freq = 2.2, amort = 0.55 } = {}) {
   return 1 - Math.exp(-z * w * t) * Math.cos(w * Math.sqrt(1 - z * z) * t);
 }
 function font(size, weight = 600, fam = 'Inter Display', italic = false) {
+  const vs = VARIANTES[fam];
+  if (vs) {   // família do repositório: arquivo do peso mais próximo (itálico real quando existe; senão, inclinação sintética)
+    let best = vs[0], bd = Infinity;
+    for (const v of vs) { const dd = Math.abs(v.w - weight) + (v.it !== !!italic ? 1000 : 0); if (dd < bd) { bd = dd; best = v; } }
+    return `${italic && !best.it ? 'italic ' : ''}${size}px "${best.alias}"`;
+  }
   return `${italic ? 'italic ' : ''}${weight} ${size}px "${fam}"`;
 }
 
@@ -110,6 +133,8 @@ function shape(ctx, chave, caixa, pathFn, P, o = {}) {
   if (!_FX) _FX = require('./aefx.js');
   _FX.drawShape(ctx, chave, caixa, pathFn, P, o, module.exports);
 }
+// zoom rápido de câmera: estilos de camada reaproveitados entre escalas vizinhas (0 = exato; 0,03 = passos de 3 %)
+function fxPasso(v) { if (!_FX) _FX = require('./aefx.js'); _FX.fxPasso(v); }
 function measure(ctx, s, o = {}) {
   ctx.save(); ctx.font = font(o.size || 40, o.weight || 600, o.fam || 'Inter Display', o.italic);
   ctx.letterSpacing = ((o.ls ?? -0.03) * (o.size || 40)) + 'px';
@@ -139,7 +164,7 @@ function vignette(ctx, k = 1) {
 function bgLight(ctx, o = {}) {
   const P = o.P ?? 89.7, px = o.px ?? 89.7, py = o.py ?? 10;
   ctx.save();
-  ctx.fillStyle = o.base || '#f4f4f5'; ctx.fillRect(-8, -8, W + 16, H + 16);
+  const b = o.base || '#f4f4f5'; ctx.fillStyle = Array.isArray(b) ? `rgb(${b.map(Math.round).join(',')})` : b; ctx.fillRect(-8, -8, W + 16, H + 16);
   if (P > 6 && o.dot !== null) {
     ctx.fillStyle = o.dot || 'rgba(150,150,154,0.55)';
     const r = o.r ?? Math.max(1.1, 1.73 * Math.sqrt(P / 89.7));
@@ -161,7 +186,7 @@ function pontos(ctx, o = {}) {
 // fundo escuro tingido: base + luzes (gaussianas elípticas em 'lighter') + vinheta forte. Nunca preto absoluto.
 function bgDark(ctx, o = {}) {
   ctx.save();
-  ctx.fillStyle = o.base || 'rgb(6,9,22)'; ctx.fillRect(-8, -8, W + 16, H + 16);
+  const b = o.base || 'rgb(6,9,22)'; ctx.fillStyle = Array.isArray(b) ? `rgb(${b.map(Math.round).join(',')})` : b; ctx.fillRect(-8, -8, W + 16, H + 16);
   for (const l of (o.luzes || [])) halo(ctx, l.x, l.y, l.rx, l.ry ?? l.rx, l.cor, l.a ?? 1, 'lighter');
   if (o.vig !== 0) { vignette(ctx, 1); vignette(ctx, (o.vig ?? 1) * 0.8); }
   ctx.restore();
@@ -263,6 +288,6 @@ function layer(ctx, opt, fn) {
 }
 module.exports = {
   createCanvas, GlobalFonts, loadImage, Path2D, W, H, clamp, lerp, E, kf, mola, font, text, shape, measure, largura,
-  estilo, escalarP, recolorir, rgb, bgLight, pontos, bgDark, vignette, halo, contato, grain, rrect, camera, img, I, tabAt, layer,
+  estilo, escalarP, recolorir, rgb, bgLight, pontos, fxPasso, bgDark, vignette, halo, contato, grain, rrect, camera, img, I, tabAt, layer,
   setBase, rawFilter, get base() { return _base; },
 };

@@ -35,9 +35,9 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 
 | Tempo (s) | Fala (dublagem PT-BR, fiel, corrigida) | Texto original na tela (EN) | Observação (ênfase, pausa, tom) |
 |---|---|---|---|
-| 0,00–0,30 | *(silêncio)* | (dentro do mockup) HERE IS MY INTRODUCTION | teaser mudo: um frame do vídeo antigo, que volta em 4,35 s |
+| 0,00–0,30 | *(silêncio)* | (dentro do mockup) HERE IS MY INTRODUCTION | abertura muda (teaser ou capa `[VERIFICAR]`, §5): um frame do vídeo antigo, que volta em 4,35 s |
 | 0,30–1,54 | "Então, vamos tentar de novo." | So · Lets try this again | tom casual de confissão; "So" sozinho funciona como respiração |
-| 1,76–6,22 | "Meu nome é Zack [?], e a última vez que me apresentei aqui, eu disse que ensinaria tudo a vocês." | My Name is Zache · and last time I introduced my self on here · (no celular) I said I'd teach you everything | o Whisper ouviu "Zack" (p = 0,35) e a tela escreve "Zache"; "teach you everything" aparece como legenda do post antigo |
+| 1,76–6,22 | "Meu nome é [nome], e a última vez que me apresentei aqui, eu disse que ensinaria tudo a vocês." | My Name is [nome] · and last time I introduced my self on here · (no celular) I said I'd teach you everything | o nome próprio dito e escrito na tela fica como [nome] neste dossiê (o crédito é o @); "teach you everything" aparece como legenda do post antigo |
 | 6,42–10,32 | "Ângulos de câmera, efeitos, transições, iluminação e muito mais." | Camera Angles · VFX · Transitions · Lighting · and more... | lista falada = 4 pílulas + 1 ("and more...") |
 | 10,50–13,80 | "Eu disse para ficarem ligados, mas depois desapareci por mais de um ano." | I said · STAY TUNED · then I DISAPPEARED for over A YEAR | virada; "desapareci" é ilustrado literalmente (o homem some e fica a cadeira) |
 | 13,98–17,22 | "Não porque eu tenha ficado sem ideias, mas porque fiquei sem profundidade." | NOT BECAUSE I ran out of IDEAS → BUT BECAUSE I ran out of DEPTH | antítese; NOT→BUT e IDEAS→DEPTH trocam no mesmo lugar |
@@ -61,7 +61,7 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 | 0,40 | 0,80 | So | palavra isolada (respiro) | S Bold | #F4F2EE | (27,1; 39,7) → encolhe até ≈(12; 33) | caixa 202 | entra no corte (0 ms); **preso ao footage**: encolhe com o zoom-out 0,65–0,80 (150 ms) |
 | 0,75 · 0,85 · 1,10 · 1,15–1,30 | 1,65 | Lets / try / this / again | pilha alinhada à direita, branco e amarelo alternados | S Heavy, entrelinha negativa (≈0,8) | Lets #F1EEED · try #FAE90C · this #F4F0EC · again #F7E40D | Lets (72,4; 44,5) · try (71,1; 51,2) · this (68,6; 55,5) · again (63,3; 62,4) | Lets 303×127 · try 288×162 · this 327×90 (encoberto por "try") · again 429×154 | Lets: corte · try: sobe de baixo com motion blur vertical (≈150 ms) · this: troca seca · again: letra a letra (5 letras em 150 ms ≈ 30 ms/letra) · saída: tinta oliva + desfoque 1,50–1,60 e queda para fora no corte 1,65 |
 | 1,70 | 2,30 | (caixa desenhada à mão nos olhos) | marcação gráfica | traço duplo de marcador | #F2D21C ≈ (amarelo) | (35,6; 44,2) | 170×162, traço ≈6–8 | desenha-se em 100 ms (1,70–1,80), segue o rosto (corner pin), os cantos passam do ponto, some com fade 2,20–2,30 |
-| 1,75 · 1,80 · 1,90 · 1,95–2,15 | 2,35 | My Name is / Zache | nome | S Heavy; "My Name is" com gradiente vertical branco→cinza-claro | My Name is #F1F2ED · Zache #F8E60E | My Name is (69,7; 41,7), cortado na borda direita · Zache (66,1; 46,2) | My Name is 450×62 · Zache 392×112 | palavra a palavra (troca seca, 50–100 ms entre palavras) · Zache letra a letra (≈40 ms/letra) · sai no light leak 2,35 |
+| 1,75 · 1,80 · 1,90 · 1,95–2,15 | 2,35 | My Name is / [nome] | nome | S Heavy; "My Name is" com gradiente vertical branco→cinza-claro | My Name is #F1F2ED · [nome] #F8E60E | My Name is (69,7; 41,7), cortado na borda direita · [nome] (66,1; 46,2) | My Name is 450×62 · [nome] 392×112 | palavra a palavra (troca seca, 50–100 ms entre palavras) · [nome] letra a letra (≈40 ms/letra) · sai no light leak 2,35 |
 | 2,55 · 2,75 · 3,05 | 4,35 | and / last / time | pilha à direita | S Heavy | and #FCFBFA · last #FBE90B · time #F6F4F1 | and (72,9; 36,8) · last (72,3; 46,1) · time ≈(80; 40) após o empurrão | and 315×144 · last 304×147 | and: seco · last: cai do topo com blur (150 ms) · time: seco · 3,15–3,35 a pilha inteira desliza para a direita e sai parcialmente do quadro |
 | 3,15–3,35 · 3,35 · 3,55–3,70 · 3,65–3,85 | 4,35 | I / introduced / my self / on here | pilha à esquerda (entra empurrando a anterior) | S Heavy | I #F6F4F1 · introduced #F8E30E · my self #F2EBE2 · on here #F8E00E | I (16,2; 54,3) · introduced (51,0; 53,7) · my self (39,4; 57,2) · on here (39,8; 62,3) | I alt. 100 · introduced 621×110 · my self 395×70 · on here 400×104 | introduced: entra da esquerda com blur horizontal (200 ms) · my self: troca seca · on here: sobe de baixo (200 ms) · saída: corte seco 4,35 |
 | 4,40 · 4,70 · 5,20 | 6,35 | HERE IS / MY / INTRODUCTION | texto do post antigo dentro do mockup | S caixa-alta | #FFFFFF | dentro do celular (≈50; 40) | cresce com o push-in (≈40 → 65) | palavra a palavra; acompanha o push-in do mockup; sai no flash branco 6,35 |
@@ -98,7 +98,7 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 | 37,65 · 38,00–38,45 · 38,50 · 38,65 · 38,75–38,95 · 39,00–39,10 · 39,15 · 39,30 | 39,35 | Comment / "INTRO" / and / I'll / send / you / the / breakdown | CTA, **uma palavra por vez no centro** | S Heavy | Comment #FFFFFF · "INTRO" #F6D612 · you #F5D40F · breakdown #FEFCFD | Comment (50,0; 45,6) · "INTRO" (53,8; 44,6) · breakdown (54,4; 48,0) | Comment 64 · "INTRO" 102 · you 75 · breakdown 87 (710 de largura) | troca seca no centro; "INTRO" fica 450 ms (a palavra mais longa na tela do CTA) |
 
 **Leitura da tabela (regras que saem dela):**
-1. **Cor por papel, não por enfeite.** Na pilha falada, branco carrega a palavra funcional e amarelo-limão (#F9E40C–#FAE90D) carrega a palavra de sentido (try, again, Zache, last, introduced, on here, said, changed, forever, the Travel, here, the start, waited, enough, INTRO). Ideias grandes vão em caixa-alta dourada (#F7C909–#F9CA0A) sobre fundo escuro ou âmbar (#F2AB08–#F6B00A) sobre o mapa. Conectivos vão em serifada branca pequena.
+1. **Cor por papel, não por enfeite.** Na pilha falada, branco carrega a palavra funcional e amarelo-limão (#F9E40C–#FAE90D) carrega a palavra de sentido (try, again, [nome], last, introduced, on here, said, changed, forever, the Travel, here, the start, waited, enough, INTRO). Ideias grandes vão em caixa-alta dourada (#F7C909–#F9CA0A) sobre fundo escuro ou âmbar (#F2AB08–#F6B00A) sobre o mapa. Conectivos vão em serifada branca pequena.
 2. **A mesma posição nunca dura.** A pilha pula da direita (Lets try…) para a esquerda (I introduced…), para o centro (lock-ups), para o topo e a base (DISAPPEARED/A YEAR), para dentro de objetos (pasta, cartões).
 3. **Texto que sai do quadro de propósito:** "My Name is", "said" e a pilha "and last time" vazam pela borda direita. Isso é escolha (energia), não erro de margem.
 
@@ -108,10 +108,10 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 
 | # | Início–fim (s) | Duração | O que se vê | Texto | Movimento | Transição de saída | Som |
 |---|---|---|---|---|---|---|---|
-| 1 | 0,00–0,30 | 0,30 | **Teaser:** mockup de celular (moldura preta arredondada) sobre cinza-claro #EFF0F4, tocando o post antigo | HERE IS MY INTRODUCTION | parado | light leak âmbar 0,30–0,35 (2 frames) | silêncio |
+| 1 | 0,00–0,30 | 0,30 | **Abertura (teaser ou capa `[VERIFICAR]`):** mockup de celular (moldura preta arredondada) sobre cinza-claro #EFF0F4, tocando o post antigo | HERE IS MY INTRODUCTION | parado | light leak âmbar 0,30–0,35 (2 frames) | silêncio |
 | 2 | 0,40–0,75 | 0,35 | Plano médio-curto do criador; parede escura (#231F1C) com arte em zigue-zague de neon branco | So | leve drift | **zoom-out com blur** 0,65–0,80 (o texto encolhe junto) | voz entra em 0,30; whoosh no leak `[VERIFICAR]` |
 | 3 | 0,75–1,65 | 0,90 | Plano médio: mesa de madeira com livro aberto em primeiro plano, mesma parede | Lets try this again | parado | **tinta oliva + desfoque** 1,50–1,60 → corte | voz |
-| 4 | 1,65–2,35 | 0,70 | **Janela quase quadrada** (barras pretas acima e abaixo; imagem útil y ≈ 375–1372 px, ≈1,1:1). Close do rosto colorido sobre fundo dessaturado, com **disco escuro atrás da cabeça** | My Name is Zache + caixa amarela nos olhos | push lento | light leak 2,35–2,50 (4 frames, pico em 2,40) | voz; queimado `[VERIFICAR]` |
+| 4 | 1,65–2,35 | 0,70 | **Janela quase quadrada** (barras pretas acima e abaixo; imagem útil y ≈ 375–1372 px, ≈1,1:1). Close do rosto colorido sobre fundo dessaturado, com **disco escuro atrás da cabeça** | My Name is [nome] + caixa amarela nos olhos | push lento | light leak 2,35–2,50 (4 frames, pico em 2,40) | voz; queimado `[VERIFICAR]` |
 | 5 | 2,50–4,35 | 1,85 | Plano médio, mesa e livro | and last time → I introduced my self on here | a pilha 1 desliza para a direita (3,15–3,35) | corte seco | voz |
 | 6 | 4,35–6,35 | 2,00 | Fundo branco #EFF0F4; o **mockup de celular cai do topo** desfocado e faz **push-in 1,00→1,61×** descendo (centro y 704→896 px) | (no celular) HERE IS MY INTRODUCTION + legendas | push-in ease-in-out, mais rápido em 5,0–5,4 | **flash branco de 1 frame** (6,35) | voz |
 | 7 | 6,40–10,35 | 3,95 | **Mapa antigo de pergaminho desfocado** ("EUROPE" serifada, letras espaçadas). A câmera voa por uma **linha de rota vermelha** e passa por 4 cartões de foto (squircle, borda branca fina, sombra, leve perspectiva) com pílulas brancas; no fim, uma pílula maior | Camera Angles (6,40) · VFX (7,20) · Transitions (7,95) · Lighting (8,90) · and more... (9,80) | voo 2.5D; cada cartão fica 0,65–0,90 s e sai com whip blur | light leak 10,35–10,45 | trilha com notas sustentadas (6,4–11 s) |
@@ -136,7 +136,7 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 
 | Fatia (s) | O que acontece |
 |---|---|
-| 0,0–0,1 | Teaser mudo: mockup de celular sobre cinza-claro tocando "HERE IS MY INTRODUCTION" (é o frame que só volta em ≈5,2 s). Quebra de padrão: parece outro vídeo. |
+| 0,0–0,1 | Abertura muda (teaser ou capa `[VERIFICAR]`): mockup de celular sobre cinza-claro tocando "HERE IS MY INTRODUCTION" (é o frame que só volta em ≈5,2 s). Quebra de padrão: parece outro vídeo. |
 | 0,1–0,2 | Igual (ainda mudo). |
 | 0,2–0,3 | Igual; começa a **luz quente** nas bordas. |
 | 0,3–0,4 | **Light leak** amarelo-branco toma o quadro (#FDF785 → #F8BB58); a voz entra ("Então…") em 0,30. |
@@ -155,9 +155,9 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 | 1,6–1,7 | Corte para o **close em janela quase quadrada**; o texto antigo cai; começa a **caixa amarela desenhada** nos olhos (1,70). |
 | 1,7–1,8 | **"My"** (1,75), **"Name"** (1,80); a caixa se completa. |
 | 1,8–1,9 | A caixa acompanha o rosto (corner pin). |
-| 1,9–2,0 | **"is"** (1,90); começa **"Zache"** letra a letra (1,95). |
+| 1,9–2,0 | **"is"** (1,90); começa **"[nome]"** letra a letra (1,95). |
 | 2,0–2,1 | "Zac…". |
-| 2,1–2,2 | "Zache" completo (2,15). |
+| 2,1–2,2 | "[nome]" completo (2,15). |
 | 2,2–2,3 | A caixa amarela some em fade. |
 | 2,3–2,4 | **Light leak** de 4 frames (início 2,35, pico 2,40). |
 | 2,4–2,5 | Laranja #F05C32 sobre o plano novo; bloco escuro residual. |
@@ -167,8 +167,10 @@ Fala = dublagem por IA em PT-BR (Whisper large-v3-turbo, corrigida pelo texto da
 | 2,8–2,9 | "last" assenta. |
 | 2,9–3,0 | Prepara "time" (3,05). |
 
-**O que para o polegar:** (1) o teaser com outro "vídeo" dentro de um celular, que parece um erro e faz a pessoa ficar para entender; (2) o **flash quente** em 0,3 s; (3) a frase "Lets try this again", que implica um fracasso anterior e gera curiosidade ("de novo por quê?"); (4) o rosto **marcado à mão** em 1,7 s; (5) **≈19 eventos visuais em 3 s (6,3 por segundo)**, contra 3,96 por segundo no resto do vídeo. O gancho é a parte mais densa.
+**O que para o polegar:** (1) a abertura com outro "vídeo" dentro de um celular, que parece um erro e faz a pessoa ficar para entender; (2) o **flash quente** em 0,3 s; (3) a frase "Lets try this again", que implica um fracasso anterior e gera curiosidade ("de novo por quê?"); (4) o rosto **marcado à mão** em 1,7 s; (5) **≈19 eventos visuais em 3 s (6,3 por segundo)**, contra 3,96 por segundo no resto do vídeo. O gancho é a parte mais densa.
 **Tempo até a 1ª palavra:** 0,30 s (voz) · **até o 1º texto:** 0,00 s (texto do post antigo no mockup) e 0,40 s (o primeiro texto gráfico, "So").
+
+> **Capa ou teaser? `[VERIFICAR]`** O quadro de 0,00–0,30 s é o mockup com o post antigo, que volta no corpo do vídeo (≈ 4,35–5,2 s). Medição quadro a quadro (diferença média de luma entre quadros de 50 ms): de 0,00 a 0,15 s os quadros são quase idênticos (0,3–0,6 níveis, ruído de compressão); em 0,20 s há uma mudança pequena (6,8 níveis: a luz quente começa nas bordas); em 0,30 s entra o light leak (84,7 níveis). Há duas hipóteses. (a) **Capa do Reel:** o quadro fica parado 0,2 s, como uma imagem. (b) **Teaser editado:** a luz quente começa SOBRE o mesmo quadro, sem corte, então a transição foi montada em cima dele. O mesmo padrão aparece no V15 (0–0,45) e no V16 (0–0,10). A lição vale nos dois casos: **o primeiro quadro visto é um objeto forte do miolo**, de outro "mundo". Na OpenMind (§12) isso é decisão de design: 0,3 s do objeto "post antigo" desenhado em traço, e corte seco para "de novo.".
 
 ## 6. Design
 
@@ -210,6 +212,17 @@ Cores gráficas medidas, aplicadas por cima:
 **Lógica de cor (a regra que a IA precisa entender):** 60 % de fundos escuros e quentes (preto-marrom, parede, sombras), 30 % de meios-tons de madeira e pergaminho, 10 % de amarelos (três amarelos com papéis diferentes) e branco. **Um único acento cromático (amarelo) com três temperaturas**: limão para a fala, dourado para ideias sobre o escuro e âmbar para ideias sobre o papel. O vermelho aparece 2 vezes (NOT e a rota) e o azul 1 vez (a pasta). As cenas claras de UI (#EFF0F4) entram 2 vezes como **respiro de valor**: o escuro → claro → escuro reinicia o olho.
 
 **Contrastes medidos (WCAG):** dourado #F8CA0A sobre #0C0B0C = **12,6:1** · limão #FAE90C sobre #231E1B = **13,1:1** · âmbar #F6B00A sobre o pergaminho #B38C5D = **só 1,6:1**, que só funciona porque o mapa está desfocado e escurecido localmente e o texto tem sombra escura forte · NOT #9E0E04 sobre #231E1B = **só 2,0:1**, que funciona pelo tamanho (165 px) e pelo halo · branco sobre o pergaminho = 3,1:1 · texto da pílula #030207 sobre #FFFFFF = 20,7:1. **Lição:** o criador quebra contraste de propósito em palavras gigantes e compensa com sombra, desfoque do fundo e tamanho. Para nós, isso só vale acima de 120 px e com sombra ([Brand Bible](../../02-marca-visual/01-brand-bible.md)).
+
+**Leitura em 3 números (método tela · tinta · acento, máscara HSV em 394 quadros, 1 a cada 100 ms):**
+
+| Papel | Hex | % da tela | Como foi medido |
+|---|---|---|---|
+| **Tela** | o próprio ambiente: preto-marrom #0C0B0C · #231E1B (quase-preto = **28,7 %** da tela, mediana #0F0D0E) + texturas quentes de madeira e pergaminho #815C3C · #B38C5D (ocre vivo = 18,5 %, mediana #AE6F27) + 2 respiros claros de UI #EFF0F4 | — | k-means + máscaras V < 0,12 e S > 0,65 |
+| **Tinta** | branco #FCF9F6 (sans) e marfim #FDF9F8 (serifada) | **8,6 %** em média (p90 17,7 %) | S < 0,08 e V > 0,90 |
+| **Acento** | **amarelo-limão #F9E40C–#FAE90D** (mediana da máscara #F6CC0E, que junta limão, dourado e âmbar) | **1,84 %** em média · presente em 63 % dos quadros · **2,93 % quando presente** · p90 5,43 % · máx. 10,75 % em 34,90 s (DIFFERENT) | H 46–66°, S > 0,70, V > 0,80 |
+| Semântica | vermelho escuro: NOT #9E0E04, rota #AD1906 | 0,39 % em média (os picos de até 14 % são o light leak queimado, mediana #711C17) | H ≤ 10° ou ≥ 350°, S > 0,75, V > 0,35 |
+
+**Lição de cor do V07:** a **tela é o ambiente** (escuro quente com texturas), a **tinta é branca/marfim** e o **acento é UM amarelo vivo**, em ≈ 2–3 % da tela, só na palavra de sentido. Mesmo com 18 % de ocre "vivo" nas texturas, o olho lê só o amarelo como acento, porque ele é o único matiz **claro e muito saturado** (V > 0,8 e S > 0,7); o ocre é mais escuro. O pico do acento (10,75 %) cai na palavra do reposicionamento (DIFFERENT): **o maior momento de cor é o clímax do roteiro**. Na versão OpenMind (§12), o método vai para o mundo M5 (creme e navy chapados), com o ouro numa palavra só: o clímax.
 
 ### 6.2 Tipografia
 
@@ -294,7 +307,7 @@ Três famílias com **papéis fixos**, mais uma de interface. A hierarquia vem d
 
 | Tempo (s) | Tipo | Mecânica frame a frame (50 ms) | Duração |
 |---|---|---|---|
-| 0,30–0,35 | Light leak (corte escondido) | f1: clarão amarelo-branco sobre o teaser · f2: laranja sobre o plano novo | 100 ms |
+| 0,30–0,35 | Light leak (corte escondido) | f1: clarão amarelo-branco sobre a abertura · f2: laranja sobre o plano novo | 100 ms |
 | 0,65–0,80 | Zoom-out com blur | o plano recua ≈1,3× com blur radial; o texto "So" escala junto (preso) | 150 ms |
 | 1,50–1,65 | Tinta oliva + desfoque → corte | véu oliva e blur de ≈8 px por 2 frames, depois corte seco para a janela quadrada | 150 ms |
 | 2,35–2,50 | **Light leak de 4 frames** | 2,35 subida âmbar · 2,40 pico quase branco (#FDF785) · 2,45 laranja #F05C32 sobre o plano novo · 2,50 bloco escuro residual e limpa | 200 ms |
@@ -332,7 +345,7 @@ Em 39 s aparecem **18 mecânicas diferentes de texto**. Nenhuma animação domin
 | Código | Mecânica | Medida | Onde |
 |---|---|---|---|
 | A1 | Palavra a palavra, troca seca | 0 ms de entrada; a palavra nasce no fonema (±50 ms) | My/Name/is, legendas, CTA |
-| A2 | Letra a letra | 25–40 ms por letra; cada letra entra com micro-escala (≈0,9→1,0) | again, Zache, forever |
+| A2 | Letra a letra | 25–40 ms por letra; cada letra entra com micro-escala (≈0,9→1,0) | again, [nome], forever |
 | A3 | Sobe de baixo com motion blur | de +0,5 em para 0 em 100–200 ms, blur vertical de ≈10–16 px → 0, sem overshoot visível | try, on here, IDEAS, the Travel |
 | A4 | Cai do topo com blur | de −0,5 em para 0 em 150 ms | last |
 | A5 | Entra pela lateral com blur horizontal e empurra a pilha anterior | 200 ms; a pilha antiga desliza ≈ +200 px e sai pela borda | introduced (3,15–3,35) |
@@ -372,7 +385,7 @@ Em 39 s aparecem **18 mecânicas diferentes de texto**. Nenhuma animação domin
 ## 8. Som
 
 - **Loudness:** −16,8 LUFS integrado, LRA de 2,3 LU (muito comprimido, típico de dublagem por IA mixada com trilha).
-- **Silêncio inicial:** 0–0,295 s (o teaser mudo).
+- **Silêncio inicial:** 0–0,295 s (a abertura muda; teaser ou capa `[VERIFICAR]`, §5).
 - **Trilha:** cama suave e tonal, com linhas sustentadas entre ≈1,2 e 2,4 kHz (mais claras entre 6,4 e 11 s, durante o mapa) e linhas melódicas entre 23 e 24,5 s. Andamento lento (classe piano/pad cinematográfico) `[VERIFICAR]`.
 - **Pulso:** tique agudo regular (≈4 e 5,4 kHz) a cada ≈1 s na segunda metade `[VERIFICAR]` (pode ser hi-hat da trilha).
 - **SFX:** linhas verticais de banda larga nos tempos dos leaks e cortes (whoosh, queimado de película) `[VERIFICAR]`; provável clique de mouse em 17,80 `[VERIFICAR]`; os picos agudos restantes são sibilantes da voz.
@@ -383,53 +396,53 @@ Em 39 s aparecem **18 mecânicas diferentes de texto**. Nenhuma animação domin
 
 O vídeo ensina de duas formas: **pelo que fala** (3 princípios de craft e o CTA) e **pelo que faz** (estrutura de storytelling, gancho, prova, loop). Cada item segue o formato **RV-V07-n · regra · como aplicar · como checar**, com o tempo (mm:ss), a frase original e a aplicação na OpenMind.
 
-1. **RV-V07-1 · 00:00 · (mostrado) teaser mudo de um frame do meio do vídeo**
-   - **Regra:** o frame 0 deve ser visualmente "de outro mundo" em relação ao plano seguinte: um flash-forward de ≤ 0,4 s, sem voz, que só faz sentido mais tarde.
+1. **RV-V07-1 · 00:00–00:00,30 · (mostrado, sem fala) o primeiro quadro é "de outro mundo" `[VERIFICAR: teaser ou capa]`**
+   - **Regra:** o primeiro quadro visto (frame 0 ou capa) é visualmente "de outro mundo" em relação ao plano seguinte: um objeto do miolo, ≤ 0,4 s, sem voz, que só faz sentido mais tarde. No original não se sabe se é teaser editado ou capa (§5); na OpenMind é decisão de design.
    - **Como aplicar:** pegue o quadro mais estranho ou bonito do miolo (um objeto, uma UI, um mockup) e coloque-o de 0 a 0,3 s, encerrado por uma transição quente.
    - **Como checar:** o frame 0 tem outro fundo, outro valor de luz e outro objeto em relação ao frame de 0,5 s? Sim = ok.
-   - **Aplicação na OpenMind:** abrir com 0,3 s do "objeto-herói" do vídeo (ex.: o painel/entrega [PREENCHER: entrega real]) antes do rosto. Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
+   - **Aplicação na OpenMind:** abrir com 0,3 s do objeto-herói desenhado em traço (o "post antigo", §12) sobre o navy, e cortar seco para "de novo.". Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-17 ⛔ (nunca um quadro vazio) · RV-32 (feche em loop).
 2. **RV-V07-2 · 00:00–00:01 · "Lets try this again" / "Então, vamos tentar de novo."**
    - **Regra:** abrir com um **recomeço confessado** (implica um fracasso anterior e gera a pergunta "de novo por quê?").
    - **Como aplicar:** frase de ≤ 5 palavras, em primeira pessoa, que admite tentativa anterior.
    - **Como checar:** a 1ª frase cria uma pergunta que só se responde depois de 10 s? Sim = ok.
-   - **Aplicação na OpenMind:** "Vamos de novo." para relançar o perfil [VALIDAR]. Vive em [Banco de Ganchos](../../04-motor-viral/03-banco-de-ganchos.md).
+   - **Aplicação na OpenMind:** "vamos tentar **de novo.**" (linha pequena + palavra gigante, §12, B1) para relançar o perfil [VALIDAR]. Vive em [Banco de Ganchos](../../04-motor-viral/03-banco-de-ganchos.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-10 ⛔ (comece pelo mais forte) · RV-29 (ruptura → jornada → aprendizado → mudança).
-3. **RV-V07-3 · 00:01–00:02 · "My Name is Zache" + caixa desenhada nos olhos**
+3. **RV-V07-3 · 00:01–00:02 · "My Name is [nome]" + caixa desenhada nos olhos**
    - **Regra:** identidade em ≤ 2,5 s, com o **rosto marcado graficamente** (caixa, círculo, seta) no mesmo instante em que o nome aparece.
    - **Como aplicar:** close + marcação à mão de 100 ms de desenho, rastreada no rosto + nome em letra a letra.
    - **Como checar:** nome e rosto marcado coexistem por ≥ 400 ms antes de 2,5 s.
-   - **Aplicação na OpenMind:** marcar o rosto do porta-voz [PREENCHER: nome e cargo] à mão (azul om.royal ou âmbar) **só depois dos 3 s iniciais**; o nome da marca entra pelo avatar oficial no mockup. Vive em [Template de Roteiro](../../05-roteiro-e-copy/01-template-de-roteiro.md).
-   - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** **conflita com RV-10 ⛔** (sem apresentação nos 3 s iniciais). Na OpenMind, a identidade só entra depois de 3 s e pelo objeto (avatar oficial no mockup), nunca como "Aqui é a OpenMind" no gancho.
+   - **Aplicação na OpenMind:** nas peças com objeto-herói (mundos M1–M4 e M6), a marcação à mão (caixa ou círculo desenhado) cai sobre o **objeto** no instante em que o nome dele é dito, e **só depois dos 3 s iniciais**, na cor do acento do combo (azul OpenMind #3178E6 só quando o assunto é produto/IA). A peça M5 da §12 não tem marcação: o M5 é só tipo. A marca aparece só no end card M0. Em vídeo com porta-voz [PREENCHER: nome e cargo], a mesma marcação vai no rosto, também em om.blue. Vive em [Template de Roteiro](../../05-roteiro-e-copy/01-template-de-roteiro.md).
+   - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** **conflita com RV-10 ⛔** (sem apresentação nos 3 s iniciais). Na OpenMind, a identidade só entra depois de 3 s, pelo objeto ou pelo end card M0, nunca como "Aqui é a OpenMind" no gancho.
 4. **RV-V07-4 · 00:02–00:06 · "last time I introduced my self on here, I said I'd teach you everything"**
    - **Regra:** **prova de histórico**: mostre o post antigo real dentro de um mockup. Continuidade gera confiança e senso de série.
    - **Como aplicar:** mockup de celular com o vídeo antigo tocando + push-in de 1,0 → 1,6× em 1,7 s.
    - **Como checar:** existe pelo menos 1 artefato real do passado (post, print, foto) na tela?
-   - **Aplicação na OpenMind:** mostrar um post antigo real da OpenMind [PREENCHER: post] ou um print de um projeto anterior. Vive em [Método Criativo](../04-metodo-criativo.md).
+   - **Aplicação na OpenMind:** o post antigo vira um objeto de traço chapado (cartão com imagem hachurada, 3 barras de texto e a data real [PREENCHER]), sem print da interface do Instagram (RV-75 ⛔). Ver §12. Vive em [Método Criativo](../04-metodo-criativo.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-53 (séries e retorno).
 5. **RV-V07-5 · 00:06–00:10 · "Camera Angles, VFX, Transitions, Lighting, and more..."**
    - **Regra:** **lista falada = sequência visual**, 1 item por cartão, cada um com ≤ 0,9 s, ligados por um fio (a rota).
    - **Como aplicar:** fundo-textura + linha que conecta + 4 cartões com pílula + 1 cartão "e mais...".
    - **Como checar:** nenhum item da lista fica > 0,9 s; há um elemento contínuo (linha) que dá direção ao olho.
-   - **Aplicação na OpenMind:** listar entregas/serviços [PREENCHER] como cartões numa rota. Vive em [Biblioteca de Formatos](../../04-motor-viral/02-biblioteca-de-formatos.md).
+   - **Aplicação na OpenMind:** os temas prometidos [PREENCHER] viram 3 batidas rápidas de palavra gigante + "e mais." (§12). Vive em [Biblioteca de Formatos](../../04-motor-viral/02-biblioteca-de-formatos.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-21 ⛔ (um evento novo a cada 1–3 s) · RV-26 (conceito abstrato vira imagem).
 6. **RV-V07-6 · 00:10–00:13 · "I said STAY TUNED, then I DISAPPEARED for over A YEAR"**
    - **Regra:** **ilustre literalmente o verbo-chave** (desapareceu → a pessoa some do plano e fica a cadeira vazia).
    - **Como aplicar:** gravar o plano em tripé com e sem a pessoa (placa limpa) e dissolver em 200 ms na palavra.
    - **Como checar:** o verbo principal da frase tem uma tradução visual literal que acontece na palavra (±100 ms)?
-   - **Aplicação na OpenMind:** "sumimos" → a mesa fica vazia; "automatizou" → a planilha se apaga sozinha [VALIDAR]. Vive em [Método Criativo](../04-metodo-criativo.md).
+   - **Aplicação na OpenMind:** "sumiu." perde as letras uma a uma até sobrar só o ponto final (§12); "automatizou" → a planilha se apaga sozinha [VALIDAR]. Vive em [Método Criativo](../04-metodo-criativo.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-26 (todo conceito abstrato vira imagem concreta).
 7. **RV-V07-7 · 00:13–00:17 · "NOT BECAUSE I ran out of IDEAS, BUT BECAUSE I ran out of DEPTH"**
    - **Regra:** **antítese "não X, mas Y"** com a palavra trocada **no mesmo lugar** (NOT → BUT, IDEAS → DEPTH) e um rack focus entre as duas metades.
    - **Como aplicar:** lock-up de 3 camadas (negação no topo, palavra-ideia atrás da cabeça, frase serifada e resposta embaixo); troca seca da palavra final.
    - **Como checar:** as duas palavras opostas ocupam a mesma bbox (±20 px)?
-   - **Aplicação na OpenMind:** "Não falta ferramenta. Falta processo." [VALIDAR]. Vive em [Banco de Ganchos](../../04-motor-viral/03-banco-de-ganchos.md).
+   - **Aplicação na OpenMind:** "não porque faltou **ideia.**" → "faltou **profundidade.**" no mesmo lugar (§12, B11–B12); como opinião forte, "Não faltou ferramenta. Faltou processo." (§12.5-B) [VALIDAR]. Vive em [Banco de Ganchos](../../04-motor-viral/03-banco-de-ganchos.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-29 (storytelling: ruptura → mudança).
 8. **RV-V07-8 · 00:17–00:19 · "so I lived it instead" (pasta "Trips")**
    - **Regra:** **transforme uma frase abstrata num objeto de interface clicável** (pasta, arquivo, aba). O clique é o "virar de página" da história.
    - **Como aplicar:** UI clara, cursor com trajetória curva (650 ms), clique de 50 ms, conteúdo explodindo para fora (450 ms).
    - **Como checar:** existe 1 interação (clique, arraste, swipe) que dispara a próxima cena?
-   - **Aplicação na OpenMind:** pasta "Projetos 2026" [PREENCHER: nome real] que se abre e mostra os casos. Vive em [Biblioteca de Elementos](../09-biblioteca-de-elementos.md).
+   - **Aplicação na OpenMind:** pasta de traço chapado que se abre e solta 3 cartões [PREENCHER: projetos reais] (§12). Vive em [Biblioteca de Elementos](../09-biblioteca-de-elementos.md).
    - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-26 · RV-24 (alterne modelos de edição).
 9. **RV-V07-9 · 00:19–00:22 · "Japan, Dubai, Vietnam, billion-dollar brands"**
    - **Regra:** **credenciais como lista rápida de provas visuais reais** (0,4–0,6 s por item) e a prova maior por último, em close e com punch-in.
@@ -441,19 +454,19 @@ O vídeo ensina de duas formas: **pelo que fala** (3 princípios de craft e o CT
     - **Regra:** **negue a resposta óbvia** antes de entregar a verdadeira (falsa expectativa = micro-loop de curiosidade de ≈2,5 s).
     - **Como aplicar:** "O que mudou tudo não foi X" + respiro curto + a resposta.
     - **Como checar:** existe uma frase "não foi X" entre a prova e o ensinamento?
-    - **Aplicação na OpenMind:** "O que mudou nossos resultados não foi a IA" [VALIDAR]. Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
+    - **Aplicação na OpenMind:** "mas o que mudou tudo não foi a **ferramenta.**", e a mesma palavra volta riscada à mão no mesmo lugar (§12, B17–B17b) [VALIDAR]. Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-29 · RV-20 ⛔ (anuncie a estrutura e pague a promessa).
 11. **RV-V07-11 · 00:25–00:27 · "it was LEARNING how to LIGHT a face so it means something"**
     - **Regra (princípio de craft 1):** **luz com intenção**: o rosto é iluminado para significar algo (low-key, chave lateral, fundo 2–3 stops abaixo).
     - **Como aplicar:** em todo talking head da OpenMind, chave suave a 45°, contra-luz fria ou quente conforme a paleta do vídeo, fundo escuro com 1 prático aceso.
     - **Como checar:** a diferença de luminância rosto/fundo é ≥ 2 stops (luma do rosto ≥ 2× a do fundo)?
-    - **Aplicação na OpenMind:** padrão de captação do [OM-01 · Reel talking head](../../06-fabrica-de-prompts/openmind/OM-01-reel-talking-head.md). Vive em [DNA Visual](../01-dna-visual.md).
+    - **Aplicação na OpenMind:** no motion, "luz com intenção" = **uma fonte de luz por cena** (o brilho do acento atrás do objeto nos mundos M1–M4 e M6; no M5, nenhuma luz e grão de papel). Em vídeo com porta-voz, o padrão do [OM-01 · Reel talking head](../../06-fabrica-de-prompts/openmind/OM-01-reel-talking-head.md). Vive em [DNA Visual](../01-dna-visual.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-42 ⛔ (acabamento de quem cobra caro).
 12. **RV-V07-12 · 00:27–00:30 · "how to move a CAMERA so people feel it before they understand"**
     - **Regra (princípio 2):** **emoção antes da compreensão**: o movimento (push, pan, voo) começa **antes** da informação chegar.
     - **Como aplicar:** inicie o movimento de câmera 150–300 ms antes da palavra-chave; nunca mova a câmera depois do texto pronto.
     - **Como checar:** em cada beat, o início do movimento é anterior ao início do texto-chave?
-    - **Aplicação na OpenMind:** pushes lentos (1,0 → 1,06× em 2 s) começando antes do lock-up. Vive em [DNA de Movimento](../02-dna-de-movimento.md).
+    - **Aplicação na OpenMind:** nos mundos com câmera (M1–M4, M6), pushes lentos (1,0 → 1,06× em 2 s) começando antes do lock-up; no M5, a palavra gigante começa a entrar 30 ms antes da sua âncora. Vive em [DNA de Movimento](../02-dna-de-movimento.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-42 ⛔ · RV-23 (texto dinâmico na ordem da fala).
 13. **RV-V07-13 · 00:31–00:33 · "how to make a FRAME that stops someone without a single word on screen"**
     - **Regra (princípio 3):** **o quadro tem que parar o polegar sem texto**: composição, luz e objeto sozinhos.
@@ -465,25 +478,25 @@ O vídeo ensina de duas formas: **pelo que fala** (3 princípios de craft e o CT
     - **Regra:** **declare o reposicionamento** em voz alta e na tela; quem volta ao perfil precisa saber o que mudou.
     - **Como aplicar:** lock-up com a palavra do perfil (PAGE) atrás da cabeça e a palavra da mudança (DIFFERENT) gigante embaixo.
     - **Como checar:** a frase do reposicionamento está entre 80 % e 90 % da duração (antes do CTA)?
-    - **Aplicação na OpenMind:** "Este perfil mudou" [VALIDAR]. Vive em [Pilares e Mix](../../04-motor-viral/01-pilares-e-mix.md).
+    - **Aplicação na OpenMind:** "então este perfil está **diferente.** agora", com a única palavra em ouro da peça (§12, B21) [VALIDAR]. Vive em [Pilares e Mix](../../04-motor-viral/01-pilares-e-mix.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-77 (constância sem sumir: o V07 é a prova do custo de sumir).
 15. **RV-V07-15 · 00:35–00:37 · "If you been here since the start, you waited long enough"**
     - **Regra:** **recompense a audiência antiga** (pertencimento) antes de pedir a ação.
     - **Como aplicar:** frase que fala com "quem acompanha desde o início".
     - **Como checar:** existe 1 frase dirigida a seguidores antigos antes do CTA?
-    - **Aplicação na OpenMind:** "Se você acompanha a OpenMind desde [PREENCHER], isso é para você." Vive em [Template de Roteiro](../../05-roteiro-e-copy/01-template-de-roteiro.md).
+    - **Aplicação na OpenMind:** "se você está aqui desde o **começo,** esperou o **suficiente.**" (§12, B22–B23) ou "Se você acompanha a OpenMind desde [PREENCHER], isso é para você." [VALIDAR] Vive em [Template de Roteiro](../../05-roteiro-e-copy/01-template-de-roteiro.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-54 (identificação: "isso é você").
 16. **RV-V07-16 · 00:37–00:39 · "Comment "INTRO" and I'll send you the breakdown"**
     - **Regra:** **CTA por palavra-chave de comentário** que entrega um material ("breakdown", guia). A palavra fica em caixa-alta, entre aspas, em amarelo, uma palavra por vez no centro, e a palavra-chave dura ≥ 450 ms. A legenda do post repete o CTA.
     - **Como aplicar:** palavra única, curta, relacionada ao tema; automação de DM [PREENCHER: ferramenta].
     - **Como checar:** comentários/curtidas ≥ 20 % (aqui, 49 %) e salvamentos/curtidas ≥ 30 % (aqui, 76 %).
-    - **Aplicação na OpenMind:** "Comente PROCESSO e te mando o guia" [VALIDAR: palavra]. Vive em [Funil Reel → Venda](../../10-vendas/01-funil-reel-para-venda.md).
+    - **Aplicação na OpenMind:** "comenta **"[PREENCHER: PALAVRA]"** que a gente te manda o…" (§12, B24): palavra gigante digitada com o cursor om.blue, só com material real para mandar por DM (RV-61); sem material, CTA de envio [VALIDAR]. Vive em [Funil Reel → Venda](../../10-vendas/01-funil-reel-para-venda.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-60 ⛔ (um CTA, no fim, com próximo passo) · RV-61 (palavra-chave só em vídeo de conversão) · RV-72 (palavra-chave em 3 lugares).
 17. **RV-V07-17 · 00:39 · (mostrado) corte no meio da frase**
-    - **Regra:** **termine sem fechamento**: a última palavra é cortada e o vídeo emenda no teaser, gerando replay.
+    - **Regra:** **termine sem fechamento**: a última palavra é cortada e o vídeo emenda na abertura, gerando replay.
     - **Como aplicar:** o último frame e o frame 0 compartilham fundo ou valor; nada de "tela final" longa.
     - **Como checar:** o vídeo não tem mais de 0,3 s depois da última palavra.
-    - **Aplicação na OpenMind:** end card da logo ≤ 1 s, só em vídeos de campanha. Nos de crescimento, corte seco para o loop. Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
+    - **Aplicação na OpenMind:** corte no meio da frase e, logo depois, o end card M0 de 0,9 s (constante OpenMind em todo vídeo); o frame 0 retoma o objeto da abertura. Vive em [Arquitetura de Retenção](../../04-motor-viral/04-arquitetura-de-retencao.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-32 (feche em loop).
 18. **RV-V07-18 · (mostrado) 1 frase = 1 cenário; light leak = ponto final**
     - **Regra:** troque de mundo a cada frase (≈2 s) e use a transição-assinatura **só** na fronteira das frases.
@@ -495,7 +508,7 @@ O vídeo ensina de duas formas: **pelo que fala** (3 princípios de craft e o CT
     - **Regra:** a cada 10–15 s, inverta o valor do quadro (cena clara de UI entre cenas escuras) para reiniciar a atenção.
     - **Como aplicar:** 2 cenas claras por vídeo de 40 s (aqui 4,35 e 17,10) + 1 cena-textura (mapa).
     - **Como checar:** a curva de luma média tem ≥ 2 picos acima de 180.
-    - **Aplicação na OpenMind:** cena de documento/UI clara entre talking heads escuros. Vive em [DNA Visual](../01-dna-visual.md).
+    - **Aplicação na OpenMind:** alternância de telas claras e escuras pelo roteiro: no M5, creme e navy a cada batida; nos outros mundos, os respiros claros da biblioteca de cor ([combos-de-cor.json](../combos-de-cor.json)). Vive em [DNA Visual](../01-dna-visual.md).
     - **Liga com o [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md):** RV-24 (alterne modelos de edição) · RV-43 ⛔ (cada vídeo com cara própria).
 20. **RV-V07-20 · (mostrado) tipografia por papel (fala, ideia, conectivo)**
     - **Regra:** a família da letra diz o papel da palavra: sans para a fala, caixa-alta para a ideia e serifada para o conectivo. Quem assiste no mudo entende a frase só pela hierarquia.
@@ -511,7 +524,7 @@ O vídeo ensina de duas formas: **pelo que fala** (3 princípios de craft e o CT
 3. **Mudo-proof:** a tipografia por papel deixa a frase legível sem som. A maioria assiste no mudo no primeiro segundo.
 4. **Valor + identidade:** os 3 princípios (luz, câmera, quadro) são úteis por si só e geram **salvamentos (76 % das curtidas)**. O "manifesto" gera **compartilhamento** (3.848 envios).
 5. **CTA de comentário com recompensa** ("breakdown"): 5.415 comentários alimentam o algoritmo (sinal de conversa) e a lista de DMs.
-6. **Loop:** o corte no meio da frase + o teaser no frame 0 fazem o replay parecer continuação.
+6. **Loop:** o corte no meio da frase + a abertura no frame 0 (teaser ou capa `[VERIFICAR]`) fazem o replay parecer continuação.
 7. **Credibilidade visual:** o post antigo real, as fotos reais e as locações reais provam que "ele faz o que ensina". O próprio vídeo é a prova do craft que ele vende.
 
 ### 10.1 Por que parece feito por humano (anti-cara-de-IA)
@@ -570,7 +583,7 @@ Instruções literais para um editor (After Effects) ou para uma IA em código r
 |---|---|---|---|---|---|
 | 0,00–0,30 | mockup com o post antigo sobre #EFF0F4 | — | celular centrado, 424 px de largura | estático; sai no leak 100 ms | silêncio |
 | 0,40–1,65 | "So" → Lets/try/this/again | S Heavy · 90–160 px · #FFFFFF / #FAE90C | So (293; 762); pilha à direita x 470–933, y 790–1275 | So: preso ao zoom-out 150 ms · try: sobe 150 ms com blur vertical 14 px · again: 30 ms/letra · tinta oliva 100 ms + blur 8 px | zoom-out 1,3× com blur radial; whoosh |
-| 1,65–2,35 | janela quadrada + disco escuro + caixa desenhada + nome | S Heavy · 62/112 px · #F1F2ED / #F8E60E | caixa (384; 849) 170×162; texto x 518–978, y 770–944 | caixa: trim 0 → 100 % em 100 ms, fade-out 100 ms · Zache: 40 ms/letra | push 1,00 → 1,03× |
+| 1,65–2,35 | janela quadrada + disco escuro + caixa desenhada + nome | S Heavy · 62/112 px · #F1F2ED / #F8E60E | caixa (384; 849) 170×162; texto x 518–978, y 770–944 | caixa: trim 0 → 100 % em 100 ms, fade-out 100 ms · [nome]: 40 ms/letra | push 1,00 → 1,03× |
 | 2,35–2,50 | light leak | Tela · #FDF785 → #F05C32 → bloco #121213 | quadro inteiro | 4 frames: 35 % → 100 % → 60 % → 15 % | queimado |
 | 2,50–4,35 | pilhas "and last time" / "I introduced my self on here" | S Heavy · 70–150 px | 1ª pilha x 630–945 → empurrada +200 px; 2ª x 166–861, y 976–1248 | last: −0,5 em → 0 em 150 ms com blur; introduced: da esquerda, blur horizontal 20 px → 0 em 200 ms | — |
 | 4,35–6,35 | mockup + post antigo | — | centro y 704 → 896 px; largura 424 → 684 px | queda com blur 150 ms; push-in ease-in-out (pico de velocidade 5,0–5,4) | flash branco de 1 frame no fim |
@@ -610,7 +623,7 @@ Tabela para a futura engenharia reversa completa do AE. "Provável" = inferido p
 | AE3 | **Track Matte invertido + Stroke (Layer Styles)** | BECAUSE contorno 15,80–17,05 | contorno amarelo na frente; preenchimento só dentro do cabelo | Stroke de 6 px #F0C30A; fill com Alpha Matte do roto | 2 camadas: (a) `-webkit-text-stroke: 6px #F0C30A; color: transparent` na frente; (b) texto preenchido com `mask-image: url(matte_t.png)` (luminância do matte) |
 | AE4 | **Camera Lens Blur** (rack focus tipográfico) | 15,25–16,05 | BECAUSE, a serifada e IDEAS desfocam; BUT fica nítido | raio 0 → 14 px, íris circular, 800 ms, Easy Ease | `filter: blur(Npx)` por camada; N(t) = 14·easeInOutCubic(p); em WebGL, bokeh com kernel de disco de 16 amostras |
 | AE5 | **Scale com Graph Editor (speed graph)** + Motion Blur de camada (180°) | push do mockup 4,50–6,20 | aceleração no meio, sem quique | 100 → 161 %, influência ≈70/70 % | `cubic-bezier(0.7, 0, 0.3, 1)` em 1,7 s; motion blur por acúmulo: renderizar 8 subframes em `t + k/(30·8)` e fazer a média |
-| AE6 | **Text Animators** (Range Selector por caractere: Opacity, Position, Scale, Blur) | again 1,15 · Zache 1,95 · forever 23,15 | letras surgem em sequência com micro-escala | offset 0 → 100 % em 150–200 ms; Scale 90 → 100 %; Blur 6 → 0 | dividir a palavra em `<span>` por letra; atraso `i·30 ms`; `transform: scale(0.9→1)`, `opacity 0→1`, `filter: blur(6→0px)` em 120 ms com easeOutExpo |
+| AE6 | **Text Animators** (Range Selector por caractere: Opacity, Position, Scale, Blur) | again 1,15 · [nome] 1,95 · forever 23,15 | letras surgem em sequência com micro-escala | offset 0 → 100 % em 150–200 ms; Scale 90 → 100 %; Blur 6 → 0 | dividir a palavra em `<span>` por letra; atraso `i·30 ms`; `transform: scale(0.9→1)`, `opacity 0→1`, `filter: blur(6→0px)` em 120 ms com easeOutExpo |
 | AE7 | **Text Animator com Position + Rotation** (cascata) | brands 21,50–21,70 | letras caem com rotação e assentam | Position Y −60 → 0; Rotation ±15 → 0°; stagger 30 ms | por letra: `translateY(-60px→0) rotate(±15°→0)` em 160 ms, easeOutExpo; sinal da rotação alternado por seed (mulberry32) |
 | AE8 | **Position ao longo de path** (motion path em arco por letra) | changed 22,60–22,85 · wasn't 24,05–24,25 | letras voam em curva vindo de baixo-esquerda | Bézier com controle a ≈(−300, +200) px; 250 ms | Bézier quadrática por letra `P0=(x−300, y+220)`, `P1=(x−120, y−80)`, `P2=(x,y)`; t com easeOutCubic; stagger 25 ms; rotação = tangente·0,3 |
 | AE9 | **Transform + Shutter Angle** ou **CC Radial Fast Blur** (zoom-blur) | 0,65–0,80 · 20,90 · 36,55–36,70 | rastro radial a partir do centro | Amount 40–60; 3–4 frames | shader de blur radial com 20 amostras: `uv' = c + (uv−c)·(1 − s·i/20)`, s = 0,10 no pico; ou 12 cópias escaladas 1,00–1,12 a 8 % de opacidade |
@@ -635,273 +648,398 @@ Tabela para a futura engenharia reversa completa do AE. "Provável" = inferido p
 
 ## 12. Versão OpenMind
 
-> **Regra desta seção (atualização do dono):** cada vídeo tem **paleta própria** que nasce da lógica de cor da referência e tem uma **ponte** com a OpenMind. Aqui a ponte é tripla: o único objeto azul do vídeo é azul OpenMind, a rota e a marcação à mão usam om.royal/om.glow e a estrela de 4 pontas brilha no pico de 2 vazamentos. **O Orbe não aparece neste molde.** Produto, números, provas e nomes = `[PREENCHER: …]`.
+> **Regras desta seção.**
+> 1. O V07 tem pessoa. Ele ensina **conteúdo e estrutura**: um arco de reapresentação em 39 s (recomeço confessado → promessa antiga → sumiço → antítese → vivência → prova → falsa expectativa → 3 princípios → reposicionamento → pertencimento → CTA cortado). Também ensina o método de cor (um acento só, na palavra de sentido, com o pico no clímax). O **visual** vem de um mundo medido dos vídeos de motion puro: aqui, **M5 · Tipográfico Creme & Navy** (V04, parte B), combo **C10 Creme & Ouro** de [`combos-de-cor.json`](../combos-de-cor.json).
+> 2. **Sem talking head**, sem foto, sem print da interface do Instagram (RV-75 ⛔). **Nenhum fato inventado** (RV-27 ⛔): temas, tempo sumido, provas e princípios da OpenMind são `[PREENCHER]`; falas são `[VALIDAR]`.
+> 3. Constantes OpenMind:
+>    - **✦ 1×** e **cursor** em om.blue #3178E6;
+>    - **end card M0** de 0,9 s;
+>    - Orbe e logo só no end card.
+>    - No M5, ouro e azul nunca aparecem no mesmo quadro.
 
 ### 12.1 Conceitos
 
-1. **"Vamos de novo": relançamento do perfil da OpenMind (ideia principal, 39,5 s).** A OpenMind volta ao Instagram admitindo o recomeço: "da última vez prometemos [PREENCHER: promessa antiga real]… e sumimos. Não faltou ideia, faltou profundidade. Fomos fazer. O que mudou tudo não foi a ferramenta, foi aprender [PREENCHER: 3 princípios reais da OpenMind]. Este perfil está diferente agora." Resolve exatamente a dor do perfil antigo (vídeos todos iguais): o próprio vídeo é a prova da mudança. CTA de conversão: "Comente [PALAVRA] e te mando o guia" [PREENCHER: material real].
-2. **"Não faltou ferramenta. Faltou processo." (manifesto, 30 s)** [VALIDAR]. Antítese em lock-up (NÃO → MAS, FERRAMENTA → PROCESSO), 3 cenas de "processo real" (cartões na rota) e fechamento com o porquê da OpenMind [PREENCHER]. Mesma gramática tipográfica, paleta B (Blueprint Noturno, §12.5).
-3. **"O mapa de um projeto" (bastidor, 35 s).** A rota liga cartões das etapas reais do método da OpenMind [PREENCHER: etapas], e a pasta "Projetos" se abre para mostrar entregas reais [PREENCHER]. Paleta C (Polaroid Clara, §12.5), layout espelhado.
+1. **"Vamos tentar de novo"** (ideia principal, ≈ 33 s, **C10 Creme & Ouro · M5**) `[VALIDAR]`.
+   - **O que é:** o relançamento do perfil da OpenMind contado em **26 batidas tipográficas**. Cada batida tem uma tela chapada (creme ou navy, corte seco), uma **palavra gigante** que encosta nas bordas e uma **linha pequena** com o resto da fala. As cores alternam a cada batida.
+   - **Ouro:** aparece **numa palavra só**, "diferente.", que é o clímax do roteiro (no V07, o pico do amarelo também cai em DIFFERENT).
+   - **Objetos:** 2 objetos desenhados em traço chapado, o "post antigo" e a pasta, mais a pontuação gigante como desenho.
+   - **Por que esta história:** o dono conta que o perfil antigo tinha vídeos "todos iguais". O próprio vídeo é a prova de que o perfil mudou.
+   - **Por que M5 + ouro:** os assuntos do C10 são "manifesto, valores, posicionamento". O V07 é um reposicionamento ("this page is different now"). O M5 é tipografia pura em cor chapada: ele traduz o sistema "uma palavra = um evento" do V07 sem copiar a colagem de locações. A alternância creme/navy dá o ritmo que no V07 vinha da troca de cenário. O ouro faz o papel do amarelo, com a disciplina de um momento só.
+2. **"Não faltou ferramenta. Faltou processo."** (variação, ≈ 20 s, **C11 Palco Lima · M6**) `[VALIDAR]`. A antítese do V07 vira opinião forte num palco escuro com um objeto-herói. A palavra de virada fica em serifa itálica lima e troca de lugar com a palavra nova, que tem um ponto final lima. Detalhes em §12.5-B.
+3. **"O mapa de um projeto"** (variação, ≈ 30 s, **C09 Gradiente Gelo · M4**) `[VALIDAR]`. A rota do mapa do V07 vira o mapa do método da OpenMind: cartões de etapa ligados por uma linha fina [PREENCHER: etapas reais], texto que se escreve letra a letra e um reveal cheio em om.blue no fim. Detalhes em §12.5-C.
 
-### 12.2 Roteiro em beats da ideia principal ("Vamos de novo")
+### 12.2 Roteiro em beats da ideia principal (33,10 s · 993 frames @30 fps)
 
-Marcação de papel de cada palavra: **F** = fala (sans), **I** = ideia (caixa-alta), **C** = conectivo (serifada). ✦ = vazamento com estrela.
+- **Tempos:** são **nominais** a 30 fps. Na produção, cada evento é ancorado na **palavra da voz gravada** (timestamps por palavra).
+- **Batidas:** cada batida começa 80 ms antes da 1ª palavra do seu trecho. A palavra gigante entra 30 ms antes da sua âncora.
+- **Total nominal:** **33,10 s = 993 frames** (0–992).
+- **Voz:** humana `[PREENCHER: porta-voz]`, tom de confissão calma que ganha firmeza a partir da batida B17. Todas as falas são `[VALIDAR]`.
 
-| Beat | Tempo (s) | Fala (PT-BR) | Texto na tela (papel) | Cenário / objeto | Saída |
-|---|---|---|---|---|---|
-| 0 | 0,00–0,30 | *(silêncio)* | — | **teaser:** frame do beat 8 (pasta aberta, fotos em leque) sobre papel #F3EBDD | ✦ Vazamento 0,30–0,50 |
-| 1 | 0,30–1,60 | "Vamos tentar de novo." | Vamos (F, gigante, preso ao zoom) → tentar (F âmbar) · de (F) · novo (F âmbar, letra a letra) | Set A: escritório escuro, prático âmbar aceso, MCU → plano médio | véu café + blur 1,45–1,60 |
-| 2 | 1,60–2,85 | "Da última vez que a gente…" | Da (F) · última (F âmbar) · vez (F) + **marcação à mão azul** nos olhos do porta-voz | Set A close em janela quase quadrada (barras #120D0A) | vazamento 2,85–3,05 |
-| 3 | 3,05–4,40 | "…se apresentou aqui…" | que a gente (F) ← se apresentou (F âmbar, entra empurrando) · aqui (F, sobe) | Set A plano médio com mesa | corte seco |
-| 4 | 4,40–6,40 | "…prometeu [PREENCHER: promessa antiga real]." | dentro do mockup: post antigo REAL [PREENCHER] com o **avatar oficial da OpenMind** | papel #F3EBDD + mockup de celular | flash creme 1 frame |
-| 5 | 6,40–10,35 | "[PREENCHER: 4 temas], e mais." | 4 pílulas + "e mais..." | **planta de projeto em pergaminho** desfocada, rota om.royal, 4 cartões com b-roll real | vazamento 10,35 |
-| 6 | 10,40–11,50 | "A gente disse: fiquem ligados." | a gente (F) · disse (F âmbar) → aparelho com o post antigo [PREENCHER] | Set A → tablet que sobe | corte seco |
-| 7 | 11,55–13,65 | "E aí a gente sumiu por [PREENCHER: tempo real]." | e aí · a gente (C, justificadas) / SUMIU (I âmbar) / por · mais de (C) / [PREENCHER: UM ANO] (I âmbar) | Set D: mesa com cadeira; **o porta-voz some num dissolve** na palavra "sumiu" | vazamento 13,65 |
-| 8a | 13,75–15,25 | "Não porque faltou ideia…" | NÃO (I tijolo) / PORQUE (I âmbar, atrás da cabeça) / faltou (C) / IDEIA (I âmbar) | Set B: poltrona, almofada tijolo | — |
-| 8b | 15,25–17,05 | "…mas porque faltou profundidade." | NÃO → MAS (I marfim, bloom) · rack focus · PORQUE em contorno · faltou (karaokê) · IDEIA → PROFUNDIDADE | idem, punch-in 1,12× em 14,30 | vazamento 1 frame 17,05 |
-| 9 | 17,10–18,90 | "Então a gente foi fazer." | então · a gente · foi · fazer (na face da pasta) | papel #F3EBDD + **pasta azul om.blue** "Projetos" [PREENCHER] + cursor + clique | burst + mergulho na foto |
-| 10 | 18,90–22,25 | "[PREENCHER: 3 provas reais]" + frase-síntese [PREENCHER] | rótulos nas fotos + frase-síntese (revelação L→R + cascata) | pergaminho + fotos reais impressas → Set A MCU | vazamento 22,25 |
-| 11 | 22,35–25,00 | "Mas o que mudou tudo não foi a ferramenta." [VALIDAR] | Mas o que (F) · mudou (F âmbar, arco) · tudo (F) / não foi (F, arco) · a ferramenta (F âmbar) | Set C: close contra tecido verde-garrafa #12261C | vazamento + wipe creme 25,00–25,10 |
-| 12 | 25,15–33,65 | "Foi aprender a [P1]… [P2]… [P3]…" [PREENCHER] | 3 lock-ups no topo (C + I âmbar) + legendas serifadas âmbar dentro dos cartões | pergaminho + cartão escuro 9:16 → pan → moldura marfim → tríptico, com b-roll real | vazamento 33,65 |
-| 13 | 33,75–34,95 | "Então este perfil está diferente agora." | ENTÃO ESTE (I marfim) / PERFIL (I âmbar, atrás da cabeça) / está (C) / DIFERENTE (I âmbar) / agora (C, sobreposto) | Set B | vazamento 34,95 |
-| 14 | 35,05–37,45 | "Se você está aqui desde o começo, esperou o suficiente." | pilha direita: Se você · está · aqui (âmbar) · desde · o começo (âmbar) → pilha esquerda: você · esperou (âmbar) · o · suficiente (âmbar) | Set C close; punch-in 36,15; zoom-out 36,55 | ✦ Vazamento 37,45 |
-| 15 | 37,60–39,50 | "Comente [PALAVRA] e eu te mando o…" | CTA central, 1 palavra por vez; "[PALAVRA]" âmbar entre aspas por 450 ms | Set A plano aberto | corte seco → loop |
+| Batida | Tempo (s) · frames | Tela | Linha pequena (fala) | Palavra gigante | Objeto / efeito | Âncoras |
+|---|---|---|---|---|---|---|
+| B0 | 0,00–0,30 · 0–8 | navy | — | — | **post antigo** em traço creme + "último post · [PREENCHER: data real]" | frame 0 (silêncio) |
+| B1 | 0,30–1,45 · 9–43 | creme | vamos tentar | **de novo.** | a gigante entra **no corte** (exceção do gancho, RV-11 ⛔) | "vamos", "tentar" |
+| B2 | 1,45–3,10 · 44–92 | navy | da última vez que a gente se apresentou | **aqui,** | post antigo pequeno no terço de cima | cada palavra; "aqui" |
+| B3 | 3,10–4,30 · 93–128 | creme | a gente prometeu ensinar | **tudo:** | os dois-pontos crescem 1,6× (desenho) | "tudo" |
+| B4 | 4,30–5,00 · 129–149 | navy | — | **[PREENCHER: tema 1],** | — | tema 1 |
+| B5 | 5,00–5,70 · 150–170 | creme | — | **[tema 2],** | — | tema 2 |
+| B6 | 5,70–6,40 · 171–191 | navy | — | **[tema 3]…** | — | tema 3 |
+| B7 | 6,40–7,10 · 192–212 | creme | e | **mais.** | — | "mais" |
+| B8 | 7,10–8,50 · 213–254 | navy | a gente disse: | **fica ligado.** | — | "fica" |
+| B9 | 8,50–9,90 · 255–296 | creme | e aí | **sumiu.** | as letras somem da direita para a esquerda e sobra o "." (que cresce 2,2×); **a música some** | "sumiu"; letras a partir do fim da palavra + 200 ms |
+| B10 | 9,90–11,00 · 297–329 | navy | por | **[PREENCHER: tempo real].** | — | tempo |
+| B11 | 11,00–12,40 · 330–371 | creme | não porque faltou | **ideia.** | — | "ideia" |
+| B12 | 12,40–13,60 · 372–407 | navy | faltou | **profundidade.** | no **mesmo lugar** de "ideia."; **a música volta** no tempo forte | "profundidade" |
+| B13 | 13,60–15,00 · 408–449 | creme | então a gente foi | **fazer:** | **pasta** em traço que abre e solta 3 cartões [PREENCHER: projetos reais] | pasta em "foi"; gigante em "fazer" |
+| B14 | 15,00–15,80 · 450–473 | navy | — | **[PREENCHER: prova 1],** | — | prova 1 |
+| B15 | 15,80–16,60 · 474–497 | creme | — | **[prova 2],** | — | prova 2 |
+| B16 | 16,60–17,50 · 498–524 | navy | — | **[prova 3].** | — | prova 3 |
+| B17 | 17,50–19,60 · 525–587 | creme | mas o que mudou tudo não foi a | **ferramenta.** | — | cada palavra; "ferramenta" |
+| B17b | 19,60–20,00 · 588–599 | navy | — | **ferramenta.** riscada | a mesma palavra no mesmo lugar + **risco à mão** creme | fim de "ferramenta" + 250 ms |
+| B18 | 20,00–21,90 · 600–656 | creme | foi aprender a | **[PREENCHER: P1].** | linha de baixo opcional com o complemento do princípio | P1 |
+| B19 | 21,90–23,50 · 657–704 | navy | a | **[P2].** | idem | P2 |
+| B20 | 23,50–25,20 · 705–755 | creme | e a | **[P3].** | idem | P3 |
+| B21 | 25,20–26,90 · 756–806 | navy | então este perfil está | **diferente.** em **OURO** | riser → impacto; "agora." pequeno embaixo; a palavra pode entrar na faixa direita até x 1040 | "diferente"; "agora" |
+| B22 | 26,90–28,40 · 807–851 | creme | se você está aqui desde o | **começo,** | a vírgula gigante como desenho | "começo" |
+| B23 | 28,40–29,80 · 852–893 | navy | esperou o | **suficiente.** | **✦** om.blue sobre o ponto final | "suficiente"; ✦ + 150 ms |
+| B24 | 29,80–32,20 · 894–965 | creme | comenta / *(embaixo)* que a gente te manda o… | **"[PREENCHER: PALAVRA]"** | a palavra é **digitada** com o cursor om.blue; **corte no meio da frase** | "comenta"; letras da palavra; corte depois de "o" |
+| END | 32,20–33,10 · 966–992 | M0 (om.void) | — | — | end card ≤ 1 s + assinatura sonora | corte seco |
+
+- **Proporção de tela:** creme 18,35 s (**55 %**), navy 13,85 s (42 %), end card 0,90 s (3 %). Cumpre a base clara (≥ 50 %).
+- **Batidas:** 26 + end card, uma a cada **1,24 s** em média. As listas correm em 0,7–0,9 s por batida, como o V04-B (0,40–0,75 s), e os momentos-chave seguram 1,4–2,4 s.
+- **Ouro:** ≈ 3–4 % da tela (estimativa: "diferente." a ≈ 210 px × 980 px; meça no style frame) por 1,7 s, um momento só.
+
+**CTA:** a palavra-chave nos comentários só vale se a OpenMind tiver o material real para mandar por DM `[PREENCHER: material]` (RV-61). Sem material, troque a B24 por um CTA de envio: "manda pra quem está aqui desde o começo." (RV-07 ⛔). Mantenha o corte no meio da frase.
 
 ### 12.3 Mapeamento de estilo: referência → OpenMind
 
-| Referência (V07) | OpenMind (molde "Diário Âmbar") | Token / spec |
+| Referência (V07) | OpenMind (C10 Creme & Ouro · M5) | Token / spec |
 |---|---|---|
-| Fundos preto-quente #0C0B0C e parede #231E1B | preto-café | `#120D0A` · 60 % |
-| Pergaminho #B38C5D–#D1A86B, madeira #815C3C | pergaminho + madeira para escurecer local | `#C9A06A` + `#7A4E24` · 30 % |
-| Amarelo-limão #F9E40C (fala) e dourado #F8CA0A (ideia) | **um** âmbar-ouro para as duas funções; a diferença vem do peso e do efeito | `#FFC21A` · 10 % (glow na fala, sombra na ideia) |
-| Âmbar #F6B00A sobre o mapa (1,6:1) | âmbar sobre halo de madeira | `#FFC21A` sobre `#7A4E24` = 4,4:1 |
-| Vermelho NOT #9E0E04 (2,0:1) | tijolo, só na negação e ≥ 120 px | `#D3361F` sobre `#120D0A` = 4,0:1 |
-| Branco #FFFFFF | marfim | `#FFF6E6` sobre `#120D0A` = 18,0:1 |
-| UI cinza-frio #EFF0F4 | papel creme (quente) | `#F3EBDD` · texto `#120D0A` = 16,3:1 |
-| Rota vermelha #B21808 | **ponte:** rota azul OpenMind | `om.royal #114BC2` sobre `#C9A06A` = 3,1:1 (grafismo) |
-| Pasta macOS #55C1FA (único azul) | **ponte:** pasta no azul OpenMind (continua sendo o único objeto azul) | `om.blue #3178E6`; texto `#120D0A` = 4,6:1 |
-| Caixa amarela desenhada | **ponte:** marcação à mão azul (no escuro) | `om.glow #4F93F5` sobre `#120D0A` = 6,3:1 |
-| Light leak amarelo-laranja | "Vazamento Âmbar" + **estrela de 4 pontas** em 2 dos 10 vazamentos | âmbar `#FFE7A3 → #FFB238 → #E8572A → #5A2412`; estrela `om.ice #A4CEFC` / `om.glow #4F93F5` |
-| Sans SF Pro Display Heavy | Inter Tight ExtraBold 800 | 70–150 px |
-| Grotesca Black rugosa | Inter Tight Black 900 + feTurbulence | 106–200 px de caixa |
-| Serifada romana regular | Instrument Serif **Regular** (romana) [VALIDAR] | 56–105 px |
-| UI SF Pro Text | Inter Medium | 30–56 px |
-| Post antigo, fotos de viagem, mapa da Europa | post antigo **real**, fotos reais de bastidor, **planta de projeto desenhada pela ÓRBITA** | [PREENCHER] |
-| Entradas de texto 100–200 ms, sem quique | idem | easeOutExpo; blur 10–16 px → 0 |
-| Objetos (cartões, pasta, mockup) | mola pesada da marca | f = 1,1 Hz · ζ = 0,70 |
-| Clique, pílulas | mola de UI da marca | f = 2,3 Hz · ζ = 0,45 |
-| Orbe | **ausente** (ator convidado de outros moldes) | — |
-| Logo | só diegética (avatar do mockup) e, se for campanha, end card ≤ 1 s | arquivo oficial |
+| talking head + colagem de mundos (letterbox, mockup, mapa, pasta, cortina) | **sem pessoa:** cada trecho de frase vira uma batida tipográfica, com corte seco entre creme e navy | creme #EAE4D6 · navy #101C2C, chapados |
+| tela = ambiente escuro quente com texturas (quase-preto 28,7 %, ocre 18,5 %) | tela = duas cores chapadas, sem luz; a única textura é o grão de papel | grão a 3 %, "fervendo" a 12 fps |
+| tinta branca e marfim (8,6 % da tela) | tinta #121418 no creme (14,5:1) e #F5EEE3 no navy (14,9:1) | linha pequena a 72 % (6,6:1 · 8,2:1) |
+| acento amarelo em toda palavra de sentido (1,84 % de média, 2,93 % quando presente, pico 10,75 % em DIFFERENT) | **ouro numa palavra só:** "diferente.", o clímax, ≈ 4 % da tela | #C29B58 sobre o navy (6,6:1); nunca sobre o creme (2,0:1) |
+| 3 vozes tipográficas (sans = fala, caixa-alta larga = ideia, serifada = conectivo) | 2 tamanhos de uma família: **linha pequena** (a fala) + **palavra gigante** (a ideia) | Archivo Black em minúsculas: 44 px e 150–340 px |
+| light leak quente como "ponto final" de cada frase | **corte seco + pontuação gigante**: ":", "," e "." viram desenho | 0 ms |
+| abertura com o mockup do post antigo (teaser ou capa `[VERIFICAR]`) | **post antigo desenhado em traço** sobre o navy, 0,30 s | traço 4 px creme |
+| "I DISAPPEARED": o homem some e fica a cadeira | **"sumiu."** perde as letras, sobra o ponto, e a música some junto | 70 ms por letra |
+| NOT → BUT e IDEAS → DEPTH trocando no mesmo lugar | "ideia." → "profundidade." no mesmo lugar; "ferramenta." volta riscada no mesmo lugar | mesmo centro óptico (meio da altura x em y 940) |
+| pasta azul "so I lived it" + fotos reais | pasta em traço que abre e solta 3 cartões [PREENCHER: projetos reais] | traço 4 px tinta |
+| lista de lugares e marcas (Japão, Dubai…) | lista de provas reais da OpenMind em batidas rápidas [PREENCHER] | 0,8–0,9 s por batida |
+| caixa amarela desenhada nos olhos | sem rosto e sem marcação nesta peça | — |
+| "Comment "INTRO"" em amarelo, entre aspas | **"[PALAVRA]"** gigante **digitada** com o cursor om.blue | cursor #3178E6 (3,3:1 sobre o creme) |
+| corte no meio da frase → loop | corte no meio da frase → end card M0 de 0,9 s → frame 0 (o post antigo de novo) | RV-32 |
+| dublagem por IA + trilha suave | voz humana + trilha licenciada que **some em "sumiu."** e volta em "profundidade." | −14 LUFS |
 
 ### 12.4 🧠 Prompt técnico de produção (copiar e colar)
 
 ```text
-=== PROMPT · MOLDE V07 → OPENMIND · "VAMOS DE NOVO" · STORYTELLING HIPEREDITADO · PALETA "DIÁRIO ÂMBAR" ===
-(Cole DEPOIS do OM-00 · Camada de Marca e do OM-06 · Camada Estilo Mestre. Onde este prompt contrariar a paleta padrão do OM-00, vale ESTE prompt: este molde tem paleta própria por decisão do dono. Tokens de mola, specs de entrega e zonas seguras do OM-00 continuam valendo.)
+=== PROMPT · MOLDE V07 → OPENMIND · "VAMOS TENTAR DE NOVO" · MOTION PURO · MUNDO M5 (TIPOGRÁFICO CREME & NAVY) · COMBO C10 CREME & OURO ===
+(Cole DEPOIS do OM-00 · Camada de Marca e do OM-06 · Camada Estilo Mestre. Specs de entrega, zonas seguras, tokens de mola e end card do OM-00 continuam valendo. Cor: somente o combo C10 de motion/14-estilo-mestre/combos-de-cor.json.)
 
 0. PAPEL E MISSÃO
-Você é diretor de motion e editor sênior de Reels de marca pessoal/empresa, no nível de quem edita no After Effects à mão.
-Missão: produzir um Reel 9:16 de 39,5 s em que a OpenMind se reapresenta ("Vamos tentar de novo"), no padrão do vídeo de referência V07 (dossiê V07), com os FATOS da OpenMind e a paleta "Diário Âmbar".
-Padrão de qualidade: cada frase troca de cenário; cada palavra é um evento de texto; 3,5–4,0 eventos visuais por segundo; nada fica parado mais de 0,9 s; três famílias tipográficas com papéis fixos; texturas reais (papel, fotos, película); zero cara de IA.
-Você NÃO copia o criador da referência (nome, rosto, voz, música, frases, mapa da Europa, fotos dele). Leva só a técnica.
+Você é diretor(a) de tipografia cinética. Produza um Reel 9:16 de ≈ 33 s, SEM pessoa na tela, em que a OpenMind se reapresenta ao público ("vamos tentar de novo"). A estrutura é a de um storytelling de reapresentação que viralizou:
+- recomeço confessado → promessa antiga → sumiço;
+- antítese ("não faltou ideia, faltou profundidade") → "a gente foi fazer" + provas reais;
+- falsa expectativa ("não foi a ferramenta") → 3 princípios;
+- reposicionamento ("este perfil está diferente") → recompensa a quem ficou;
+- CTA cortado no meio da frase.
+O visual é o mundo M5:
+- duas telas chapadas, creme e navy, que trocam por CORTE SECO a cada batida;
+- uma palavra gigante por batida, em minúsculas, encostando nas bordas;
+- uma linha pequena com o resto da fala;
+- pontuação como desenho; nenhuma luz, nenhum gradiente, só grão de papel;
+- o ouro aparece numa palavra só: o clímax.
+Sensação: "um manifesto editorial impresso, montado na batida da voz". Elegante, firme, humano. Nada de "cara de IA".
 
-1. ENTRADAS OBRIGATÓRIAS (sem elas, PARE e pergunte; não invente)
-1.1 Porta-voz que aparece no vídeo: [PREENCHER: nome e cargo]. O nome NÃO aparece nos 3 s iniciais (regra RV-10).
-1.2 Promessa antiga real do perfil: [PREENCHER: o que o perfil prometia antes] + 1 post antigo REAL (gravação de tela 60 fps, 6–8 s).
-1.3 Os 4 temas que o perfil vai cobrir agora: [PREENCHER: tema 1, 2, 3, 4].
-1.4 Tempo real de ausência: [PREENCHER: ex.: "mais de um ano"]. Se não houver, troque por "um tempo".
-1.5 Três provas reais (projetos, setores, entregas) com autorização: [PREENCHER]. Sem prova real, mostre processo real (tela, rascunho, bastidor) e NUNCA número inventado.
-1.6 Três princípios da OpenMind para o beat 12: [PREENCHER: "aprender a ___ um ___ para que ___" ×3].
-1.7 Palavra do CTA e material entregue: [PREENCHER: PALAVRA] → [PREENCHER: guia/checklist real]. Automação de DM: [PREENCHER: ferramenta].
-1.8 Trilha licenciada: [PREENCHER: biblioteca e faixa], piano/pad cinematográfico 70–80 BPM, sem vocal.
-1.9 Arquivo oficial da logo (hoje sem alpha: ver inventário da Brand Bible). Se não houver versão com alpha, use-a apenas dentro do avatar circular do mockup.
+1. ENTRADAS OBRIGATÓRIAS (sem elas, PARE e pergunte)
+1.1 Roteiro aprovado no Gate 1 (tabela da §12.2 do dossiê V07). Todas as falas são [VALIDAR].
+1.2 Fatos reais da OpenMind [PREENCHER], cada um com fonte:
+    - data do último post do perfil antigo;
+    - 3 temas prometidos no passado;
+    - tempo real em que o perfil ficou parado;
+    - 3 provas reais (projetos, setores ou entregas com autorização);
+    - 3 princípios do método, cada um com 1 complemento curto.
+    Sem um fato, reescreva a batida sem ele. NUNCA invente.
+1.3 CTA:
+    - palavra-chave [PREENCHER] + material real para mandar por DM (RV-61);
+    - sem material, use o CTA de envio "manda pra quem está aqui desde o começo." e mantenha o corte no meio da frase.
+1.4 Voz humana gravada [PREENCHER: porta-voz], WAV 48 kHz/24 bits, seca, tom de confissão calma que ganha firmeza a partir de "mas o que mudou tudo". Você vai gerar timestamps por palavra (faster-whisper com word_timestamps) e ancorar TODOS os cortes e entradas nas palavras indicadas.
+1.5 Trilha licenciada [PREENCHER]: 92–100 BPM, piano ou pluck + kick suave, sem vocal. Precisa ter um tempo forte claro para voltar em "profundidade.".
+1.6 Assinatura sonora da OpenMind para o end card [PREENCHER] (RV-79 ⛔).
+1.7 Logo oficial com alpha (A01 do inventário). Hoje o arquivo da raiz NÃO tem alpha (xadrez embutido): sem o PNG com alpha, PARE no Gate 2 e peça.
+1.8 Fonte Archivo Black (OFL), baixada em WOFF2 e servida localmente. Se não puder baixar, PARE e avise. Não troque de família sem aprovação.
 
 2. FORMATO E PIPELINE DE RENDER (DETERMINÍSTICO)
-2.1 Entrega 1080×1920 (9:16). Master 2160×3840. 30 fps constantes. Duração 39,5 s = 1185 frames (0 a 1184).
-2.2 Cada cena é uma página HTML/CSS (+ Canvas 2D ou WebGL quando indicado) que expõe:
-    window.SCENE = { duration: <s>, frame: async (t) => { /* desenha o estado exato no tempo t */ } }
-    O estado de cada frame é função pura de t. PROIBIDO: Date.now(), performance.now(), Math.random(), requestAnimationFrame como relógio, CSS transitions/animations com tempo real. Aleatoriedade = mulberry32(seed fixo por elemento).
-2.3 Footage (captação): converta cada take para sequência de imagens 30 fps (ffmpeg -i take.mov -vf fps=30,scale=2160:-2 -q:v 2 take_%05d.jpg). Na cena, troque o src do <img> (ou drawImage no canvas) pelo frame floor(t·30). NUNCA use <video> com currentTime (não é determinístico).
-2.4 Matte do porta-voz (para texto atrás da cabeça e para o contorno com preenchimento recortado): sequência PNG em escala de cinza, 1 por frame, gerada offline (Roto no After Effects ou segmentação [PREENCHER: ferramenta]). Borda do matte: blur 1,5 px.
-2.5 Render: Playwright + Chromium já instalados (require('playwright'); chromium.launch() sem opções; NÃO reinstale). Viewport 1080×1920, deviceScaleFactor 2. Para cada frame i: await page.evaluate(t => window.SCENE.frame(t), i/30); depois await page.screenshot({path: `f${String(i).padStart(5,'0')}.png`}).
-2.6 Motion blur: nos frames marcados (MB) renderize 8 subframes em t + k/(30·8), k = 0…7, e faça a média (canvas ou ffmpeg tmix=frames=8). Sem MB nos demais.
-2.7 Encode master: ffmpeg -framerate 30 -i f%05d.png -i mix.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 320k -shortest om-r###_master_2160x3840.mp4
-    Entrega: ffmpeg -i om-r###_master_2160x3840.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -movflags +faststart -c:a copy om-r###_1080x1920.mp4
-2.8 Sem GPU (WebGL em SwiftShader): avise no início o tempo estimado (≈ 0,8–2 s por frame em DSF 2 + subframes de MB ⇒ 30–60 min) [VERIFICAR].
-2.9 Fontes: Inter Tight e Instrument Serif NÃO estão instaladas: baixe conforme 07-producao/03-stack-e-setup.md e carregue por @font-face local. Aguarde document.fonts.ready antes do 1º frame. Inter já está instalada (UI).
+2.1 Entrega 1080×1920 (9:16) e master 2160×3840. 30 fps constantes. Nominal: 33,10 s = 993 frames (0–992). A duração real segue a voz (31,5–35,0 s).
+2.2 Uma página HTML (1080×1920 CSS) expõe window.SCENE = { fps: 30, duration, frame(t) }.
+    - frame(t) desenha o estado exato do tempo t a partir de funções puras de t.
+    - Proibido: Date.now, performance.now, Math.random, requestAnimationFrame, transições ou animações CSS em tempo real, <video>.
+    - Aleatoriedade (grão, ritmo das letras que somem, tremor do risco) só com mulberry32 (seed fixa = 7).
+2.3 Tabela de batidas: um array [{id, t0, t1, tela, linhaPequena:[{palavra, t}], gigante:{texto, t}, efeitos:[…]}]. frame(t) acha a batida ativa e desenha só ela (corte seco = troca de batida, sem mistura).
+2.4 Captura: Playwright com chromium.launch() SEM opções (o Chromium já vem instalado: nunca reinstale). Viewport 1080×1920, deviceScaleFactor 2 → PNG 2160×3840. Antes do 1º frame, espere document.fonts.ready.
+2.5 Motion blur por acumulação (8 subframes em [t − 1/60, t + 1/60), média em espaço linear) SÓ nos frames de entrada das palavras gigantes (os 100 ms da queda com blur) e nos cartões da pasta. Nos demais, 1 amostra.
+2.6 Vídeo: ffmpeg -framerate 30 -i f%05d.png -i mix.wav -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 320k -ar 48000 -shortest OM-R###_master-2160x3840.mp4. Depois, cópia com -vf scale=1080:1920:flags=lanczos → OM-R###_1080x1920.mp4.
+    - Blocos de 150 frames, nome temporário e renomeação no fim (retomável), em segundo plano.
+    - A cor chapada com grão é exigente para o H.264: confira banding e blocos no navy. Se houver, suba o grão para 3,5 % ou use -tune grain.
+2.7 Tempo estimado: 993 frames, quase todos com 1 amostra, a 2160×3840 ≈ 15–30 min. Avise ao começar.
 
-3. CAPTAÇÃO (PESSOA)
-3.1 Quatro sets com temperaturas diferentes (é isso que dá "cara de filme"):
-    Set A (base): ambiente escuro de trabalho real da OpenMind [PREENCHER: local], 1 prático âmbar aceso no quadro (abajur 2700 K), 1 objeto-assinatura real na parede ou estante [PREENCHER]. Mesa de madeira com caderno ou livro em primeiro plano para o plano médio.
-    Set B: poltrona ou sofá escuro, 1 almofada cor tijolo (#B03A22 aprox.), cortina ou parede com textura.
-    Set C: close contra tecido escuro liso (veludo ou feltro verde-garrafa ≈ #12261C).
-    Set D: plano FIXO de tripé com mesa e cadeira; grave 5 s com o porta-voz e 5 s SEM ninguém (placa limpa) sem mexer câmera, foco ou luz.
-3.2 Câmera: 4K 30p, perfil neutro ou log, shutter 1/60, ISO base, f/2–2.8. Lentes de 35 mm (planos médios) e 50 mm (closes) equivalentes. Tripé em todos os planos falados.
-3.3 Enquadramentos: MCU com olhos em y ≈ 38 % e topo da cabeça em y ≈ 24 % (deixa espaço para caixa-alta "atrás da cabeça" entre y 12 % e 27 %); CU com olhos em y ≈ 42 %; plano médio com mesa ocupando o terço inferior.
-3.4 Luz: chave suave a 45° (softbox 60–90 cm, 3200–3600 K), fundo 2–3 stops abaixo do rosto, contra-luz suave opcional. Pele correta, sombras ricas. Nada de luz chapada de ring light.
-3.5 Figurino: roupa lisa escura (preto, café, verde-escuro), sem logos, sem branco puro.
-3.6 Fala: voz HUMANA real (sem dublagem por IA, sem voz sintética). 3,4–3,8 palavras/s, frases curtas, tom de confissão no início e firme no fim. Grave cada frase 3× com ênfases diferentes e 0,5 s de respiro antes e depois.
-3.7 Material extra: b-roll real de trabalho [PREENCHER], 6–8 fotos reais de bastidor/projetos (impressas e refotografadas sobre papel, ou digitalizadas), gravação de tela do post antigo.
+3. MUNDO E COR (C10 · M5 + OURO). Use SOMENTE estes valores.
+3.1 Tela creme: #EAE4D6 chapado. Opcional: gradiente vertical sutil #EEE6DB → #DCD5C3, com no máximo 4 % de variação de luma.
+3.2 Tela navy: #101C2C chapado. Opcional: #17212B → #0F1724, com no máximo 4 % de variação.
+3.3 Grão de papel (as duas telas):
+    - 6 ladrilhos de ruído monocromático 512×512 gerados com mulberry32;
+    - 3 % de opacidade, mix-blend-mode: overlay;
+    - o ladrilho troca a 12 fps (índice = floor(t·12) mod 6): o grão "ferve" como no original.
+    - Nenhuma luz, vinheta, sombra ou brilho.
+3.4 Tinta:
+    - no creme: #121418 (14,5:1);
+    - no navy: #F5EEE3 (14,9:1);
+    - linha pequena com a tinta a 72 % (6,6:1 no creme; 8,2:1 no navy).
+3.5 OURO #C29B58, em UMA palavra: "diferente." na B21, sobre o navy (6,6:1). Nunca ouro sobre o creme (2,0:1) e nunca ouro em outra batida.
+3.6 Constantes OpenMind:
+    - ✦ om.blue #3178E6 UMA vez (B23, sobre o navy, 4,1:1);
+    - cursor om.blue #3178E6 só na B24 (sobre o creme, 3,3:1);
+    - end card M0 (om.void #05080F, brilho om.glow #4F93F5, logo oficial) por 0,9 s.
+    Ouro e azul nunca no mesmo quadro.
+3.7 Metas de cor (medir no QC):
+    - creme ≥ 50 % do tempo;
+    - ouro só na B21, ≤ 5 % da tela;
+    - nenhum quadro com mais de 1 cor viva;
+    - nada fora de: creme, navy, as duas tintas, ouro, om.blue e o end card.
 
-4. DIREÇÃO DE ARTE · PALETA "DIÁRIO ÂMBAR" [VALIDAR] (60/30/10 + texto + ponte)
-4.1 60 % base escura: #120D0A (preto-café). Sombras e barras: #120D0A. Cenas escuras com luma média 20–45.
-4.2 30 % meios-tons: pergaminho #C9A06A (planta/mapa, papel de fundo) e madeira #7A4E24 (halos de escurecimento local atrás de texto sobre papel).
-4.3 10 % acento: âmbar-ouro #FFC21A. Uma palavra âmbar por linha falada; toda palavra-ideia é âmbar (salvo MAS e ENTÃO ESTE, em marfim).
-4.4 Texto principal: marfim #FFF6E6 (gradiente vertical para #E9DFCF nas palavras de fala).
-4.5 Negação: tijolo #D3361F, uma única vez (NÃO), ≥ 120 px.
-4.6 Cenas claras de UI: papel creme #F3EBDD, texto #120D0A.
-4.7 PONTE OPENMIND (obrigatória, e só nestes pontos):
-    a) Rota no pergaminho: om.royal #114BC2, 8 px, ponta redonda.
-    b) Pasta do beat 9: om.blue #3178E6. É o ÚNICO objeto azul do vídeo.
-    c) Marcação à mão no rosto (beat 2): om.glow #4F93F5, traço duplo de 7 px.
-    d) Estrela de 4 pontas: brilho no pico de 2 vazamentos (0,30 s e 37,45 s), núcleo om.ice #A4CEFC, halo om.glow #4F93F5.
-    e) Avatar oficial da OpenMind no mockup do post antigo (beat 4).
-4.8 Contrastes conferidos (WCAG): #FFF6E6/#120D0A 18,0:1 · #FFC21A/#120D0A 11,9:1 · #120D0A/#C9A06A 8,0:1 · #FFC21A/#7A4E24 4,4:1 · #FFF6E6/#7A4E24 6,7:1 · #D3361F/#120D0A 4,0:1 (só ≥ 120 px) · #4F93F5/#120D0A 6,3:1 · #114BC2/#C9A06A 3,1:1 (grafismo, não texto) · #120D0A/#3178E6 4,6:1 · #120D0A/#F3EBDD 16,3:1.
-4.9 PROIBIDO neste molde: gradiente azul→roxo, neon frio, glassmorphism, Orbe, anel orbital, fundo "espaço/tech", glow azul em texto.
-4.10 Grão: ruído monocromático 3 % (canvas, seed por frame), em tudo menos nas cenas de UI.
+4. TIPOGRAFIA (Archivo Black, uma família, em minúsculas)
+4.1 Palavra gigante:
+    - Archivo Black, minúsculas, tracking −0,03 em, entrelinha 0,95 (medida no V04-B: corpo ≈ 340 px, altura x ≈ 178 px = 0,52 em);
+    - centrada em x 500 (o centro da área segura x 60–940);
+    - "ponto de pouso" fixo: o meio da altura x em y 940, ou seja, linha de base = 940 + 0,26 × corpo. Toda batida pousa no mesmo lugar: é isso que dá o ritmo de cartaz. Batidas com objeto (B2, B13): meio da altura x em y 1060.
+    - Autoajuste: font-size = min(340, 880 / largura_medida_em_1px), com mínimo de 150 px.
+    - Palavra que não cabe a 150 px (ex.: "profundidade."): quebre em 2 linhas por sílaba, com hífen ("profun-" / "didade."), cada linha ≥ 150 px; o meio do bloco (do topo da altura x da 1ª linha à base da 2ª) em y 940, no mesmo lugar de "ideia.".
+    - Gigante de 2 palavras ("de novo.", "fica ligado."): uma palavra por linha, as 2 linhas no MESMO corpo (o menor dos dois autoajustes, teto 340 px), entrelinha 0,95, centradas em x 500, o meio do bloco em y 940.
+    - Exceção do ouro (B21): font-size = min(300, 980 / largura), alinhada à esquerda em x 60, meio da altura x em y 940; pode entrar na faixa direita até x 1040, nunca além. Na referência (V04-B), a palavra final vaza do quadro pela direita; aqui ela é longa e é o clímax, então só invade a faixa direita e continua inteira.
+    - Estimativa de corpo com Archivo Black `[VERIFICAR com a fonte instalada]`: "suficiente." ≈ 173 px; "ferramenta." ≈ 156 px; "profundidade." ≈ 130 px (abaixo de 150 → quebra com hífen); "diferente." em ouro ≈ 210 px; "novo." ≈ 333 px (perto do teto de 340).
+4.2 Linha pequena:
+    - Archivo Black 44 px, minúsculas, tracking −0,01 em, tinta a 72 %;
+    - alinhada à esquerda em x 64; linha de base = topo da palavra gigante − 36 px;
+    - no máximo 2 linhas e 880 px.
+    - Linha de baixo (complemento dos princípios na B18–B20, "agora." na B21, "que a gente te manda o…" na B24): Archivo Black 36–44 px, tinta a 72 %, linha de base 90 px abaixo da base da gigante.
+4.3 Rótulo do objeto ("último post · [data]", nomes dos cartões): Archivo Black 26–28 px, tinta a 72 %.
+4.4 Hierarquia: gigante : linha pequena ≥ 3,4 : 1 (150 : 44) e, na maioria das batidas, ≥ 5 : 1. Uma palavra gigante por batida (2 só quando a fala é uma unidade: "de novo.", "fica ligado.").
+4.5 Pontuação faz parte do desenho: ":" em "tudo:", "," em "começo,", "." em "sumiu." e as aspas da palavra-chave são desenhadas no mesmo corpo da gigante e às vezes crescem (seção 6).
 
-5. TIPOGRAFIA (PAPÉIS FIXOS, TAMANHOS EM px @1080×1920)
-5.1 F · fala: Inter Tight ExtraBold 800 (fallback Inter Display Bold). Caixa mista. Tracking −2 %. Entrelinha 0,82 (ascendentes e descendentes podem se tocar). 70–150 px. Marfim #FFF6E6 → #E9DFCF (gradiente vertical, background-clip:text). Palavra de sentido: #FFC21A, 10–30 % maior que as vizinhas, com text-shadow: 0 0 18px rgba(255,194,26,.50), 0 0 44px rgba(255,120,0,.30). Sombra geral: 0 4px 12px rgba(18,13,10,.45).
-5.2 I · ideia: Inter Tight Black 900, CAIXA-ALTA, tracking −1 %, entrelinha 0,9. Altura de caixa 106–200 px; largura 600–840 px (56–78 % do quadro). Âmbar #FFC21A (ou marfim nas viradas). Bordas rugosas: filtro SVG <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/> + <feDisplacementMap scale="2.5"/>, estático. Sombra: drop-shadow(0 8px 10px rgba(18,13,10,.65)). Sobre o pergaminho: halo radial #7A4E24 a 70 %, raio 120 px, atrás da palavra.
-5.3 C · conectivo: Instrument Serif Regular (romana, NÃO itálica) [VALIDAR], 56–105 px, marfim #FFF6E6, sombra 0 2px 8px rgba(0,0,0,.5). Nos lock-ups, as serifadas ficam JUSTIFICADAS nas pontas da largura da caixa-alta (uma alinhada à esquerda e outra à direita da mesma linha).
-5.4 L · legenda dentro de cartão: Instrument Serif Regular 48–96 px, #FFC21A, -webkit-text-stroke 2px #120D0A + sombra 0 2px 6px rgba(0,0,0,.6). Uma palavra por vez, centralizada em y ≈ 60 % do cartão.
-5.5 U · interface: Inter Medium 30–56 px, #120D0A sobre pílula #FFF6E6 (border-radius 999px, padding 28px 56px, box-shadow 0 8px 24px rgba(0,0,0,.25)).
-5.6 PT-BR: acentos e cedilha dentro da caixa (não corte o til de "NÃO"); nunca hifenize; "OpenMind" sempre assim; sem emoji; aspas curvas “ ” no CTA.
+5. COMPONENTES (spec exata). Coordenadas no canvas 1080×1920.
+5.1 POST ANTIGO (B0 e B2), desenhado em traço:
+    - B0: cartão 520×650 centrado em (500, 860), raio 36, traço 4 px na tinta da tela, sem preenchimento;
+    - dentro dele, de cima para baixo:
+      - área de imagem quadrada (440×440) com hachura a 45° (linhas de 2 px a cada 18 px);
+      - 3 barras de texto (altura 14 px, larguras 80 %/62 %/40 %, cantos 7);
+      - coração em traço (36 px) à esquerda;
+      - "último post · [PREENCHER: data real]" (4.3), centrado 48 px abaixo do cartão.
+    - B2: o mesmo objeto a 50 % de escala (260×325), centrado em (500, 470), sem o rótulo.
+    - Nada de moldura de celular, ícone ou interface do Instagram.
+5.2 PASTA (B13), desenhada em traço:
+    - pasta 360×260 centrada em (500, 540), traço 4 px #121418 e aba de 140×36 no topo esquerdo;
+    - na âncora "foi", a frente da pasta abre: rotateX de 0 a −32° em 250 ms, ease-out cúbico, com perspectiva de 900 px;
+    - em seguida, 3 cartões em traço (160×200, raio 14) sobem de dentro da pasta, com 120 ms entre um e outro, spring.ui "mais seco" (2,6 Hz · ζ 0,50), parando em leque a −8°, 0° e +8°;
+    - cada cartão tem o nome de um projeto real [PREENCHER] (4.3).
+5.3 LETRAS QUE SOMEM (B9):
+    - 200 ms depois do fim de "sumiu" na voz, as letras "u", "i", "m", "u" e "s" somem da direita para a esquerda;
+    - uma letra a cada 70 ms ± 15 ms (mulberry32), cada uma com a opacidade de 1 → 0 em 40 ms, sem se mexer;
+    - o ponto final fica no lugar e, depois da última letra, cresce 2,2× (pivô no centro do ponto) com spring.heavy do OM-00 (1,0 Hz · ζ 0,65).
+5.4 RISCO À MÃO (B17b):
+    - "ferramenta." em #F5EEE3, no mesmo lugar e tamanho da B17;
+    - um risco de 12 px #F5EEE3, pontas redondas, inclinado −4°, com o desvio vertical variando ±3 px (mulberry32);
+    - desenha da esquerda para a direita em 120 ms (stroke-dashoffset), começando no frame do corte.
+5.5 DOIS-PONTOS E VÍRGULA:
+    - B3: o ":" de "tudo:" cresce de 1,0 a 1,6× (pivô no ponto de baixo) em 300 ms com spring.ui padrão (2,3 Hz · ζ 0,45), 150 ms depois da entrada da palavra;
+    - B22: a "," de "começo," desce 12 px em 200 ms (ease-out), como uma pausa.
+5.6 OURO (B21):
+    - "diferente." #C29B58 (4.1, exceção);
+    - "agora." na linha de baixo em #F5EEE3 a 72 %, na âncora "agora".
+    - Nenhum brilho, contorno ou gradiente no ouro: ele é chapado como o resto.
+5.7 ✦ (B23, UMA vez): estrela de 4 pontas em SVG próprio, 52 px, #3178E6, SOBRE o ponto final de "suficiente.": centro em x = centro do ponto (limitado a x ≤ 910, para a estrela terminar antes de x 940) e y = topo das minúsculas − 46 px. Entra 150 ms depois da âncora com spring.ui padrão (escala 0,4 → 1) e faz um único brilho de 300 ms (opacidade de um contorno de 2 px #A4CEFC de 1 → 0).
+5.8 PALAVRA-CHAVE DIGITADA (B24):
+    - aspas e palavra em #121418, no tamanho da gigante (autoajuste com as aspas incluídas);
+    - as aspas de abertura entram na âncora "comenta" + 150 ms;
+    - as letras são digitadas a 14 letras/s, com intervalos de ±20 % (mulberry32), e as aspas de fechamento vêm por último;
+    - cursor om.blue #3178E6 com largura 0,03 em e altura 0,8 em, logo depois do último caractere: aceso enquanto digita, piscando 530/530 ms depois;
+    - a linha de baixo "que a gente te manda o…" acende palavra por palavra e o vídeo CORTA logo depois do "o".
+5.9 END CARD M0 (32,20–33,10): o end card do OM-00, com om.void #05080F, brilho om.glow e logo oficial com alpha. Duração 0,9 s (máx. 1 s). Corta seco para o frame 0 no loop do player.
 
-6. LINGUAGEM DE MOVIMENTO (NÚMEROS)
-6.1 Entradas de texto: 100–200 ms, easeOutExpo (1 − 2^(−10p)), SEM overshoot. Blur inicial 10–16 px → 0. Deslocamento inicial 0,5 em.
-6.2 Use pelo menos 15 mecânicas diferentes no vídeo (não repita a mesma em mais de 3 beats seguidos):
-    M1 palavra seca (0 ms) · M2 letra a letra (30 ms/letra, escala 0,9→1, blur 6→0) · M3 sobe de baixo (+0,5 em→0, 150 ms, blur vertical 14 px→0) · M4 cai do topo (−0,5 em→0, 150 ms) · M5 entra pela lateral com blur horizontal 20 px→0 em 200 ms, empurrando a pilha anterior +200 px · M6 blur→nítido com escala 1,10→1,00 em 150 ms · M7 revelação L→R por máscara (feather 30 px, 200 ms) · M8 cascata de letras com rotação (−60 px, ±15°→0, stagger 30 ms, 160 ms cada) · M9 letras em arco (Bézier P0=(x−300,y+220), P1=(x−120,y−80), P2=(x,y), 250 ms, stagger 25 ms) · M10 troca no lugar com bloom + RGB split (8 px→0 em 150 ms) · M11 troca seca no lugar · M12 rack focus (camadas de trás 0→14 px em 800 ms, palavra recua 0,88× e +48 px) · M13 karaokê quente (gradiente varrendo 150 ms/palavra) · M14 texto preso ao footage (mesma escala/âncora do zoom) · M15 pilha que sobe e encolhe (0,85×, −80 px, 200 ms) · M16 legenda serifada palavra a palavra no cartão · M17 pílula que herda o movimento do cartão · M18 CTA central uma palavra por vez.
-6.3 Stagger entre palavras: siga a VOZ FINAL em PT (cada palavra nasce 0–2 frames antes do fonema). Nunca um stagger fixo para tudo.
-6.4 Objetos (cartões, mockup, pasta, fotos): mola pesada f = 1,1 Hz, ζ = 0,70 (overshoot ≈ 4–5 %, assenta em ≈ 0,9 s). Clique e pílulas: mola de UI f = 2,3 Hz, ζ = 0,45 (overshoot ≈ 20 %, ≈ 0,6 s). Fórmula e helpers: 03-motion-system/01-tokens-de-movimento.md.
-6.5 Câmera: push lento 1,00→1,06× por plano falado (easeInOutSine); punch-in de 1,12× (corte de escala seco) nas 3 palavras mais fortes (14,30 · 21,30 · 36,15); zoom-out com blur radial (s = 0,10, 20 amostras, 150 ms) em 0,65 e 36,55, com o texto preso; voo 2.5D sobre o pergaminho com perspective 1400 px.
-6.6 Fundo do pergaminho: blur fixo de 8 px + vinheta radial escura 35 %.
-6.7 Motion blur (MB, 8 subframes) em: whips entre cartões, burst de fotos, aparelho subindo, entradas M3/M4/M5.
-6.8 TRANSIÇÃO-ASSINATURA "Vazamento Âmbar" (só em fronteira de frase): 6 frames @30 fps (200 ms), mix-blend-mode: screen. Intensidade por frame: [0,30; 1,00; 0,85; 0,55; 0,25; 0,08]. Cores: núcleo #FFE7A3, meio #FFB238, borda #E8572A, queimado #5A2412. Forma: gradiente radial com centro determinístico por seed + 2 manchas de ruído simplex (escala 0,004) se deslocando 300 px/frame. No frame 5, retângulo #120D0A a 40 % cobrindo 20–35 % da largura (bloco de película). O corte de cena acontece no frame 2 (pico). Nos vazamentos de 0,30 s e 37,45 s, no frame 2, a ESTRELA DE 4 PONTAS: 4 raios de 260 px × 2 px (#A4CEFC → transparente), núcleo 18 px #FFFFFF, halo 90 px #4F93F5 a 40 %, rotação 0→8° em 3 frames.
-6.9 Outras transições (só estas): zoom-out com blur 150 ms · véu café (#3A2614 multiply 50 % + blur 8 px, 150 ms) · flash creme 1 frame #FFF6E6 · whip com MB 150 ms · objeto que sobe e cobre (300 ms) · burst + mergulho na foto (450 ms) · wipe creme 2 frames · pan lateral 250 ms · entrada lateral de moldura com blur 200 ms · corte seco.
+6. LINHA DO TEMPO (batida a batida; âncoras = palavras da voz; tempos nominais)
+Regra geral de cada batida:
+- CORTE SECO para a tela da batida, 80 ms antes da 1ª palavra do trecho;
+- as palavras da linha pequena acendem nas suas âncoras;
+- a palavra gigante cai na sua âncora (7.1);
+- nada sai animado: a batida seguinte simplesmente substitui a anterior.
+B0 0,00–0,30 navy: o post antigo (5.1) já está inteiro no frame 0. Silêncio.
+B1 0,30–1,45 creme:
+  - "de novo." gigante já entra no frame do corte (exceção do gancho: ela precisa ser lida até 0,6 s, RV-11 ⛔);
+  - "vamos" e "tentar" acendem na linha pequena com a voz.
+B2 1,45–3,10 navy: post antigo pequeno (5.1) no terço de cima; linha pequena "da última vez que a gente se apresentou" (2 linhas); gigante "aqui,".
+B3 3,10–4,30 creme: "a gente prometeu ensinar" + gigante "tudo:"; os dois-pontos crescem (5.5).
+B4–B6 4,30–6,40 navy/creme/navy: um tema por batida [PREENCHER], só a gigante, com a vírgula ou as reticências desenhadas.
+B7 6,40–7,10 creme: "e" + gigante "mais.".
+B8 7,10–8,50 navy: "a gente disse:" + gigante "fica ligado.".
+B9 8,50–9,90 creme: "e aí" + gigante "sumiu.". As letras somem e o ponto cresce (5.3). A MÚSICA SOME na âncora "sumiu" (fade de 80 ms).
+B10 9,90–11,00 navy: "por" + gigante "[PREENCHER: tempo real].".
+B11 11,00–12,40 creme: "não porque faltou" + gigante "ideia.".
+B12 12,40–13,60 navy: "faltou" + gigante "profundidade." (2 linhas se precisar, 4.1), com o bloco ocupando o MESMO lugar de "ideia.". A MÚSICA VOLTA no tempo forte, junto com a palavra.
+B13 13,60–15,00 creme: "então a gente foi" + gigante "fazer:" + pasta (5.2) no terço de cima.
+B14–B16 15,00–17,50 navy/creme/navy: uma prova real por batida [PREENCHER].
+B17 17,50–19,60 creme: "mas o que mudou tudo não foi a" (palavra por palavra) + gigante "ferramenta.".
+B17b 19,60–20,00 navy: a mesma "ferramenta." no mesmo lugar, riscada à mão (5.4).
+B18 20,00–21,90 creme: "foi aprender a" + gigante "[P1]." + linha de baixo opcional com o complemento [PREENCHER].
+B19 21,90–23,50 navy: "a" + gigante "[P2]." + complemento opcional.
+B20 23,50–25,20 creme: "e a" + gigante "[P3]." + complemento opcional.
+B21 25,20–26,90 navy: "então este perfil está" + gigante "diferente." em OURO (5.6) + "agora." embaixo. Riser antes, impacto na palavra (8.4).
+B22 26,90–28,40 creme: "se você está aqui desde o" + gigante "começo," (vírgula, 5.5).
+B23 28,40–29,80 navy: "esperou o" + gigante "suficiente." + ✦ (5.7).
+B24 29,80–32,20 creme: "comenta" + palavra-chave digitada (5.8) + "que a gente te manda o…". CORTE no meio da frase.
+END 32,20–33,10: end card M0 (5.9). Loop para o frame 0, que volta ao post antigo: o vídeo "tenta de novo".
 
-7. LINHA DO TEMPO SEGUNDO A SEGUNDO (39,5 s · 1185 frames · posições em px do canvas 1080×1920)
-0,00–0,30 · TEASER: frame do beat 9 (pasta aberta com fotos em leque) sobre papel #F3EBDD. Sem voz. Frame 0 já é intrigante sem texto.
-0,30–0,50 · ✦ Vazamento com estrela; corte no pico (0,33).
-0,35–0,80 · Set A MCU. "Vamos" F 200 px marfim em (300; 760), entra seco no corte. Push 1,00→1,03. 0,65–0,80 zoom-out com blur radial: o plano recua 1,30× e "Vamos" encolhe junto (M14) até (170; 640), 110 px.
-0,75–1,45 · Plano médio com mesa. Pilha à direita (x 560–940, alinhada à direita em x = 940): "tentar" F âmbar 150 px em y 880–1030 (M3, 0,78) · "de" F 90 px (M1, 1,05) · "novo" F âmbar 160 px em y 1100–1260 (M2, 1,10–1,22).
-1,45–1,60 · Véu café + blur 8 px; a pilha cai 120 px com MB.
-1,60–2,85 · Set A CU em janela quase quadrada: barras #120D0A de 0–380 px e 1380–1920 px. Fundo dessaturado 60 % e disco escuro radial atrás da cabeça. 1,65–1,75: MARCAÇÃO À MÃO om.glow #4F93F5 em volta dos olhos (retângulo de 300×130 px, traço duplo de 7 px, cantos passando do ponto 14 px, desenho por stroke-dashoffset em 100 ms, boil de vértices ±2 px a 12 fps, rastreada por 4 pontos); some em fade 2,40–2,50. Texto à direita (x 520–940): "Da" F 70 px (1,70) · "última" F âmbar 120 px (M2, 1,80–1,98) · "vez" F 90 px (2,05).
-2,85–3,05 · Vazamento (sem estrela).
-3,05–4,40 · Set A plano médio. Pilha 1 à direita: "que a gente" F 110 px (3,05) → em 3,30–3,50 entra "se apresentou" F âmbar 120 px pela esquerda (M5) em (520; 1030), empurrando a pilha 1 para a direita (+200 px, sai parcialmente do quadro pela DIREITA só até x = 940 visível) · "aqui" F 100 px (M3, 3,70) em (420; 1180).
-4,40–6,35 · Papel #F3EBDD. Mockup de celular (moldura #120D0A, raio 64 px) cai do topo com blur 12→0 e MB (150 ms, mola pesada) e faz push-in 1,00→1,60× (largura 424→680 px), descendo o centro de y 700 para 900 (cubic-bezier(0.7,0,0.3,1) em 1,7 s). Na tela do mockup: post antigo REAL tocando [PREENCHER], com o avatar oficial da OpenMind no cabeçalho. Legenda do post antigo palavra a palavra, se houver.
-6,35 · Flash creme #FFF6E6, 1 frame.
-6,40–10,35 · Planta de projeto em pergaminho (desenho próprio da ÓRBITA: grade, cotas, carimbo "[PREENCHER: nome do projeto]"), blur 8 px. Rota om.royal 8 px desenhada por stroke-dashoffset acompanhando a câmera. 4 cartões squircle (raio 12 % da largura do cartão, borda #FFF6E6 4 px, sombra 0 16px 40px rgba(0,0,0,.35), rotateX 6° rotateY −8°) com b-roll real; cada um entra com blur 12→0 (mola pesada) e sai com whip MB de 150 ms na direção da rota. Pílulas Inter Medium 52 px #120D0A em #FFF6E6: tema 1 (6,40–7,15, pílula centrada em (520; 1310)) · tema 2 (7,20–7,85, (580; 1160)) · tema 3 (7,95–8,85, (530; 1245)) · tema 4 (8,90–9,60, (505; 1170)) · "e mais…" (9,80–10,35, pílula maior em (690; 870), texto 56 px). [PREENCHER: temas].
-10,35–10,40 · Vazamento.
-10,40–11,50 · Set A MCU: "a gente" F 90 px (10,45) · "disse" F âmbar 110 px (10,55) à direita (x ≤ 940). 10,70–11,00: tablet com moldura grafite sobe de y +900 px a 0 e cresce 0,6→1,2× (MB) até cobrir; na tela, o post antigo [PREENCHER]; push + rotação 0→3°.
-11,55–13,65 · Set D (plano fixo). Lock-up central: "e aí" C 84 px marfim alinhado à esquerda em x 150 (y 338) · "a gente" C 84 px alinhado à direita em x 930 (y 338) · "SUMIU" I âmbar, caixa 200 px, largura ≈ 700 px, centro (540; 470), M6 em 12,00 · 12,15–12,35 DISSOLVE: o porta-voz some (placa limpa) e a cadeira fica vazia; durante o dissolve, o braço passa na frente de "SUMIU" (matte) · "por" C esq. (y 1120) · "mais de" C dir. (12,70) · "[PREENCHER: UM ANO]" I âmbar 126 px em (540; 1254), M6 em 13,20.
-13,65–13,75 · Vazamento.
-13,75–17,05 · Set B MCU. "NÃO" I tijolo #D3361F 165 px em (540; 300), M6 (13,75) · "PORQUE" I âmbar 124 px, largura ≤ 840 px, em (540; 474) ATRÁS da cabeça (matte) (13,95) · "faltou" C 94 px marfim em (600; 1213) (14,10) · "IDEIA" I âmbar 135 px em (540; 1357), M3 (14,60) · punch-in 1,12× (14,30). 15,25: "NÃO" → "MAS" I marfim 140 px no mesmo lugar (M10). 15,25–16,05 RACK FOCUS (M12): PORQUE, "faltou" e IDEIA desfocam 0→14 px; PORQUE recua 0,88× e desce 48 px; 15,80 PORQUE vira contorno #FFC21A de 6 px na frente, com preenchimento só dentro da silhueta. 16,10–16,40 "faltou" volta ao foco com karaokê quente (M13). 16,70: IDEIA → PROFUNDIDADE (M11) I âmbar, caixa reduzida para caber em 840 px (≈ 105 px).
-17,05 · Vazamento de 1 frame.
-17,10–18,90 · Papel #F3EBDD. Pasta om.blue #3178E6 (SVG, 324×273 px → 500×352 px ao clicar), rótulo "Projetos" Inter Medium 34 px #120D0A + pílula cinza #E4DCCD "[PREENCHER: nº real de arquivos]" (se não houver número real, só "Projetos"). Entrada em mosaico (W/16 → W/4 → nítido, 17,10–17,15). Palavras na face da pasta, Inter Tight ExtraBold #120D0A, troca seca: "então" (17,10) · "a gente" (17,55) · "foi" (17,95) · "fazer" (18,30), 60→105 px. Cursor de mão (SVG 64 px) em Bézier cúbica de (870; 1400) até (560; 900), 17,15–17,80; clique 17,80 (pasta scale 1→0,95→1 em 100 ms, mola de UI); fotos reais em leque 17,85–18,60; burst 18,65–19,10: 6–8 fotos com velocidade seedada, ±25°, escala 1→1,4, MB; o fundo escurece para #2A1C12 e a câmera mergulha na foto 1 (match cut).
-18,90–20,90 · Pergaminho. 3 fotos reais impressas (borda #FFF6E6 18 px, rotação ±5–12°, sombra) com rótulos U 52 px: prova 1 (19,15–19,60) · prova 2 (19,70–20,10) · prova 3 (20,25–20,85). Whip com MB 150 ms entre elas. [PREENCHER: provas reais].
-20,90–22,25 · Corte com zoom-blur. Set A MCU: frase-síntese [PREENCHER] em 2 linhas: linha 1 F âmbar 90 px em (540; 1035) por M7 (20,90–21,10); linha 2 F marfim 100 px em (540; 1135) por M8 (21,50–21,70). Punch-in 1,12× em 21,30.
-22,25–22,35 · Vazamento.
-22,35–25,00 · Set C CU (tecido #12261C). Pilha à direita (x 560–940, alinhada à direita): "Mas o que" F 120 px (22,45) · "mudou" F âmbar 110 px em arco (M9, 22,60–22,85) · "tudo" F 100 px (22,95). 24,00: a pilha sobe e encolhe (M15). "não foi" F 80 px em arco (M9, 24,05) em (360; 1150) · "a ferramenta" F âmbar 110 px (M3, 24,45) em (470; 1252). [VALIDAR frase].
-25,00–25,10 · Vazamento de 1 frame + wipe creme de 2 frames.
-25,15–27,25 · Pergaminho + cartão escuro #120D0A 9:16 (540×960, raio 48 px) que se aproxima (mola pesada); b-roll real em fade (25,80). Lock-up do princípio 1: "foi" C (360; 300) · "aprender" C (745; 300) · "[VERBO 1]" I âmbar 120 px em (540; 380) · "um" C · "[OBJETO 1]" I âmbar 126 px em (540; 1420) · legendas L dentro do cartão: "para que…" palavra a palavra (26,30 →). [PREENCHER].
-27,25–30,10 · Pan para a esquerda 250 ms até o cartão 2; princípio 2 com a mesma gramática (lock-up no topo: C 64 px + I âmbar 93 px em y 272–378; legendas L). [PREENCHER].
-30,10–33,65 · Moldura marfim de 16 px entra pela direita com blur (200 ms); princípio 3 (C 54 px + I âmbar 98 px no topo; legendas L). 31,30–31,95: a moldura vira TRÍPTICO (3 painéis com b-roll real) e faz zoom-out até 680×510 px. [PREENCHER].
-33,65–33,75 · Vazamento.
-33,75–34,95 · Set B MCU. "ENTÃO ESTE" I marfim 112 px em (540; 296), M6 (33,75) · "PERFIL" I âmbar 170 px ATRÁS da cabeça em (540; 467) (34,10) · "está" C 105 px em (190; 1093) (34,30) · "DIFERENTE" I âmbar 106 px, largura ≤ 840 px, em (540; 1240) (34,50) · "agora" C 102 px em (800; 1365), SOBREPOSTO à borda de "DIFERENTE" (34,70).
-34,95–35,05 · Vazamento.
-35,05–37,45 · Set C CU. Pilha direita (alinhada em x 940): "Se você" F 70 px (35,10) · "está" F 68 px (35,35) · "aqui" F âmbar 90 px (35,50) · "desde" F 80 px (35,70) · "o começo" F âmbar 90 px (35,85–36,10). Punch-in 1,12× (36,15). 36,55–36,70: zoom-out com blur; a pilha encolhe junto (M14). Pilha esquerda (x 140–650): "você" F 70 px (36,65) · "esperou" F âmbar 104 px (36,75) · "o" F 72 px (37,05) · "suficiente" F âmbar 140 px (37,25).
-37,45–37,65 · ✦ Vazamento com estrela.
-37,60–39,50 · Set A plano aberto. CTA central em (540; 900), uma palavra por vez, troca seca: "Comente" F 64 px marfim (37,65) · "“[PALAVRA]”" F âmbar 110 px (38,00–38,45; fica 450 ms) · "e" (38,50) · "eu" (38,60) · "te" (38,70) · "mando" (38,80) · "o" (39,00) · "[guia]" F 90 px (39,15). A voz termina cortada ("…o gui–") e o vídeo volta ao teaser (loop).
+7. MOVIMENTO (números)
+7.1 Entrada da palavra gigante (medida no V04-B):
+    - translateY de −40 px a 0 e desfoque de 30 px a 0 em 100 ms (3 frames), ease-out expo; opacidade de 0 a 1 em 40 ms;
+    - depois de pousar, a gigante deriva +6 px para baixo, linear, até o corte seguinte (nada parado, como no V04-B);
+    - t0 = âncora − 30 ms;
+    - sem escala, sem quique, sem rotação.
+7.2 Palavra da linha pequena: opacidade de 0 a 1 e desfoque de 8 a 0 px em 100 ms, sem deslocamento; t0 = âncora − 50 ms. O texto pode chegar até 100 ms ANTES da fala, nunca depois. Exceção única: a gigante da B1.
+7.3 Corte: 0 ms, sempre. Nada de fade, wipe, light leak ou transição desenhada. O "ponto final" de cada frase é a pontuação gigante e o corte.
+7.4 Efeitos: ver 5.2–5.8. Molas do OM-00:
+    - spring.ui padrão 2,3 Hz · ζ 0,45 (overshoot 20,5 %);
+    - spring.ui "mais seco" 2,6 Hz · ζ 0,50 (16,3 %);
+    - spring.heavy 1,0 Hz · ζ 0,65 (6,8 %).
+7.5 Vida contínua: o grão fervendo a 12 fps é a vida da tela. Nenhuma batida pode ficar > 0,8 s sem evento: palavra que acende, efeito ou corte. A B17 e a B24 são longas e precisam das palavras da linha pequena acendendo no ritmo da voz.
+7.6 Metas de ritmo:
+    - 26 batidas + end card; 1 batida a cada 1,24 s em média; listas a 0,7–0,9 s por batida;
+    - ≥ 3,0 eventos visuais/s (cada palavra que acende conta);
+    - maior trecho sem evento ≤ 0,8 s;
+    - 1ª palavra ≤ 0,40 s (o corte da B1 vem 80 ms antes dela, em 0,30 s); palavra gigante legível no frame de 0,5 s.
 
-8. SOM (TEMPOS)
-8.1 Voz: −16 LUFS na edição; master final −14 LUFS integrado, true peak −1 dBTP. De-esser leve; nada de reverb.
-8.2 Trilha [PREENCHER]: piano/pad 70–80 BPM, entra em 0,30 junto com a voz (0,00–0,30 em silêncio), −22 dB sob a voz (ducking de 6 dB com ataque de 20 ms e release de 250 ms), sobe 3 dB no mapa (6,4–10,3 s) e na cena da pasta (17,1–18,9 s).
-8.3 SFX (−18 a −24 dB): queimado/whoosh em cada vazamento (0,30 · 2,85 · 10,35 · 13,65 · 17,05 · 22,25 · 25,00 · 33,65 · 34,95 · 37,45); brilho cristalino curto (≤ 300 ms) nos 2 vazamentos com estrela; papel nos cartões (6,40 · 7,20 · 7,95 · 8,90 · 9,80); queda do mockup (4,40); tablet subindo (10,70); clique de mouse (17,80); fotos voando (18,65); obturador de câmera nas fotos de prova (19,15 · 19,70 · 20,25); "thump" grave curto nos punch-ins (14,30 · 21,30 · 36,15); estalo seco nas trocas NÃO→MAS (15,25) e IDEIA→PROFUNDIDADE (16,70).
-8.4 Sem música do criador da referência. Sem som de "notificação" genérico.
+8. SOM (mix final −14 LUFS integrado ±1, pico real ≤ −1 dBTP)
+8.1 Voz humana, seca, compressão leve (razão 3:1, ataque 10 ms, release 120 ms). 1ª palavra em ≤ 0,40 s (no original, 0,30 s). Pausas entre frases ≤ 250 ms.
+8.2 Trilha licenciada a −24 LUFS sob a voz, com ducking de −6 dB (sidechain: ataque 30 ms, release 250 ms).
+    - SOME em "sumiu" (fade de 80 ms) e VOLTA no tempo forte de "profundidade.": são 3,5 s só de voz.
+    - Corta seco em 32,20, junto com a voz cortada no meio da frase.
+8.3 Cortes: um "toc" seco de papel (40 ms, −28 dB) em cada corte de batida. Nas listas (B4–B7 e B14–B16), o toc pode cair na batida da música.
+8.4 SFX (todos discretos; nunca mais alto que a voz):
+    - letras que somem: tique mínimo por letra (−34 dB); ponto crescendo: "boom" grave e curto (−26 dB);
+    - pasta: aba de papel (−28 dB); cartões: 3 pops macios (−30 dB);
+    - risco: marcador riscando, 120 ms (−26 dB);
+    - riser de 600 ms antes de "diferente" (pico −24 dB) e impacto suave (boom + papel, −22 dB) na palavra;
+    - ✦: brilho de 300 ms (−26 dB);
+    - digitação: 1 tique por letra (−32 dB);
+    - end card: assinatura sonora da OpenMind [PREENCHER].
+8.5 Nada de whoosh nos cortes. O M5 é seco: o som é de papel e de tecla, não de "transição".
 
-9. LEGENDAS
-9.1 O texto cinético É a legenda (cada palavra falada aparece na tela no seu papel F/I/C). Não sobreponha uma faixa de legenda extra.
-9.2 Gere também um .srt fiel à fala (acessibilidade) e a legenda do post com o CTA repetido: "Comente [PALAVRA] e receba o [material]" [PREENCHER].
+9. LEGENDAS, LEITURA E ZONAS SEGURAS
+9.1 A linha pequena + a palavra gigante formam a legenda: toda a fala está escrita na tela, na ordem da fala (RV-31 ⛔, RV-23).
+9.2 Legenda do post: 1ª linha com o reposicionamento ("Este perfil está diferente agora.") [VALIDAR]; a palavra-chave do CTA na fala, na tela e na legenda (RV-72); 3–5 hashtags (RV-71 ⛔).
+9.3 Zonas seguras (overlay em todo style frame): nada essencial fora de x 60–940 e y 250–1500.
+    - Objetos: y 260–1270 (os cartões da pasta sobem até y ≈ 260; o rótulo do post antigo é o ponto mais baixo). Objeto da B2 até y 633 e pasta da B13 até y 670, para não encostar na linha pequena.
+    - Gigante: meio da altura x em y 940 (com objeto, y 1060). Linha pequena: acima da gigante, y ≈ 560–880. Linha de baixo: base da gigante + 90 px (≤ y 1240).
+    - Só o rabo de "diferente." pode entrar em x 940–1040.
+9.4 Teste "só as gigantes": leia em sequência só as palavras gigantes. Elas precisam contar a história sozinhas: "de novo. aqui, tudo: … mais. fica ligado. sumiu. [tempo]. ideia. profundidade. fazer: … ferramenta. [P1]. [P2]. [P3]. diferente. começo, suficiente. "[PALAVRA]"".
 
-10. ZONAS SEGURAS (OM-00)
-Nada de texto em: topo 0–250 px, base 1500–1920 px, esquerda 0–60 px, direita 940–1080 px. (A referência viola isso; nós não.) Barras, fundos e grafismos podem passar dessas zonas; texto não. Exceção controlada: uma pilha empurrada pode sair pela borda ESQUERDA (x < 60) se ≥ 80 % da palavra ficar visível e não for palavra-ideia nem CTA [VALIDAR].
+10. STYLE FRAMES → PARE (Gate 2)
+10.1 Renderize 8 style frames em 2160×3840 (PNG), cada um no momento mais completo da batida:
+    - B0 (0,20);
+    - B1 (1,30);
+    - B9 (9,70, só o ponto);
+    - B12 (13,40);
+    - B13 (14,80, pasta aberta);
+    - B17b (19,90, risco);
+    - B21 (26,70, ouro + "agora.");
+    - B24 (31,90, palavra-chave + cursor).
+10.2 Para cada um, entregue 2 versões (limpa e com overlay de zonas seguras), mais uma prancha de contato com os 8.
+10.3 Meça e informe, por frame:
+    - % de ouro e de azul;
+    - contraste de cada texto;
+    - largura ocupada pela gigante;
+    - y mínimo e máximo do conteúdo.
+10.4 PARE e espere aprovação. Não anime nada antes do OK.
 
-11. PROCESSO E GATES (OBRIGATÓRIO)
-11.1 Gate 1 (roteiro): entregue a tabela de beats com fala final, marcação F/I/C de cada palavra, o mapa frase→cenário e a lista de [PREENCHER] resolvidos. PARE e espere aprovação.
-11.2 Gate 2 (style frames): entregue 8 PNGs 1080×1920: (1) frame 0 teaser; (2) 1,2 s pilha "tentar de novo"; (3) 2,2 s close com marcação azul; (4) 7,0 s pergaminho com rota e cartão; (5) 12,6 s "SUMIU" com a cadeira vazia; (6) 15,9 s rack focus com PORQUE em contorno; (7) 18,2 s pasta azul com cursor; (8) 34,8 s "ESTE PERFIL / DIFERENTE". Entregue também cada frame SEM texto (teste do quadro que para sozinho) e uma prancha com a paleta e os contrastes. PARE. Não anime nada antes da aprovação explícita.
-11.3 Animação: monte cena a cena; renderize um preview 540×960 (DSF 1) para conferir a sincronia texto-fala (tolerância ±2 frames); só depois renderize o master.
-11.4 Gate 3: Scorecard ≥ 85 + Padrão "nada simples" + checklist anti-IA + QC numérico (item 13).
+11. ANIMAÇÃO (depois do OK)
+11.1 Gere os timestamps por palavra da voz. Monte e mostre a tabela de batidas (2.3) com os tempos reais antes de renderizar.
+11.2 Renderize uma prévia em 540×960, 30 fps, sem motion blur, para conferir os cortes na voz. Depois, o master.
+11.3 Confira 4 instantes de cada batida (corte, gigante entrando, meio, último frame):
+    - palavra gigante cortada;
+    - hífen mal colocado;
+    - linha pequena sobre a gigante;
+    - corte que chega depois da palavra;
+    - ouro fora da B21;
+    - banding no navy.
 
-12. ENTREGÁVEIS
-- om-r###_master_2160x3840.mp4 e om-r###_1080x1920.mp4 (H.264, yuv420p, +faststart, AAC 320 kbps)
-- capa 1080×1920 PNG (frame de 34,8 s, legível no recorte 3:4 central)
-- .srt da fala; legenda do post com CTA; ficha de produção preenchida (13-producoes/OM-R###-slug/)
-- pasta do projeto: cenas HTML, assets (fotos, b-roll, mattes), script de render, mix.wav, relatório de QC com os números
+12. ENTREGA
+- OM-R###_master-2160x3840.mp4 e OM-R###_1080x1920.mp4.
+- mix.wav e a tabela de batidas com os tempos reais (JSON).
+- 8 style frames.
+- Capa 1080×1920 separada: "de novo." gigante sobre o creme, com o post antigo em traço acima, legível no miolo 3:4 (RV-73 ⛔).
+- Relatório de QC (seção 13).
 
-13. QC · METAS NUMÉRICAS (meça no render com a ferramenta de estudo de vídeo)
-- Duração 38–40 s · cortes reais ≥ 25/min · trocas de cena (com cartões) ≥ 35/min
-- Eventos visuais ≥ 3,5/s no total e ≥ 6/s em 0–3 s
-- Maior trecho sem novidade ≤ 0,9 s
-- Palavras/s 3,3–3,8 · 1ª palavra ≤ 0,35 s · 1º texto gráfico ≤ 0,40 s
-- ≥ 15 mecânicas de texto diferentes; ≤ 1 palavra-ideia por frase; 1 palavra âmbar por linha falada
-- 10 ± 2 vazamentos, todos em fronteira de frase; estrela em exatamente 2
-- Contraste: texto < 100 px ≥ 4,5:1; ≥ 100 px ≥ 3:1 (com sombra)
-- Zero texto fora das zonas seguras (overlay de conferência em 6 frames)
-- Sincronia texto-fala ±2 frames; nenhum frame preto acidental; loudness −14 LUFS ±1
-- Anti-repetição: paleta, objeto-herói e transição-assinatura diferentes dos 6 últimos posts
+13. QC NUMÉRICO (tudo precisa passar)
+- Duração 31,5–35,0 s (nominal 33,10); 30 fps CFR; 2160×3840 e 1080×1920; áudio AAC 48 kHz; −14 LUFS ±1; pico real ≤ −1 dBTP.
+- 26 batidas + end card; cortes secos (0 ms) em 100 % das trocas; nenhuma batida > 2,5 s; maior trecho sem evento ≤ 0,8 s.
+- 1º conteúdo no frame 0; 1ª palavra ≤ 0,40 s; gigante "de novo." visível antes de 0,6 s.
+- Texto × fala: cada palavra entra entre 100 ms antes e 0 ms depois da sua âncora (exceção: a gigante da B1).
+- Creme ≥ 50 % do tempo; ouro só na B21 e ≤ 5 % da tela; ✦ exatamente 1× (B23); cursor só na B24; ouro e azul nunca no mesmo quadro; Orbe e logo só no end card; end card ≤ 1 s.
+- Contraste: tinta ≥ 14:1; linha pequena ≥ 6:1; ouro 6,6:1; cursor e ✦ ≥ 3:1.
+- Zonas seguras respeitadas (exceção: o rabo de "diferente." até x 1040).
+- Nenhuma foto, rosto, print, interface ou logo de terceiros. Nenhum fato sem fonte.
+- Checklist anti-cara-de-IA (seção 15) 100 %.
+- Scorecard ≥ 85 e Padrão "nada simples" aprovado.
 
 14. PROIBIÇÕES
-- Nome, rosto, voz, música, frases, mapa da Europa, fotos ou post do criador da referência.
-- Voz por IA, avatar, dublagem; fotos/locações geradas por IA como "prova".
-- Números, clientes, depoimentos ou prazos inventados (sem dado = [PREENCHER] e demonstração).
-- Apresentação ("somos a OpenMind", "oi, eu sou…") nos 3 s iniciais; logo no começo.
-- Paleta azul-tech, neon frio, roxo, glassmorphism, Orbe, anel orbital neste molde.
-- Uma fonte só; fade-up de 300 ms em tudo; tudo centralizado; todas as palavras do mesmo tamanho; todo texto branco.
-- Dissolve cruzado genérico no lugar do vazamento; vazamento no meio da frase.
-- Retângulo vetorial perfeito no lugar da marcação à mão.
-- Date.now(), Math.random(), <video>.currentTime; reinstalar Playwright.
+- Pessoa, rosto, avatar ou voz sintética. A voz é humana; sem voz gravada, PARE.
+- Gradiente decorativo, brilho, sombra, vinheta, 3D, glassmorphism, partículas: o M5 é chapado.
+- Fade, wipe, light leak ou qualquer transição entre batidas: só corte seco.
+- Ouro sobre o creme; ouro em mais de uma palavra; azul e ouro no mesmo quadro; qualquer cor fora da lista da seção 3.
+- Caixa alta, Title Case ou outra família tipográfica.
+- Copiar frases do V07 em inglês ou a lista de viagens dele (Japão, Dubai, Vietnã, "billion-dollar brands"); copiar "INTRO" como palavra-chave.
+- Moldura de celular, ícone, interface ou print do Instagram.
+- Inventar tempo sumido, prova, projeto, cliente ou número.
+- Palavra cortada na borda (exceto o rabo do ouro até x 1040); texto essencial nas zonas seguras; corte fora da voz.
+
+15. ANTI-CARA-DE-IA (checar no Gate 2 e no Gate 3)
+- Os cortes seguem a voz humana, com o ritmo irregular dela, e não um metrônomo. As listas aceleram e os momentos-chave seguram.
+- Grão de papel fervendo a 12 fps: a tela parece impressa, não "renderizada".
+- Pontuação como desenho (":" crescendo, "," descendo, "." sozinho): decisão de diretor de arte.
+- "sumiu." perdendo as letras em intervalos irregulares, e a música sumindo junto: a ideia vira imagem e som.
+- Risco à mão irregular (±3 px) em "ferramenta.", não um text-decoration de CSS.
+- Objetos em traço com uma data real: "o post antigo" é nosso, não um ícone genérico.
+- Hífen de verdade nas palavras longas, como na diagramação de revista.
+- Um único momento de cor (o ouro). A contenção é o sinal de gosto.
+
+Antes de entregar, olhe os seus frames com calma, compare com as metas e itere até parecer feito por um estúdio que cobra caro.
 === FIM DO PROMPT ===
 ```
 
 ### 12.5 Botões de variação
 
-Dois vídeos feitos a partir deste molde **têm de mudar pelo menos 4 botões**, entre eles obrigatoriamente **paleta** e **objeto-herói** (regra anti-"tudo igual" do dono e RV-43 ⛔ do [Livro de Regras Virais](../../04-motor-viral/06-livro-de-regras-virais.md)).
+Os botões mudam **mundo, acento, componentes e tipografia**. A estrutura fica: recomeço → sumiço → antítese → prova → princípios → reposicionamento → CTA cortado. Não invente cores fora de [`combos-de-cor.json`](../combos-de-cor.json). Registre o combo usado no registro de variação, para não repetir o mesmo mundo em posts seguidos (RV-43 ⛔).
 
-| Botão | Opções (escolha 1) |
-|---|---|
-| Paleta (60/30/10 + texto) | Diário Âmbar · Blueprint Noturno · Polaroid Clara · (nova, criada pelo método 60/30/10 da [Tradução OpenMind](../07-traducao-openmind.md)) |
-| Placa-textura | pergaminho/planta · papel milimetrado azul · mesa vista de cima com papéis · jornal/recorte · caderno de anotações |
-| Objeto-herói da cena de UI | pasta · janela de navegador · planilha que se apaga · caixa de entrada com e-mails · cartão de ponto |
-| Objetos da lista | cartões squircle · fichas técnicas (index cards) · negativos de filme · post-its · polaroids com fita |
-| Tipografia da ideia | Inter Tight Black rugosa · Anton (Impacto) · Inter Tight Black limpa com contorno |
-| Tipografia do conectivo | Instrument Serif Regular · Instrument Serif Italic · Inter Tight Light |
-| Layout | pilha à direita, rosto à esquerda · **espelhado** (pilha à esquerda, rosto à direita) · lock-up central |
-| Transição-assinatura | Vazamento Âmbar · queimado azul de cianótipo · rasgo de papel · flash de obturador |
-| Marcação à mão | caixa nos olhos · círculo na mão · sublinhado sob a palavra |
-| Ritmo | 39 s denso (4 eventos/s) · 28–32 s tenso (4,5 eventos/s) |
-| Som | piano/pad 70–80 BPM · pulso sintético 90 BPM · acústico com percussão de mão |
+| Botão | A · principal: **C10 Creme & Ouro (M5)** | B · **C11 Palco Lima (M6)** | C · **C09 Gradiente Gelo (M4)** |
+|---|---|---|---|
+| Tema | "Vamos tentar de novo": relançamento do perfil | "Não faltou ferramenta. Faltou processo." (opinião forte) `[VALIDAR]` | "O mapa de um projeto": como a OpenMind trabalha, etapa por etapa `[VALIDAR]` |
+| Duração | ≈ 33 s · 26 batidas | ≈ 20 s · 6 cenas no palco | ≈ 30 s · 8 cenas |
+| Tela clara | creme #EAE4D6 chapado + grão 3 % | só 2 respiros claros #EDEDED chapados (0,6 s cada), com tinta #0B0B0C | `linear-gradient(225deg, #A4CEFC 0%, rgba(164,206,252,.5) 38%, #F6F5F6 72%)` |
+| Tela escura | navy #101C2C chapado + grão 3 % | palco: `radial-gradient(55% 42% at 50% 36%, #2C2C2C 0%, #151515 45%, #060606 100%)` | `radial-gradient(55% 5% at 50% 50%, rgba(79,147,245,.70), transparent 72%), radial-gradient(85% 45% at 50% 50%, rgba(79,147,245,.25), transparent 72%), #071533` |
+| Proporção | creme 55 % · navy 42 % | escura ≈ 90 % · respiros claros ≈ 10 % (o M6 pode inverter, com ≥ 2 respiros) | clara 55 % · escura 30 % · cheia ≤ 10 % |
+| Tinta | #121418 / #F5EEE3 | #EDEDED no palco (15,6–16,8:1) / #0B0B0C nos respiros (16,8:1) | #0E2A6B no claro (12,4:1 sobre #F6F5F6) / #F4F8FF no escuro (16,9:1) |
+| Acento e onde | **ouro #C29B58 só em "diferente."** sobre o navy (6,6:1) | **lima #DFFF12 só no escuro** (16,0–17,3:1): a palavra de virada em serifa itálica, o ponto final e 3 cintilâncias (+ ×) | azul #3178E6 ≈ 2 % (rota, nós, cursor) + **1 momento cheio om.blue #3178E6 ≤ 1 s** no reveal (texto #F4F8FF, 4,0:1, só ≥ 24 px bold) |
+| Componentes | palavra gigante por batida, linha pequena, pontuação desenhada, post antigo e pasta em traço | **objeto-herói no palco**, numa moldura de vidro escuro arredondada: uma ferramenta desenhada em 3D simples (CSS/SVG) que "vira" um fluxo de 3 nós; texto atrás do objeto; palavra trocada no mesmo lugar | cartão com o **mapa do método** (rota de linha fina ligando 4 cartões de etapa [PREENCHER: etapas reais]); texto que se escreve letra a letra; feixe de luz horizontal no escuro; reveal cheio |
+| Tipografia | Archivo Black em minúsculas | **Inter Tight 800** + **Instrument Serif itálico** na palavra de virada | **Bricolage Grotesque 700/400**, pesos misturados na mesma frase (baixar, OFL `[VERIFICAR licença]`) |
+| Movimento-assinatura | corte seco a cada batida; gigante caindo de −40 px com blur em 100 ms e derivando +6 px até o corte | spot "respirando"; objeto girando devagar com spring.heavy; troca "ferramenta" → "processo" com blur no mesmo lugar | câmera percorrendo a rota (pan + zoom lento); nós acendendo com spring.ui; escrita letra a letra |
+| ✦ e cursor | ✦ depois de "suficiente."; cursor na palavra-chave | ✦ om.blue no último nó do fluxo; sem cursor | ✦ no reveal cheio; cursor no texto que se escreve |
+| Exemplo de roteiro | de novo. → sumiu. → ideia. → profundidade. → ferramenta. ~~riscada~~ → **diferente.** | "não faltou *ferramenta*" → objeto no palco → "faltou **processo.**" (ponto lima) → o objeto vira o fluxo | "o mapa **de um projeto**" → etapa 1 … etapa 4 [PREENCHER] → reveal om.blue "[PREENCHER: frase da marca]" |
+| CTA | palavra-chave (só com material real) ou envio | envio: "manda pra quem acha que falta ferramenta" `[VALIDAR]` | link na bio ou palavra-chave com material real `[VALIDAR]` |
 
-**Combinação A · "Diário Âmbar" (padrão deste dossiê, para relançamento e histórias de bastidor)**
-- Paleta: 60 % #120D0A · 30 % #C9A06A + #7A4E24 · 10 % #FFC21A · texto #FFF6E6 (18,0:1) · negação #D3361F.
-- Ponte: pasta om.blue #3178E6, rota om.royal #114BC2, marcação om.glow #4F93F5, estrela de 4 pontas em 2 vazamentos.
-- Tipografia: Inter Tight Black rugosa + Instrument Serif Regular + Inter Tight ExtraBold.
-- Fundo e objetos: escritório escuro com prático âmbar; pergaminho/planta; cartões squircle; pasta.
-- Layout: pilha à direita, rosto à esquerda. Transição: Vazamento Âmbar. Ritmo: 39 s. Som: piano/pad 75 BPM.
-
-**Combinação B · "Blueprint Noturno" (para manifesto e processo: conceito 2)**
-- Paleta: 60 % azul-cianótipo #0E2747 · 30 % #163A66 com linhas de giz #F4F8FF a 35 % · 10 % laranja-sinal #FF8A3D (6,4:1 sobre #0E2747; 4,9:1 sobre #163A66) · texto #F4F8FF (14,1:1; 10,8:1 sobre #163A66) · realce om.ice #A4CEFC (9,2:1).
-- Ponte: a própria família azul-marinho (vizinha de om.navy #0A1A33) + om.ice nos traços de giz + end card com a logo ≤ 1 s. Aqui o azul é **papel técnico**, não neon: sem glow, sem gradiente.
-- Tipografia: Anton (ideia, caixa-alta condensada 180–300 px) + Instrument Serif **Italic** (conectivo) + Inter Tight Bold (fala).
-- Fundo e objetos: planta técnica em papel cianótipo com grade, cotas e setas; fichas técnicas que entram como cartões; carimbo laranja "APROVADO"/"REPROVADO" [VALIDAR] nas antíteses; régua que mede a frase.
-- Layout: **espelhado** (pilhas à esquerda, rosto à direita). Transição: "queimado de cianótipo" (núcleo #A4CEFC → borda #FF8A3D, 5 frames). Ritmo: 30 s, ≥ 4,5 eventos/s. Som: pulso sintético 90 BPM, lápis riscando papel, carimbo.
-
-**Combinação C · "Polaroid Clara" (para bastidor e mapa de projeto: conceito 3)**
-- Paleta: 60 % papel #EFE9DF · 30 % kraft #CDB89A e fotos · 10 % vermelho-carimbo #D7261E (4,2:1 sobre o papel; só ≥ 60 px Black) · texto tinta #141414 (15,3:1 no papel; 9,6:1 no kraft).
-- Ponte: sublinhados e círculos à mão em om.royal #114BC2 (6,2:1 sobre o papel) + estrela de 4 pontas como carimbo azul no canto das polaroids + end card com a logo ≤ 1 s.
-- Tipografia: Inter Tight Black (ideia, tinta preta) + Instrument Serif Italic (conectivo) + Inter Medium (rótulos manuscritos substituídos por etiqueta de rotuladora).
-- Fundo e objetos: mesa clara vista de cima, polaroids com fita crepe, post-its, clipes; a "pasta" vira um envelope pardo que se abre; a rota vira linha de costura vermelha.
-- Layout: lock-up central e fotos espalhadas; rosto à direita nos planos falados (high-key, luz de janela 5000 K, fundo claro). Transição: rasgo de papel (4 frames) + flash de obturador (1 frame branco). Ritmo: 35 s. Som: acústico, obturador de polaroid, fita sendo puxada.
+**Como escolher o botão:** pelo **assunto**, nunca pelo gosto do momento.
+- Manifesto, reposicionamento ou relançamento → A.
+- Opinião forte ou provocação → B.
+- Bastidor, método ou lançamento → C.
+Se o post anterior já usou o mesmo mundo, escolha o próximo da lista que combine com o assunto.
 
 ## 13. Frames-chave
 
@@ -909,16 +1047,16 @@ Dois vídeos feitos a partir deste molde **têm de mudar pelo menos 4 botões**,
 *Visão geral (0–39 s): repare na alternância escuro (locações) × claro (UI) × textura (mapa) e na troca de cenário a cada frase.*
 
 ![Gancho de 0 a 3 s](../../assets/referencias-videos/V07/V07-gancho.jpg)
-*0,0–3,0 s a cada 100 ms: teaser mudo, vazamento, "So" preso ao zoom, pilha branca e amarela, janela quadrada com a caixa desenhada.*
+*0,0–3,0 s a cada 100 ms: abertura muda (teaser ou capa `[VERIFICAR]`), vazamento, "So" preso ao zoom, pilha branca e amarela, janela quadrada com a caixa desenhada.*
 
-![0,10 s: teaser](../../assets/referencias-videos/V07/V07-kf-00.10s.jpg)
+![0,10 s: abertura](../../assets/referencias-videos/V07/V07-kf-00.10s.jpg)
 *0,10 s: o frame 0 é um mockup com o post antigo sobre cinza-claro, outro "mundo" em relação ao plano seguinte.*
 
 ![1,40 s: pilha Lets try this again](../../assets/referencias-videos/V07/V07-kf-01.40s.jpg)
 *1,40 s: pilha à direita, entrelinha negativa, branco e amarelo alternados, amarelo sempre maior.*
 
 ![2,25 s: janela quadrada e caixa desenhada](../../assets/referencias-videos/V07/V07-kf-02.25s.jpg)
-*2,25 s: barras pretas, disco escuro atrás da cabeça, caixa amarela desenhada à mão sumindo, "My Name is / Zache".*
+*2,25 s: barras pretas, disco escuro atrás da cabeça, caixa amarela desenhada à mão sumindo, "My Name is / [nome]".*
 
 ![3,90 s: pilha empurrada](../../assets/referencias-videos/V07/V07-kf-03.90s.jpg)
 *3,90 s: a pilha "and last time" é empurrada para fora pela direita enquanto "I introduced my self on here" ocupa a esquerda.*
@@ -970,11 +1108,11 @@ Dois vídeos feitos a partir deste molde **têm de mudar pelo menos 4 botões**,
 
 ## 14. O que NÃO copiar
 
-- **Nome, rosto, voz e perfil** do criador (@zache.fs) e o nome "Zache"; o post antigo dele, os contadores, as fotos de viagem (Japão, Dubai, Vietnã), o mapa da Europa, a arte de neon em zigue-zague da parede dele e as locações específicas.
+- **Nome, rosto, voz e perfil** do criador (@zache.fs) e o nome próprio dele; o post antigo dele, os contadores, as fotos de viagem (Japão, Dubai, Vietnã), o mapa da Europa, a arte de neon em zigue-zague da parede dele e as locações específicas.
 - **Frases literais** do roteiro ("Lets try this again", "I ran out of depth", "Comment INTRO… breakdown"): reescreva com fatos da OpenMind. A estrutura (recomeço → sumiço → antítese → prova → princípios → CTA) é técnica e pode ser usada.
 - **A trilha** e a **dublagem por IA**: a nossa voz é humana e a trilha é licenciada.
 - **A violação das zonas seguras** (texto em y 9 % e 81 % e sob os ícones da direita).
-- **O amarelo-limão como assinatura:** no nosso molde, o acento vem da paleta do vídeo (âmbar-ouro, laranja-sinal, vermelho-carimbo), nunca o mesmo amarelo em todos.
+- **O amarelo-limão como assinatura:** na OpenMind, o acento vem do combo escolhido pelo assunto em [combos-de-cor.json](../combos-de-cor.json) (aqui, o ouro do C10 numa palavra só), nunca o mesmo amarelo em todos os vídeos.
 
 ---
 ### ✅ Critério de pronto

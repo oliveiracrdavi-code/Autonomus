@@ -27,6 +27,7 @@ ap.add_argument('--D', type=float, default=150.0, help='desvio a partir do qual 
 ap.add_argument('--tinto', type=float, default=2.0, help='furo com média (azul − vermelho) acima disto é brilho da logo (preenche); abaixo é fundo')
 ap.add_argument('--margem', type=int, default=24)
 ap.add_argument('--orbe', default='auto', help="'auto' = acha o disco da orbe por RANSAC e o trata como opaco; 'nao' = desliga; ou cx,cy,r")
+ap.add_argument('--furo-max', dest='furo_max', type=int, default=900, help='área máx. (px) de furo cercado que vira opaco')
 ap.add_argument('--orbe-xmax', type=float, default=1.0, help='procura a orbe só em x < fração da largura (logo horizontal: 0.33)')
 a = ap.parse_args()
 
@@ -114,6 +115,18 @@ alpha = np.maximum(alpha, nd.gaussian_filter(nucleo_int.astype(np.float32), 0.8)
 opaco = alpha > 0.5
 furinhos = nd.binary_closing(opaco, iterations=2) & ~opaco & nd.binary_dilation(nucleo, iterations=3)
 alpha = np.where(furinhos, np.maximum(alpha, nd.grey_dilation(alpha, size=5)), alpha)
+# furos pequenos TOTALMENTE cercados por área opaca (brilho branco da borda confundido com o branco do xadrez):
+# viram opacos com a cor original. Vãos reais (entre anel e esfera) são grandes e ficam como estão.
+opaco = alpha > 0.5
+buracos, nb = nd.label(nd.binary_fill_holes(opaco) & ~opaco)
+if nb:
+    areas = nd.sum(np.ones_like(alpha), buracos, index=np.arange(1, nb + 1))
+    pequenos = np.isin(buracos, 1 + np.nonzero(areas < a.furo_max)[0])
+    alpha = np.where(pequenos, 1.0, alpha)
+    print(json.dumps({'furos_fechados': int((areas < a.furo_max).sum()), 'px': int(pequenos.sum())}))
+# pontos isolados semitransparentes cercados (≥ 80 % da vizinhança 5×5 opaca) perto do núcleo: opacos com a cor original
+ilhado = (nd.uniform_filter((alpha > 0.9).astype(np.float32), 5) >= 0.8) & (alpha <= 0.9) & nd.binary_dilation(nucleo, iterations=8)
+alpha = np.where(ilhado, 1.0, alpha)
 C = np.where(alpha[..., None] > 1e-3, B + (P - B) / np.maximum(alpha[..., None], 1e-3), P)
 C = np.where(nucleo_int[..., None], P, C)                 # núcleo: cor original intacta (brilhos brancos inclusive)
 C = np.clip(C, 0, 255)

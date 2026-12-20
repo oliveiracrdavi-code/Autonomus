@@ -11,15 +11,19 @@ Gera, confere e desenha paletas. Implementa:
   • Método V02 ("base que combina + cor sacana"): duas cores que combinam (60/30) + um acento inesperado (10).
   • Harmonias clássicas (complementar, análogas, tríade, complementar dividida).
   • Validação: contraste WCAG por papel, vibração, "cara de IA", preto/branco puros, ponte com a OpenMind.
-  • Desenho de amostras (PNG) para a biblioteca de paletas.
+  • Desenho de amostras (PNG): mini-cartazes dos combos.
+
+A biblioteca é a de COMBOS v3.0 (14-estilo-mestre/combos-de-cor.json: mundo × acento, no estilo medido das referências).
+A antiga biblioteca de 28 paletas "60/30/10" foi aposentada pelo dono (decisão D-022) e não existe mais.
 
 Uso (a partir da raiz do repositório):
-  python3 -I motion/ferramentas/cores/paleta.py v12 --base "#003BB2" [--png saida.png]
+  python3 -I motion/ferramentas/cores/paleta.py v12 --base "#114BC2" [--png saida.png]   # peça SOBRE cor (método C)
   python3 -I motion/ferramentas/cores/paleta.py harmonias --base "#3178E6"
-  python3 -I motion/ferramentas/cores/paleta.py sacana --base1 "#F2E9DD" --base2 "#F3B9C6"
-  python3 -I motion/ferramentas/cores/paleta.py validar --id PAL-13
-  python3 -I motion/ferramentas/cores/paleta.py validar --todas
-  python3 -I motion/ferramentas/cores/paleta.py folha      # desenha todas as amostras da biblioteca
+  python3 -I motion/ferramentas/cores/paleta.py sacana --base1 "#F2E9DD" --base2 "#F3B9C6"  # peça SOBRE cor (método A)
+  python3 -I motion/ferramentas/cores/paleta.py validar --id C01        # um combo
+  python3 -I motion/ferramentas/cores/paleta.py validar --todas         # os 12 combos
+  python3 -I motion/ferramentas/cores/paleta.py medir --img quadro.png --id C01   # acento 0,3–5 % e tela ≥ 50 %
+  python3 -I motion/ferramentas/cores/paleta.py folha                   # mini-cartazes dos combos
 """
 from __future__ import annotations
 
@@ -27,13 +31,14 @@ import argparse
 import colorsys
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]  # .../motion
-BIBLIOTECA = RAIZ / "14-estilo-mestre" / "paletas.json"
+BIBLIOTECA = RAIZ / "14-estilo-mestre" / "combos-de-cor.json"
 DOC_CORES = RAIZ / "14-estilo-mestre" / "10-sistema-de-cores.md"
-SAIDA_AMOSTRAS = RAIZ / "assets" / "estilo-mestre" / "paletas"
+SAIDA_AMOSTRAS = RAIZ / "assets" / "estilo-mestre" / "combos"
 FONTES = Path("/usr/share/fonts/opentype/inter")
 
 # Azuis oficiais da logo (Brand Bible): a "ponte azul" de toda paleta.
@@ -450,42 +455,66 @@ def _n(x: float) -> str:
 
 
 def tabela_markdown(paletas: list[dict]) -> str:
-    """Tabela-resumo + uma ficha por paleta (gerado: não edite à mão, rode `tabela --atualizar`)."""
-    img = "../assets/estilo-mestre/paletas"
-    out = ["<!-- gerado por ferramentas/cores/paleta.py tabela --atualizar: edite o paletas.json, não este bloco -->", "",
-           f"![Biblioteca completa]({img}/_biblioteca-completa.jpg)", "",
-           "| ID | Nome | Família | Fundo · Apoio · Acento | Ponte | Uso do acento | Templates |",
+    """Tabela dos combos com contrastes calculados (gerado: não edite à mão; edite o combos-de-cor.json)."""
+    out = ["<!-- gerado por ferramentas/cores/paleta.py tabela --atualizar: edite o combos-de-cor.json, não este bloco -->", "",
+           "| Combo | Mundo · acento | Tela · outra tela · acento · tinta | texto/tela | acento/tela | Uso do acento | Limite |",
            "|---|---|---|---|---|---|---|"]
     for p in paletas:
-        pp, v = p["papeis"], validar(p)
-        out.append(f"| [{p['id']}](#{p['id'].lower()}) | {p['nome']} | {p['familia']} · {p['luminosidade']} | "
-                   f"`{pp['fundo']}` · `{pp['apoio']}` · `{pp['acento']}` | {p['ponte']['tipo']} | "
-                   f"{v['medidas']['uso do acento']} | {', '.join(p.get('templates', []))} |")
-    out.append("")
-    for p in paletas:
-        pp, v, m = p["papeis"], validar(p), validar(p)["medidas"]
-        extra = f" · texto sobre o apoio `{pp['texto_sobre_apoio']}`" if pp.get("texto_sobre_apoio") else ""
-        limite = f" · **limite:** {p['limite']}" if p.get("limite") else ""
-        out += [f"#### {p['id']}", "",
-                f"**{p['nome']}** · {p['familia']} · {p['luminosidade']} · {p['temperatura']}{limite}", "",
-                f"![{p['id']} {p['nome']}]({img}/{p['id']}.jpg)", "",
-                f"- **Papéis:** fundo `{pp['fundo']}` · apoio `{pp['apoio']}` · acento `{pp['acento']}` · "
-                f"texto `{pp['texto']}` · texto_2 `{pp.get('texto_2', pp['texto'])}`{extra}",
-                f"- **Ponte com a OpenMind:** {p['ponte']['tipo']}: `{p['ponte']['cor']}` ({p['ponte']['onde']})",
-                f"- **Contrastes:** texto/fundo {_n(m['texto/fundo'])} · texto_2/fundo {_n(m['texto_2/fundo'])} · "
-                f"acento/fundo {_n(m['acento/fundo'])} · acento/apoio {_n(m['acento/apoio'])}",
-                f"- **Uso do acento:** {m['uso do acento']}",
-                f"- **Humor:** {p['humor']}",
-                f"- **Origem:** {p['origem']}",
-                f"- **Usar quando:** {p['usar_quando']}",
-                f"- **Evitar:** {p['evitar']}",
-                f"- **Templates:** {', '.join(p.get('templates', []))}", ""]
+        pp, m = p["papeis"], validar(p)["medidas"]
+        out.append(f"| {p['id']} · {p['nome']} | {p['familia']} | `{pp['fundo']}` · `{pp['apoio']}` · `{pp['acento']}` · `{pp['texto']}` | "
+                   f"{_n(m['texto/fundo'])} | {_n(m['acento/fundo'])} | {m['uso do acento']} | {p.get('limite') or '—'} |")
     return "\n".join(out).rstrip() + "\n"
 
 # ---------------------------------------------------------------- CLI
 
+def _hex(v) -> str | None:
+    """Só aceita '#RRGGBB' (os campos do JSON às vezes trazem texto como 'tingida pelo assunto')."""
+    return v if isinstance(v, str) and len(v) == 7 and v.startswith("#") else None
+
+
+def _tinta(v, acento: str) -> str | None:
+    """Tinta do mundo: um hex, ou um texto com exemplos por acento ('#281F49 no violeta, #0E2A6B no azul'):
+    nesse caso vale o exemplo de matiz mais próxima do acento do combo."""
+    h = _hex(v)
+    if h or not isinstance(v, str):
+        return h
+    cands = re.findall(r"#[0-9A-Fa-f]{6}", v)
+    if not cands:
+        return None
+    ha = hex_hsb(acento)[0]
+    return min(cands, key=lambda c: abs((hex_hsb(c)[0] - ha + 180) % 360 - 180))
+
+
+def combo_para_paleta(c: dict, mundos: dict, acentos: dict) -> dict:
+    """Converte um combo v3.0 (mundo × acento) nos papéis que o validador entende.
+    fundo = tela do mundo (clara, se existir) · apoio = a outra tela · acento = preenchimento · texto = tinta de maior
+    contraste no fundo · texto_2 = o acento como texto (versão para o claro ou para o escuro)."""
+    m, ac = mundos[c["mundo"]], acentos[c["acento"]]
+    clara = _hex((m.get("tela_clara") or {}).get("cor")) if isinstance(m.get("tela_clara"), dict) else _hex(m.get("tela_clara"))
+    escura = _hex((m.get("tela_escura") or {}).get("cor")) if isinstance(m.get("tela_escura"), dict) else None
+    escura = escura or _hex(ac.get("escuro_tingido")) or "#0B0B0C"
+    fundo = clara or escura
+    apoio = escura if clara else (_hex(ac.get("claro")) or "#2C2C2C")
+    tintas = [t for t in (_tinta(m.get("tinta"), ac["preenchimento"]), _tinta(m.get("tinta_clara"), ac["preenchimento"])) if t] or ["#111111", "#F4F4F4"]
+    texto = max(tintas, key=lambda t: contraste(t, fundo))
+    sobre_apoio = max(tintas, key=lambda t: contraste(t, apoio))
+    t2 = _hex(ac.get("texto_no_claro")) if clara else None
+    texto_2 = t2 or _hex(ac.get("no_escuro")) or texto
+    return {"id": c["id"], "nome": c["nome"],
+            "papeis": {"fundo": fundo, "apoio": apoio, "acento": ac["preenchimento"], "texto": texto,
+                       "texto_2": texto_2, "texto_sobre_apoio": sobre_apoio},
+            "ponte": {"tipo": "vidro", "cor": AZUIS_LOGO.get("om.blue", "#3178E6"), "onde": "✦, cursor e end card M0"},
+            "familia": f"{c['mundo']} · {c['acento']}", "luminosidade": "claro" if clara else "escuro",
+            "temperatura": "", "templates": c.get("templates", []), "limite": c.get("limite"),
+            "assuntos": c.get("assuntos", [])}
+
+
 def carregar_biblioteca() -> dict:
-    return json.loads(BIBLIOTECA.read_text(encoding="utf-8"))
+    """Os 12 combos v3.0 já convertidos em papéis (chave 'paletas' mantida por compatibilidade)."""
+    d = json.loads(BIBLIOTECA.read_text(encoding="utf-8"))
+    mundos = {m["id"]: m for m in d["mundos"]}
+    acentos = d["acentos"] if isinstance(d["acentos"], dict) else {a["id"]: a for a in d["acentos"]}
+    return {"paletas": [combo_para_paleta(c, mundos, acentos) for c in d["combos"]]}
 
 
 def main(argv=None) -> int:
@@ -505,8 +534,8 @@ def main(argv=None) -> int:
     g.add_argument("--id")
     g.add_argument("--todas", action="store_true")
     g.add_argument("--papeis", help="fundo,apoio,acento,texto[,texto_2]")
-    sub.add_parser("folha", help="desenha as amostras da biblioteca em assets/estilo-mestre/paletas/")
-    s7 = sub.add_parser("medir", help="cobertura de cada papel num style frame (confere o 60/30/10)")
+    sub.add_parser("folha", help="mini-cartazes dos combos em assets/estilo-mestre/combos/")
+    s7 = sub.add_parser("medir", help="cobertura de cada papel num quadro (tela ≥ 50 %, acento 0,3–5 %)")
     s7.add_argument("--img", required=True)
     g7 = s7.add_mutually_exclusive_group(required=True)
     g7.add_argument("--id")
@@ -514,7 +543,7 @@ def main(argv=None) -> int:
     s8 = sub.add_parser("testes", help="folha com os testes polegar, desfoque e cinza de um style frame")
     s8.add_argument("--img", required=True)
     s8.add_argument("--saida", required=True)
-    s6 = sub.add_parser("tabela", help="tabela + fichas da biblioteca em Markdown")
+    s6 = sub.add_parser("tabela", help="tabela dos combos em Markdown")
     s6.add_argument("--atualizar", action="store_true",
                     help=f"reescreve o bloco entre os marcadores em {DOC_CORES.name}")
     a = ap.parse_args(argv)
@@ -559,10 +588,13 @@ def main(argv=None) -> int:
         cob = cobertura(a.img, papeis)
         print(json.dumps(cob, ensure_ascii=False, indent=2))
         f, ap_, ac = cob.get("fundo", 0), cob.get("apoio", 0), cob.get("acento", 0)
-        ok = 45 <= f <= 70 and 15 <= ap_ <= 40 and 3 <= ac <= 20
-        print(("✓" if ok else "⚠️") + f" fundo {f}% (45–70) · apoio {ap_}% (15–40) · acento {ac}% (3–15; até 20 se o acento for o objeto-herói)")
-        if 15 < ac <= 20:
-            print("⚠️ acento entre 15 e 20%: só vale se ele for o objeto-herói do quadro (ex.: a moldura lima do V12)")
+        # sistema v3.0 (referências medidas): a TELA domina e o acento é um evento de 0,3–5 % (até ~20 % só em cena de interface)
+        ok = (f + ap_) >= 50 and ac <= 5
+        print(("✓" if ok else "⚠️") + f" tela {f + ap_:.1f}% (≥ 50) · acento {ac}% (0,3–5; até ~20 só quando o acento É a interface: pílula, botão, cartão)")
+        if 5 < ac <= 20:
+            print("⚠️ acento entre 5 e 20%: só vale em cena de interface ou no momento cheio único do vídeo (reveal)")
+        if ac > 20:
+            print("⛔ acento acima de 20%: é o vício do perfil antigo (a cor virou fundo); só o reveal cheio, 1× por vídeo, pode isso")
         if cob.get("fora da paleta", 0) > 12:
             print(f"⚠️ {cob['fora da paleta']}% de cores fora da paleta: foto, print ou cor inventada? Fotos e prints ganham moldura no apoio")
         return 0 if ok else 1
@@ -572,7 +604,7 @@ def main(argv=None) -> int:
         md = tabela_markdown(carregar_biblioteca()["paletas"])
         if a.atualizar:
             txt = DOC_CORES.read_text(encoding="utf-8")
-            ini, fim = "<!-- TABELA-PALETAS:INICIO -->", "<!-- TABELA-PALETAS:FIM -->"
+            ini, fim = "<!-- TABELA-COMBOS:INICIO -->", "<!-- TABELA-COMBOS:FIM -->"
             if ini not in txt or fim not in txt:
                 print(f"marcadores não encontrados em {DOC_CORES}", file=sys.stderr)
                 return 1
@@ -584,9 +616,7 @@ def main(argv=None) -> int:
             print(md)
     elif a.cmd == "folha":
         bib = carregar_biblioteca()["paletas"]
-        for p in bib:
-            desenhar_amostra(p, SAIDA_AMOSTRAS / f"{p['id']}.jpg")
-        print(folha_geral(bib, SAIDA_AMOSTRAS / "_biblioteca-completa.jpg"))
+        print(folha_geral(bib, SAIDA_AMOSTRAS / "_combos.jpg"))
     return 0
 
 
