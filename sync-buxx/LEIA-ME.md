@@ -1,0 +1,60 @@
+# SYNC BUXX: projetos em camadas
+
+As duas artes animadas, refeitas a partir dos GIFs como projetos com camadas e linha do tempo.
+
+| | Arte 1 | Arte 2 |
+|---|---|---|
+| Tamanho | 512×512, 25 fps | 512×512, 25 fps |
+| Duração | 125 quadros (5 s) | 150 quadros (6 s) |
+| Camadas animadas | 31 | 29 |
+| Projeto do PhotoCraft | [SYNC-BUXX-Arte-1.pcraft](photocraft/SYNC-BUXX-Arte-1.pcraft) (47 MB) | [SYNC-BUXX-Arte-2.pcraft](photocraft/SYNC-BUXX-Arte-2.pcraft) (84 MB) |
+| Projeto do Photopea | [SYNC-BUXX-Arte-1.psd](photopea/SYNC-BUXX-Arte-1.psd) (56 MB) | [SYNC-BUXX-Arte-2.psd](photopea/SYNC-BUXX-Arte-2.psd) (90 MB) |
+| GIF exportado | [SYNC-BUXX-Arte-1.gif](gif/SYNC-BUXX-Arte-1.gif) | [SYNC-BUXX-Arte-2.gif](gif/SYNC-BUXX-Arte-2.gif) |
+
+![Arte 1 aberta no PhotoCraft](capturas/photocraft-arte-1.png)
+
+## Abrir com um clique, no navegador
+
+**[Abrir as duas artes no Photopea](https://www.photopea.com/#%7B%22files%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2F6162bcd9e7e71901c87187e5a444b197f1e6f4ce%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-1.psd%22%2C%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2F6162bcd9e7e71901c87187e5a444b197f1e6f4ce%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-2.psd%22%5D%7D)**
+
+O Photopea é grátis e não precisa instalar nem criar conta. São 146 MB, então espere carregar. Para ver a animação, aperte o play no painel Timeline.
+
+- Em PC lento, a prévia pode ficar vazia por um instante antes de repetir. Isso não está no projeto, é só a prévia.
+- "Exportar como › GIF" do Photopea salva só o quadro atual. Para o GIF animado, use o PhotoCraft.
+
+## Abrir no PhotoCraft
+
+1. Instale o PhotoCraft 0.25.0, que é grátis: [Windows](https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64.msi) ou [Mac e Linux](https://github.com/storytold/photocraft/releases/tag/v0.25.0).
+2. Baixe os arquivos da pasta `photocraft` e abra em **Arquivo › Abrir…**
+3. Para ver a animação, abra **Janela › Linha do tempo** e aperte o play.
+
+### Exportar o GIF animado
+
+1. Baixe também o arquivo [EXPORTAR-GIF.txt](photocraft/EXPORTAR-GIF.txt).
+2. Com a arte aberta, vá em **Arquivo › Scripts › Procurar…** e escolha esse arquivo.
+3. O GIF sai em `C:\Users\Public\Pictures` (Imagens Públicas). Para usar outra pasta, ou no Mac e no Linux, troque o caminho dentro do arquivo.
+
+O menu "Exportar › Renderizar vídeo…" gera uma sequência de imagens PNG, não um GIF.
+
+## Como as camadas estão organizadas
+
+| Grupo | Arte 1 | Arte 2 |
+|---|---|---|
+| EFEITOS | flash, brilhos, faíscas, raios, impacto do BUXX | flash, brilhos, faíscas, raios, linhas de velocidade, explosão de luz |
+| MOEDAS / MOEDINHAS | 4 moedas dos cantos e 8 voando | 6 moedinhas |
+| TEXTO | SYNC em duas metades, BUXX, corte de luz, brilho | SYNC, BUXX, lateral 3D, neon do contorno, brilho |
+| PERSONAGEM | corpo, cabelo, luz, energia no rosto, olhos | corpo, cabelo, luz, olhos |
+| PORTAL E MOEDA | não tem | portal hexagonal, moeda grande, moeda girando |
+| FUNDO | fundo azul, fumaça, anéis de choque | fundo azul, fumaça líquida, redemoinho, anéis de choque |
+| PEÇAS LIMPAS (ocultas) | personagem inteiro e textos sem efeitos | personagem, moeda, portal e textos sem efeitos |
+
+## O que foi conferido
+
+Cada quadro foi comparado com o GIF original, pixel por pixel, dentro dos dois programas. Todos deram iguais: 125 de 125 na Arte 1 e 150 de 150 na Arte 2.
+
+## Limites
+
+- É uma reconstrução feita a partir dos GIFs, não o projeto do autor original.
+- As camadas são imagens quadro a quadro. O texto não é digitável: para mudar o nome é preciso redesenhar.
+- O que ficava escondido atrás do texto e do personagem não existe no GIF e foi redesenhado.
+- Os GIFs exportados têm os mesmos pixels dos originais, mas são mais pesados: 13 e 15 MB, contra 8 MB cada.
