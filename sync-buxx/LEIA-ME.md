@@ -25,6 +25,7 @@ As duas artes animadas, refeitas a partir dos GIFs como projetos com camadas e l
 
 **[Baixar o PDF com os 136 prints](prints/SYNC-BUXX-prints.pdf)** (48 MB). São prints de tela cheia do PhotoCraft com os projetos abertos, um por página e sem nada escrito por cima: 67 da Arte 1 e 69 da Arte 2. Mostram cada pasta e cada camada, a linha do tempo, peças tiradas e movidas de lugar, detalhes ampliados e a comparação com o GIF original.
 
+- Os mesmos prints, em imagens soltas de 1920×1080, estão nas pastas [arte-1](prints/arte-1) e [arte-2](prints/arte-2).
 - Os prints foram tirados com os projetos já prontos. Nos da montagem, as pastas foram ligadas uma a uma na hora do print: não são um registro de quando o projeto foi feito.
 
 ## Abrir com um clique, no navegador
