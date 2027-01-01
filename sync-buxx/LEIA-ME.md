@@ -2,6 +2,8 @@
 
 As duas artes animadas, refeitas a partir dos GIFs como projetos com camadas e linha do tempo.
 
+> **Procurando o texto digitável?** As duas artes também foram refeitas do zero no Blender, sem nenhuma imagem dentro do arquivo. Está na pasta [versao-blender](versao-blender/LEIA-ME.md). É uma versão nova, não uma cópia pixel por pixel.
+
 | | Arte 1 | Arte 2 |
 |---|---|---|
 | Tamanho | 512×512, 25 fps | 512×512, 25 fps |
