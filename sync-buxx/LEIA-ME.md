@@ -21,6 +21,12 @@ As duas artes animadas, refeitas a partir dos GIFs como projetos com camadas e l
 - A tela foi gravada em câmera lenta e depois acelerada para a velocidade normal, porque o computador usado não tem placa de vídeo.
 - As legendas, o zoom, os círculos dos cliques e a tela final foram colocados depois da gravação.
 
+## Prints
+
+**[Baixar o PDF com os 136 prints](prints/SYNC-BUXX-prints.pdf)** (48 MB). São prints de tela cheia do PhotoCraft com os projetos abertos, um por página e sem nada escrito por cima: 67 da Arte 1 e 69 da Arte 2. Mostram cada pasta e cada camada, a linha do tempo, peças tiradas e movidas de lugar, detalhes ampliados e a comparação com o GIF original.
+
+- Os prints foram tirados com os projetos já prontos. Nos da montagem, as pastas foram ligadas uma a uma na hora do print: não são um registro de quando o projeto foi feito.
+
 ## Abrir com um clique, no navegador
 
 **[Abrir as duas artes no Photopea](https://www.photopea.com/#%7B%22files%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2Fcfe4512f9fc6196006867418cb6e90132801a8c6%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-1.psd%22%2C%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2Fcfe4512f9fc6196006867418cb6e90132801a8c6%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-2.psd%22%5D%7D)**
