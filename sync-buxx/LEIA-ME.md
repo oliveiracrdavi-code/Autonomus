@@ -13,9 +13,17 @@ As duas artes animadas, refeitas a partir dos GIFs como projetos com camadas e l
 
 ![Arte 1 aberta no PhotoCraft](capturas/photocraft-arte-1.png)
 
+## Vídeo
+
+**[Assistir ao vídeo](video/SYNC-BUXX-video.mp4)** (5 min 43 s, 1080p, sem som). Ele mostra as duas artes abertas no PhotoCraft: a animação inteira, as camadas ligadas uma a uma, as peças sendo arrastadas, a comparação com o GIF original e a exportação do GIF.
+
+- O cursor é controlado pelo Claude, por programa, com movimento parecido com o de uma pessoa.
+- A tela foi gravada em câmera lenta e depois acelerada para a velocidade normal, porque o computador usado não tem placa de vídeo.
+- As legendas, o zoom, os círculos dos cliques e a tela final foram colocados depois da gravação.
+
 ## Abrir com um clique, no navegador
 
-**[Abrir as duas artes no Photopea](https://www.photopea.com/#%7B%22files%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2F6162bcd9e7e71901c87187e5a444b197f1e6f4ce%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-1.psd%22%2C%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2F6162bcd9e7e71901c87187e5a444b197f1e6f4ce%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-2.psd%22%5D%7D)**
+**[Abrir as duas artes no Photopea](https://www.photopea.com/#%7B%22files%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2Fcfe4512f9fc6196006867418cb6e90132801a8c6%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-1.psd%22%2C%22https%3A%2F%2Fraw.githubusercontent.com%2Foliveiracrdavi-code%2FAutonomus%2Fcfe4512f9fc6196006867418cb6e90132801a8c6%2Fsync-buxx%2Fphotopea%2FSYNC-BUXX-Arte-2.psd%22%5D%7D)**
 
 O Photopea é grátis e não precisa instalar nem criar conta. São 146 MB, então espere carregar. Para ver a animação, aperte o play no painel Timeline.
 
@@ -51,6 +59,8 @@ O menu "Exportar › Renderizar vídeo…" gera uma sequência de imagens PNG, n
 ## O que foi conferido
 
 Cada quadro foi comparado com o GIF original, pixel por pixel, dentro dos dois programas. Todos deram iguais: 125 de 125 na Arte 1 e 150 de 150 na Arte 2.
+
+Os dois GIFs exportados durante a gravação do vídeo passaram pela mesma conferência, com o mesmo resultado.
 
 ## Limites
 
