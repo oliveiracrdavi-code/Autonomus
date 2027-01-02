@@ -1,0 +1,5 @@
+# Exporta a arte aberta no PhotoCraft como GIF animado, com todos os quadros.
+# Como usar: Arquivo > Scripts > Procurar... e escolha este arquivo.
+# O GIF sai na pasta escrita entre aspas em "dir". Esta e a pasta Imagens Publicas do Windows.
+# Para usar outra pasta, troque o caminho e mantenha as barras assim: /
+file.export.renderVideo {"dir": "C:/Users/Public/Pictures", "format": "gif"}
