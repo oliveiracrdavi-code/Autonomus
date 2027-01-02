@@ -24,7 +24,11 @@ Na Arte 1, a palavra SYNC é cortada em duas metades que usam o mesmo texto. Mud
 ## Prints e vídeo
 
 - São **163 prints** de tela cheia: [80 da Arte 1](prints/arte-1) e [83 da Arte 2](prints/arte-2). Começam com o Blender vazio e seguem até a arte pronta. Depois mostram o nome sendo apagado e trocado, o cabelo do personagem mudando de cor e sendo apagado, a cena vista por outros ângulos e a lista de tudo o que existe no arquivo.
-- **[Assistir ao vídeo](video/SYNC-BUXX-blender.mp4)** (3 min 34 s, 1080p, sem som, 58 MB). A montagem e a troca do nome foram gravadas da tela e aceleradas. Os instantes em que a prévia do Blender ainda está carregando passam mais rápido. A animação com o nome novo foi gravada quadro a quadro e aparece na velocidade normal.
+- **[Assistir ao vídeo](video/SYNC-BUXX-blender.mp4)** (3 min 50 s, 1080p, 60 quadros por segundo, sem som, 52 MB). O cursor faz o caminho inteiro na tela: abre menus, digita, gira, puxa pontos e arrasta a linha do tempo.
+  - Quem move o cursor é o Claude, por programa, com ritmo parecido com o de uma mão. Não é a gravação de uma pessoa trabalhando.
+  - A tela foi gravada quadro a quadro, sem as esperas da prévia do Blender.
+  - As peças mais pesadas, como o personagem, entram por comando, uma etapa por vez.
+  - É a mesma montagem dos prints, refeita para a gravação. Os arquivos `.blend` desta pasta são os dos prints.
 
 ## O que é cada parte
 
